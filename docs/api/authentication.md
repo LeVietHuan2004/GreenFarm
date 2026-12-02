@@ -5,16 +5,18 @@
 Module dùng access token JWT có thời hạn mặc định 24 giờ và refresh token xoay vòng
 mặc định 30 ngày. Refresh token chỉ được lưu dưới dạng SHA-256 trong database; khi
 một token đã xoay vòng bị dùng lại, toàn bộ phiên của tài khoản sẽ bị thu hồi.
-Xác minh email, quên mật khẩu và đăng nhập Google chưa thuộc phạm vi hiện tại.
+Đăng ký khách hàng cần xác minh email trước khi đăng nhập. Khôi phục mật khẩu qua email đã được hỗ trợ; đăng nhập Google chưa thuộc phạm vi hiện tại.
 
-Tài khoản đăng ký mới nhận role `customer` và trạng thái `active`. Mật khẩu được
+Tài khoản đăng ký mới nhận role `customer` và trạng thái `pending` cho đến khi xác minh email. Mật khẩu được
 băm bằng BCrypt trước khi lưu.
 
 ## Endpoint công khai
 
 | Method | Endpoint | Chức năng |
 | --- | --- | --- |
-| `POST` | `/api/auth/register` | Đăng ký và nhận JWT |
+| `POST` | `/api/auth/register` | Tạo tài khoản chờ xác minh và gửi email kích hoạt |
+| `POST` | `/api/auth/verify-email` | Xác minh bằng `{ "token": "..." }` |
+| `POST` | `/api/auth/resend-verification` | Gửi lại liên kết bằng `{ "email": "..." }` |
 | `POST` | `/api/auth/login` | Đăng nhập và nhận JWT |
 | `POST` | `/api/auth/refresh` | Đổi refresh token lấy cặp access/refresh token mới |
 | `POST` | `/api/auth/logout` | Thu hồi refresh token của phiên hiện tại |
@@ -81,6 +83,10 @@ Mỗi lần nhập sai mật khẩu làm tăng bộ đếm thất bại. Lần s
 API trả lỗi theo một định dạng chung gồm `status`, `code`, `message`, `path` và
 `fieldErrors`. Các mã chính gồm `INVALID_CREDENTIALS`, `ACCOUNT_LOCKED`,
 `ROLE_MISMATCH`, `ACCESS_DENIED`, `EMAIL_EXISTS` và `VALIDATION_ERROR`.
+
+Email xác minh dùng mã ngẫu nhiên lưu dưới dạng SHA-256, có hiệu lực 24 giờ và chỉ dùng một lần. Tài khoản `pending` không được cấp JWT; sau khi xác minh thành công, khách hàng đăng nhập bằng email và mật khẩu. Có thể yêu cầu gửi lại sau 1 phút. Email gửi qua nhà cung cấp đã cấu hình cho hóa đơn; cần đặt `STOREFRONT_URL` đúng địa chỉ frontend.
+
+Khi áp dụng migration V27, các tài khoản `customer` cũ chưa từng xác minh email được chuyển sang `pending`; họ dùng `/verify-email` để yêu cầu liên kết mới. Tài khoản đã xác minh qua luồng V26 được giữ nguyên. Tài khoản `staff`, `delivery_staff` và `admin` không bị chuyển trạng thái. Phiên cũ của tài khoản chuyển sang `pending` bị từ chối khi gọi API và refresh token không còn dùng được.
 
 Mỗi lần đổi mật khẩu sẽ thu hồi toàn bộ refresh token của tài khoản, vì vậy người
 dùng cần đăng nhập lại trên các thiết bị.

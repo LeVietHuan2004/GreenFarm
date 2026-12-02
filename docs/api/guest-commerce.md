@@ -13,7 +13,7 @@ Thời hạn mặc định là 30 ngày (`GUEST_SESSION_DAYS`).
 | POST | `/api/public/guest/orders` | Đặt hàng COD/VNPAY; gửi khóa `idempotencyKey` |
 | GET | `/api/public/guest/orders/recovery?key=...` | Lấy lại kết quả checkout đã commit bằng guest token + khóa checkout |
 | POST | `/api/public/guest/orders/lookup` | Tra cứu bằng `orderId`, email và lookup token |
-| POST | `/api/cart/merge-guest` | Sau đăng nhập/đăng ký, gộp giỏ guest vào giỏ tài khoản |
+| POST | `/api/cart/merge-guest` | Sau khi xác minh email và đăng nhập, gộp giỏ guest vào giỏ tài khoản |
 
 Checkout yêu cầu họ tên, số điện thoại, email, địa chỉ, tỉnh/thành phố, phương
 thức vận chuyển, phương thức thanh toán; voucher là tùy chọn. Backend tự tính

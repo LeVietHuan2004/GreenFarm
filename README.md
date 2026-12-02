@@ -7,7 +7,7 @@ dựa trên SRS và schema dữ liệu của dự án cũ.
 
 Giai đoạn 1 đã triển khai module tài khoản:
 
-- Đăng ký và đăng nhập bằng JWT.
+- Đăng ký bằng email, xác minh tài khoản rồi đăng nhập bằng JWT.
 - Khóa tài khoản 15 phút sau 5 lần đăng nhập sai liên tiếp.
 - Phân quyền theo role và permission có sẵn trong database.
 - Cổng đăng nhập riêng cho khách hàng, giao hàng và quản trị viên; backend từ chối
@@ -46,7 +46,7 @@ Giai đoạn 5 đã triển khai coupon và thanh toán:
   chi tiết đơn. VNPAY chỉ được bật khi merchant credentials được cấu hình.
 - Sau khi đặt COD hoặc VNPAY thành công, khách xem ngay hóa đơn tại
   `/orders/{id}/invoice`, có thể in/lưu PDF; hóa đơn HTML cũng được gửi vào email
-  đăng ký khi SMTP được bật.
+  đăng ký khi nhà cung cấp email được cấu hình.
 
 Giai đoạn 6 đã hoàn thiện quy trình vận hành đơn:
 
@@ -82,6 +82,7 @@ Các hạng mục vận hành bổ sung đã sẵn sàng:
 
 - Refresh token xoay vòng, logout thu hồi phiên và đổi mật khẩu thu hồi toàn bộ phiên.
 - Retry email hóa đơn theo trạng thái payment; notification realtime qua SSE.
+- Tài khoản khách hàng mới cần xác minh email trong 24 giờ trước khi đăng nhập; có thể yêu cầu gửi lại liên kết sau 1 phút. Tài khoản khách hàng cũ chưa từng xác minh cũng chuyển sang chờ xác minh và có thể yêu cầu gửi liên kết tại `/verify-email`; tài khoản nhân viên và quản trị không bị thay đổi. Cấu hình gửi mail dùng chung với email hóa đơn và cần đặt `STOREFRONT_URL` đúng địa chỉ frontend.
 - Admin có báo cáo doanh thu 30 ngày, sản phẩm bán chạy và xuất CSV.
 - Ảnh avatar, danh mục và sản phẩm tải lên file JPG/PNG/WEBP (tối đa 5 MB). Khi cấu hình đủ ba biến Cloudinary, ảnh mới được lưu trên Cloudinary; nếu chưa cấu hình, ảnh mới được lưu trong Docker volume local. Ảnh local cũ tiếp tục được phục vụ. Xem `docs/api/image-storage.md`.
 - Hoàn tiền VNPAY gọi refund gateway, lưu request ID để chống gửi trùng; cấu hình xem trong `.env.example`.

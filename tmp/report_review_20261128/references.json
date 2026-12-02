@@ -1,0 +1,104 @@
+[
+  [
+    "R. T. Fielding",
+    "Architectural Styles and the Design of Network-based Software Architectures",
+    "Luận án tiến sĩ, University of California, Irvine, 2000; Chương 5: Representational State Transfer (REST).",
+    "https://ics.uci.edu/~fielding/pubs/dissertation/top.htm"
+  ],
+  [
+    "Vercel",
+    "Next.js Documentation: Server and Client Components",
+    "",
+    "https://nextjs.org/docs/app/getting-started/server-and-client-components"
+  ],
+  [
+    "TanStack",
+    "TanStack Query Documentation: Query Invalidation",
+    "",
+    "https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation"
+  ],
+  [
+    "Oracle",
+    "MySQL 8.0 Reference Manual: InnoDB Transaction Model; InnoDB and the ACID Model",
+    "",
+    "https://dev.mysql.com/doc/refman/8.0/en/innodb-transaction-model.html"
+  ],
+  [
+    "Spring",
+    "Spring Framework Documentation: Declarative Transaction Management",
+    "",
+    "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative.html"
+  ],
+  [
+    "M. Jones, J. Bradley và N. Sakimura",
+    "JSON Web Token (JWT)",
+    "RFC 7519, Internet Engineering Task Force, tháng 5/2015.",
+    "https://www.rfc-editor.org/rfc/rfc7519.html"
+  ],
+  [
+    "Spring",
+    "Spring Security Documentation: Password Storage",
+    "",
+    "https://docs.spring.io/spring-security/reference/features/authentication/password-storage.html"
+  ],
+  [
+    "Google",
+    "Gemini API Documentation: Text generation",
+    "",
+    "https://aistudio.google.com/docs/text-generation"
+  ],
+  [
+    "Docker",
+    "Get started with Docker containers",
+    "",
+    "https://docs.docker.com/learn/paths/get-started-with-docker-containers/"
+  ],
+  [
+    "Vercel",
+    "Environment variables",
+    "",
+    "https://vercel.com/docs/environment-variables"
+  ],
+  [
+    "Railway",
+    "Healthchecks",
+    "",
+    "https://docs.railway.com/deployments/healthchecks"
+  ],
+  [
+    "Redgate",
+    "Flyway Documentation: Versioned migrations",
+    "",
+    "https://documentation.red-gate.com/fd/versioned-migrations-273973333.html"
+  ],
+  [
+    "VNPAY",
+    "Kết nối Cổng thanh toán VNPAY",
+    "",
+    "https://sandbox.vnpayment.vn/apis/docs/thanh-toan-pay/pay.html"
+  ],
+  [
+    "Giao Hàng Nhanh",
+    "GHN Developer: Tạo đơn",
+    "",
+    "https://developer.ghn.vn/vi/docs/order/create"
+  ],
+  [
+    "Cloudinary",
+    "Java Image and Video Upload",
+    "",
+    "https://cloudinary.com/documentation/java_image_and_video_upload"
+  ],
+  [
+    "Resend",
+    "API Reference: Send Email",
+    "",
+    "https://resend.com/docs/api-reference/emails/send-email"
+  ],
+  [
+    "Testcontainers",
+    "Testcontainers for Java",
+    "",
+    "https://java.testcontainers.org/"
+  ]
+]

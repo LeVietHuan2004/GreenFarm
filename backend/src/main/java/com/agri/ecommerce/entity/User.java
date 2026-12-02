@@ -51,6 +51,15 @@ public class User {
     @Column(name = "activation_token")
     private String activationToken;
 
+    @Column(name = "activation_expires_at")
+    private LocalDateTime activationExpiresAt;
+
+    @Column(name = "activation_sent_at")
+    private LocalDateTime activationSentAt;
+
+    @Column(name = "email_verified_at")
+    private LocalDateTime emailVerifiedAt;
+
     @Column(name = "google_id")
     private String googleId;
 
@@ -129,6 +138,15 @@ public class User {
     public void setStatus(UserStatus status) {
         this.status = status;
     }
+
+    public String getActivationToken() { return activationToken; }
+    public void setActivationToken(String activationToken) { this.activationToken = activationToken; }
+    public LocalDateTime getActivationExpiresAt() { return activationExpiresAt; }
+    public void setActivationExpiresAt(LocalDateTime activationExpiresAt) { this.activationExpiresAt = activationExpiresAt; }
+    public LocalDateTime getActivationSentAt() { return activationSentAt; }
+    public void setActivationSentAt(LocalDateTime activationSentAt) { this.activationSentAt = activationSentAt; }
+    public LocalDateTime getEmailVerifiedAt() { return emailVerifiedAt; }
+    public void setEmailVerifiedAt(LocalDateTime emailVerifiedAt) { this.emailVerifiedAt = emailVerifiedAt; }
 
     public String getPhoneNumber() {
         return phoneNumber;

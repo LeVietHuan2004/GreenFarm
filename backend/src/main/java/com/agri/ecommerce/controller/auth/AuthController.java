@@ -6,9 +6,12 @@ import com.agri.ecommerce.dto.request.RegisterRequest;
 import com.agri.ecommerce.dto.request.RefreshTokenRequest;
 import com.agri.ecommerce.dto.response.AuthResponse;
 import com.agri.ecommerce.service.AuthService;
+import com.agri.ecommerce.service.EmailVerificationService;
 import com.agri.ecommerce.service.PasswordResetService;
 import com.agri.ecommerce.dto.request.ForgotPasswordRequest;
 import com.agri.ecommerce.dto.request.ResetPasswordRequest;
+import com.agri.ecommerce.dto.request.EmailVerificationRequest;
+import com.agri.ecommerce.dto.request.ResendVerificationRequest;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -23,10 +26,12 @@ public class AuthController {
 
     private final AuthService authService;
     private final PasswordResetService passwordReset;
+    private final EmailVerificationService emailVerification;
 
-    public AuthController(AuthService authService, PasswordResetService passwordReset) {
+    public AuthController(AuthService authService, PasswordResetService passwordReset, EmailVerificationService emailVerification) {
         this.authService = authService;
         this.passwordReset = passwordReset;
+        this.emailVerification = emailVerification;
     }
 
     @PostMapping("/forgot-password")
@@ -42,11 +47,24 @@ public class AuthController {
     }
 
     @PostMapping("/register")
-    public ResponseEntity<ApiResponse<AuthResponse>> register(
+    public ResponseEntity<ApiResponse<Void>> register(
         @Valid @RequestBody RegisterRequest request
     ) {
+        authService.register(request);
         return ResponseEntity.status(HttpStatus.CREATED)
-            .body(ApiResponse.success("Dang ky tai khoan thanh cong", authService.register(request)));
+            .body(ApiResponse.success("Đã gửi liên kết xác minh đến email của bạn.", null));
+    }
+
+    @PostMapping("/verify-email")
+    public ApiResponse<Void> verifyEmail(@Valid @RequestBody EmailVerificationRequest request) {
+        emailVerification.verify(request.token());
+        return ApiResponse.success("Email đã được xác minh. Bạn có thể đăng nhập.", null);
+    }
+
+    @PostMapping("/resend-verification")
+    public ApiResponse<Void> resendVerification(@Valid @RequestBody ResendVerificationRequest request) {
+        emailVerification.resend(request.email());
+        return ApiResponse.success("Nếu tài khoản đang chờ xác minh và đã qua thời gian chờ, liên kết mới sẽ được gửi đến email của bạn.", null);
     }
 
     @PostMapping("/login")

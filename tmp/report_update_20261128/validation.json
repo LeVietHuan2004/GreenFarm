@@ -1,0 +1,12 @@
+{
+  "source_sha256": "beaf04b36266d178f7bbd8106901529396333a87261d5fd28a5f81bf7026c14b",
+  "output": "D:\\GreenFarm\\output\\report\\GreenFarm_BaoCao_Chuong_1_6_DaCapNhat.docx",
+  "changed_parts": [
+    "word/document.xml",
+    "word/_rels/document.xml.rels"
+  ],
+  "preserved_media": 57,
+  "chapter4_figures": 25,
+  "bibliography_entries": 17,
+  "changes": 40
+}

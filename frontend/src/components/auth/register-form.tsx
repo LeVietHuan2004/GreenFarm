@@ -1,15 +1,12 @@
 "use client";
 
 import { Eye, EyeOff, UserPlus } from "lucide-react";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 
 import { getApiErrorMessage } from "@/lib/api-error";
 import { authService } from "@/services/auth-service";
-import { guestCommerceService } from "@/services/guest-commerce-service";
-import { clearGuestSession, getGuestSession } from "@/lib/guest-session";
-import { useAuthStore } from "@/stores/auth-store";
 
 type RegisterValues = {
   name: string;
@@ -20,10 +17,9 @@ type RegisterValues = {
 };
 
 export function RegisterForm() {
-  const router = useRouter();
-  const setSession = useAuthStore((state) => state.setSession);
   const [showPassword, setShowPassword] = useState(false);
   const [serverError, setServerError] = useState<string | null>(null);
+  const [registeredEmail, setRegisteredEmail] = useState<string | null>(null);
   const {
     register,
     handleSubmit,
@@ -34,22 +30,25 @@ export function RegisterForm() {
   const onSubmit = handleSubmit(async (values) => {
     setServerError(null);
     try {
-      const session = await authService.register({
+      await authService.register({
         name: values.name.trim(),
         email: values.email.trim(),
         phoneNumber: values.phoneNumber.trim() || undefined,
         password: values.password
       });
-      setSession(session);
-      if (getGuestSession()) {
-        try { await guestCommerceService.merge(); clearGuestSession(); }
-        catch (error) { setServerError(`Đăng ký thành công nhưng chưa thể hợp nhất giỏ hàng: ${getApiErrorMessage(error)}`); return; }
-      }
-      router.replace("/");
+      setRegisteredEmail(values.email.trim());
     } catch (error) {
       setServerError(getApiErrorMessage(error));
     }
   });
+
+  if (registeredEmail) return (
+    <div className="form-stack compact">
+      <p className="form-message" role="status">Đã gửi liên kết xác minh đến <strong>{registeredEmail}</strong>. Hãy mở email và nhấn vào liên kết để kích hoạt tài khoản. Liên kết có hiệu lực trong 24 giờ.</p>
+      <p>Không thấy thư? Hãy kiểm tra mục Thư rác hoặc <Link href="/verify-email">yêu cầu gửi lại</Link>.</p>
+      <Link href="/login">Đến trang đăng nhập</Link>
+    </div>
+  );
 
   return (
     <form onSubmit={onSubmit} className="form-stack compact" noValidate>

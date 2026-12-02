@@ -12,7 +12,6 @@ import static org.mockito.Mockito.when;
 import com.agri.ecommerce.common.exception.ApplicationException;
 import com.agri.ecommerce.dto.request.LoginRequest;
 import com.agri.ecommerce.dto.request.RegisterRequest;
-import com.agri.ecommerce.dto.response.AuthResponse;
 import com.agri.ecommerce.entity.Role;
 import com.agri.ecommerce.entity.User;
 import com.agri.ecommerce.entity.UserStatus;
@@ -20,7 +19,6 @@ import com.agri.ecommerce.repository.RoleRepository;
 import com.agri.ecommerce.repository.UserRepository;
 import com.agri.ecommerce.security.JwtService;
 import java.util.Optional;
-import java.util.Set;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -47,6 +45,7 @@ class AuthServiceTest {
     @Mock
     private LoginAttemptService loginAttemptService;
     @Mock private RefreshTokenService refreshTokenService;
+    @Mock private EmailVerificationService emailVerificationService;
 
     @Mock
     private Role customerRole;
@@ -61,24 +60,21 @@ class AuthServiceTest {
             passwordEncoder,
             jwtService,
             loginAttemptService,
-            refreshTokenService
+            refreshTokenService,
+            emailVerificationService
         );
         lenient().when(refreshTokenService.issue(any(User.class))).thenReturn("refresh-token");
     }
 
     @Test
-    void registersActiveCustomerWithEncodedPassword() {
+    void registersPendingCustomerWithoutIssuingSession() {
         when(userRepository.existsByEmailIgnoreCase("new@greenfarm.local")).thenReturn(false);
         when(roleRepository.findByNameIgnoreCase("customer"))
             .thenReturn(Optional.of(customerRole));
-        when(customerRole.getName()).thenReturn("customer");
-        when(customerRole.getPermissions()).thenReturn(Set.of());
         when(passwordEncoder.encode("GreenFarm!2026")).thenReturn("encoded-password");
         when(userRepository.save(any(User.class))).thenAnswer(call -> call.getArgument(0));
-        when(jwtService.generateToken(any())).thenReturn("signed-jwt");
-        when(jwtService.getExpirationSeconds()).thenReturn(3600L);
 
-        AuthResponse response = authService.register(new RegisterRequest(
+        authService.register(new RegisterRequest(
             "New Customer",
             " NEW@greenfarm.local ",
             "GreenFarm!2026",
@@ -90,10 +86,11 @@ class AuthServiceTest {
         User savedUser = userCaptor.getValue();
         assertThat(savedUser.getEmail()).isEqualTo("new@greenfarm.local");
         assertThat(savedUser.getPassword()).isEqualTo("encoded-password");
-        assertThat(savedUser.getStatus()).isEqualTo(UserStatus.ACTIVE);
+        assertThat(savedUser.getStatus()).isEqualTo(UserStatus.PENDING);
         assertThat(savedUser.getRole()).isSameAs(customerRole);
-        assertThat(response.accessToken()).isEqualTo("signed-jwt");
-        assertThat(response.user().role()).isEqualTo("customer");
+        verify(emailVerificationService).sendRegistration(savedUser);
+        verify(jwtService, never()).generateToken(any());
+        verify(refreshTokenService, never()).issue(any(User.class));
     }
 
     @Test
@@ -118,6 +115,23 @@ class AuthServiceTest {
             .isEqualTo("INVALID_CREDENTIALS");
 
         verify(loginAttemptService).recordFailure(7L);
+    }
+
+    @Test
+    void rejectsPendingCustomerBeforeIssuingSession() {
+        User user = new User();
+        user.setStatus(UserStatus.PENDING);
+        when(userRepository.findByEmailIgnoreCase("new@greenfarm.local"))
+            .thenReturn(Optional.of(user));
+
+        assertThatThrownBy(() -> authService.login(new LoginRequest(
+            "new@greenfarm.local", "GreenFarm!2026", "customer"
+        )))
+            .isInstanceOf(ApplicationException.class)
+            .extracting(exception -> ((ApplicationException) exception).getCode())
+            .isEqualTo("ACCOUNT_PENDING");
+
+        verify(refreshTokenService, never()).issue(any(User.class));
     }
 
     @Test

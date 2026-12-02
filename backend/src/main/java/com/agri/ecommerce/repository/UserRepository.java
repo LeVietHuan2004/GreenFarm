@@ -21,6 +21,10 @@ public interface UserRepository extends JpaRepository<User, Long> {
 
     Optional<User> findByEmailIgnoreCase(String email);
 
+    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query("select user from User user where user.activationToken = :tokenHash")
+    Optional<User> findByActivationTokenForUpdate(@Param("tokenHash") String tokenHash);
+
     boolean existsByEmailIgnoreCase(String email);
 
     @Query("select user from User user where lower(user.role.name) = lower(:role) and user.status = :status")

@@ -1,0 +1,2200 @@
+P0002 [TableParagraph] LÊ VIẾT HUẤNCÔNG NGHỆ THÔNG TIN
+P0004 [TableParagraph] BỘ GIÁO DỤC VÀ ĐÀO TẠO ĐẠI HỌC PHENIKAA
+P0006 [TableParagraph]  [IMAGES:2]
+P0009 [TableParagraph]  [IMAGES:1]
+P0010 [TableParagraph] ĐỒ ÁN TỐT NGHIỆP
+P0013 [TableParagraph] XÂY DỰNG HỆ THỐNG THƯƠNG MẠI ĐIỆN TỬ BÁN HÀNG NÔNG SẢN GREENFARM
+P0015 [TableParagraph] Sinh viên: Lê Viết Huấn
+P0016 [TableParagraph] Mã số sinh viên: 22010143Khóa: Khóa 16 Ngành: Công nghệ thông tin Hệ: Chính quy Giảng viên hướng dẫn: TS. Nguyễn Thế Anh
+P0022 [TableParagraph] Hà Nội – Năm 2026
+P0023 [normal]  [IMAGES:2]
+P0025 [normal] BỘ GIÁO DỤC VÀ ĐÀO TẠO
+P0026 [normal] ĐẠI HỌC PHENIKAA
+P0035 [Title] ĐỒ ÁN TỐT NGHIỆP
+P0037 [TableParagraph] XÂY DỰNG HỆ THỐNG THƯƠNG MẠI ĐIỆN TỬ BÁN HÀNG NÔNG SẢN GREENFARM
+P0040 [normal] Sinh viên: Lê Viết Huấn
+P0041 [normal] Mã số sinh viên: 22010143Khoá: K16 
+P0042 [normal] Ngành: Công nghệ thông tinHệ: Chính quy 
+P0043 [normal] Giảng viên hướng dẫn: TS. Nguyễn Thế Anh
+P0049 [normal] Hà Nội – Năm 2026
+P0051 [Heading1] TÓM TẮT ĐỒ ÁN TỐT NGHIỆP
+P0052 [NormalWeb] Đồ án “Phân tích, thiết kế và xây dựng hệ thống thương mại điện tử nông sản trực tuyến GreenFarm” xây dựng một nền tảng web hỗ trợ mua bán nông sản và vận hành cửa hàng. Hệ thống cho phép khách hàng tìm kiếm sản phẩm, quản lý giỏ hàng, đặt hàng và theo dõi đơn; đồng thời cung cấp các khu vực dành cho quản trị viên, nhân viên và nhân viên giao hàng.
+P0053 [NormalWeb] GreenFarm được xây dựng theo mô hình client–server. Frontend sử dụng Next.js, React và TypeScript; backend sử dụng Java Spring Boot; dữ liệu nghiệp vụ được lưu trữ bằng MySQL. Hệ thống sử dụng JWT và Spring Security để xác thực, phân quyền theo vai trò, quyền hạn và phạm vi sở hữu dữ liệu; Flyway quản lý các thay đổi cấu trúc cơ sở dữ liệu.
+P0054 [NormalWeb] Các chức năng chính bao gồm quản lý tài khoản, catalog, giỏ hàng, địa chỉ, đơn hàng, coupon và điểm thưởng; quản lý nhà cung cấp, tồn kho theo lô và hạn sử dụng; xử lý đơn và giao nhận. Backend kiểm tra giá, ưu đãi và số lượng khả dụng, đồng thời lưu đơn và phân bổ hàng trong giao dịch để bảo đảm tính nhất quán. Hệ thống hỗ trợ COD, tích hợp VNPAY, GHN, email hóa đơn và Cloudinary theo cấu hình. Trợ lý tư vấn tích hợp Gemini sử dụng dữ liệu sản phẩm và chính sách công khai, có cơ chế trả lời dự phòng.
+P0055 [NormalWeb] Hệ thống được xây dựng và vận hành trong môi trường local với giao diện responsive, phân tách chức năng theo từng nhóm người dùng. Kết quả tạo nền tảng cho việc kiểm thử, đánh giá và tiếp tục hoàn thiện khả năng triển khai thực tế.
+P0065 [normal]  
+P0066 [normal] BỘ GIÁO DỤC VÀ ĐÀO TẠO         CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+P0067 [normal]        ĐẠI HỌC PHENIKAA             Độc lập – Tự do – Hạnh phúc
+P0069 [normal] LỜI CAM ĐOAN
+P0070 [BodyText] Họ và tên: Lê Viết Huấn
+P0071 [BodyText] Mã sinh viên: 22010143Lớp: CNTT_3 Ngành: Công nghệ thông tin
+P0072 [BodyText] Tôi đã thực hiện đồ án/khóa luận tốt nghiệp với đề tài:
+P0073 [BodyText] Tôi xin cam đoan đây là đề tài nghiên cứu của riêng tôi và được sự hướng dẫn của Ts. Nguyễn Thế Anh.
+P0075 [BodyText] Các nội dung nghiên cứu, kết quả trong đề tài này là trung thực và chưa được các tác giả khác công bố dưới bất kỳ hình thức nào. Nếu phát hiện có bất kỳ hình thức gian lận nào tôi xin hoàn toàn chịu trách nhiệm trước pháp luật.
+P0079 [BodyText] Hà Nội, ngày……tháng ….năm 20……
+P0081 [normal]   GIẢNG VIÊN HƯỚNG DẪNSINH VIÊN
+P0082 [normal] (Ký, ghi rõ họ tên)       (Ký, ghi rõ họ tên)
+P0087 [Heading1] LỜI CẢM ƠN
+P0089 [BodyText] Đồ án tốt nghiệp là cột mốc quan trọng, đánh dấu hành trình bốn năm học tập, rèn luyện và tích lũy tri thức của em tại Đại học Phenikaa. Để hoàn thành được công trình nghiên cứu này, bên cạnh nỗ lực của bản thân, em đã may mắn nhận được sự chỉ dẫn tận tình và tâm huyết từ quý thầy cô.
+P0090 [BodyText] Trước hết, em xin bày tỏ lòng biết ơn chân thành đến Ban giám hiệu cùng tập thể sư phạm Trường Công nghệ Thông tin - Đại học Phenikaa đã trang bị cho em nền tảng kiến thức vững chắc, đồng thời tạo mọi điều kiện thuận lợi nhất để em thực hiện đồ án này.
+P0091 [BodyText] Đặc biệt, em xin gửi lời cảm ơn sâu sắc nhất tới TS. Nguyễn Thế Anh. Thầy đã dành nhiều thời gian, tâm huyết và truyền đạt những tri thức quý báu để định hướng, hướng dẫn em trong suốt quá trình nghiên cứu. Sự chỉ bảo ân cần của thầy chính là nguồn động lực to lớn giúp em vượt qua những bỡ ngỡ và khó khăn ban đầu.
+P0092 [BodyText] Mặc dù đã nghiêm túc học tập và nỗ lực hoàn thiện đề tài, song do hạn chế về mặt kiến thức và kinh nghiệm thực tiễn, đồ án chắc chắn không tránh khỏi những thiếu sót. Em rất mong nhận được những ý kiến đóng góp quý báu từ quý thầy cô trong hội đồng và các bạn để công trình này được hoàn thiện hơn.
+P0093 [BodyText] Cuối cùng, em xin kính chúc quý thầy cô cùng toàn thể cán bộ nhà trường luôn dồi dào sức khỏe, hạnh phúc. Chúc cho sự nghiệp trồng người của quý thầy cô ngày càng phát triển và gặt hái được nhiều thành công rực rỡ.
+P0097 [Title] CHƯƠNG 1 TỔNG QUAN ĐỀ TÀI
+P0098 [Heading2] 1.1 Lý do chọn đề tài
+P0099 [normal] Trong những năm gần đây, thương mại điện tử tạo điều kiện để người tiêu dùng tìm kiếm và đặt mua hàng hóa qua các nền tảng trực tuyến. Với nông sản, việc cung cấp thông tin sản phẩm rõ ràng, cập nhật tình trạng còn hàng và hỗ trợ quy trình đặt hàng thuận tiện có thể giúp kết nối người bán với khách hàng hiệu quả hơn. Tuy nhiên, hoạt động kinh doanh nông sản vẫn có những đặc thù như sản phẩm đa dạng, số lượng tồn kho thay đổi và yêu cầu giao nhận phù hợp.
+P0100 [normal] Khi quy trình bán hàng được xử lý qua nhiều kênh riêng lẻ, thông tin về sản phẩm, khách hàng, giỏ hàng và đơn hàng có thể bị phân tán. Việc cập nhật dữ liệu thủ công cũng gây khó khăn cho người quản lý trong việc theo dõi danh mục, giá bán và tồn kho. Về phía khách hàng, quá trình tìm kiếm sản phẩm, lưu lựa chọn, cung cấp địa chỉ giao hàng và theo dõi đơn hàng cần được tổ chức liền mạch trên cùng một nền tảng.
+P0101 [normal] Từ những nhu cầu đó, đề tài GreenFarm được thực hiện nhằm xây dựng một hệ thống web hỗ trợ kinh doanh nông sản trực tuyến. Hệ thống kết hợp tìm kiếm sản phẩm, giỏ hàng, đặt hàng, thanh toán và theo dõi đơn; đồng thời hỗ trợ cửa hàng quản lý tài khoản, hàng hóa, kho theo lô và quá trình giao nhận. Các chức năng đánh giá, tích điểm, liên hệ và trợ lý tư vấn bổ sung cho trải nghiệm mua hàng.
+P0102 [normal] Đề tài cũng là cơ hội vận dụng kiến thức về phân tích và thiết kế hệ thống, phát triển ứng dụng web, cơ sở dữ liệu, xác thực, phân quyền và xử lý giao dịch trong một sản phẩm có quy trình nghiệp vụ thực tế.
+P0103 [Heading2] 1.2 Tổng quan về thương mại điện tử nông sản và thực trạng quản lý
+P0104 [normal] Thương mại điện tử cho phép người bán giới thiệu sản phẩm và tiếp nhận đơn đặt hàng thông qua môi trường trực tuyến. Đối với nông sản, một nền tảng bán hàng cần trình bày các thông tin cơ bản như tên, danh mục, mô tả, giá, đơn vị tính, hình ảnh và tình trạng tồn kho để khách hàng có cơ sở lựa chọn.
+P0105 [normal] Một quy trình mua hàng trực tuyến thường gồm các bước: tìm kiếm sản phẩm, xem chi tiết, thêm sản phẩm vào giỏ, cung cấp địa chỉ nhận hàng, xác nhận thông tin và theo dõi đơn hàng. Mỗi bước cần sử dụng dữ liệu nhất quán. Chẳng hạn, giá và số lượng hàng phải được kiểm tra lại khi khách hàng đặt hàng, thay vì chỉ dựa trên thông tin đã hiển thị trước đó.
+P0106 [normal] Trong hoạt động kinh doanh, nếu dữ liệu sản phẩm và đơn hàng được quản lý bằng các công cụ tách rời, người bán có thể gặp khó khăn khi cập nhật thông tin, kiểm soát tồn kho hoặc tra cứu lịch sử giao dịch. Khách hàng cũng có thể phải liên hệ nhiều lần để xác nhận tình trạng sản phẩm và đơn hàng. Những hạn chế này cho thấy nhu cầu về một hệ thống tập trung có khả năng hỗ trợ cả hoạt động mua hàng và quản lý.
+P0107 [normal] GreenFarm hướng tới giải quyết những nhu cầu trên bằng một nền tảng web có khu vực dành cho khách hàng, quản trị viên, nhân viên và nhân viên giao hàng. Hệ thống tập trung các nghiệp vụ thương mại và kiểm tra dữ liệu quan trọng ở phía máy chủ, đặc biệt khi đặt hàng, cập nhật kho và ghi nhận thanh toán.
+P0108 [Heading2] 1.3 Bài toán đặt ra và giải pháp đề xuất
+P0109 [normal] Bài toán của đề tài là xây dựng một hệ thống web hỗ trợ quy trình kinh doanh nông sản trực tuyến, trong đó dữ liệu sản phẩm, tài khoản, giỏ hàng, địa chỉ và đơn hàng được quản lý tập trung. Hệ thống cần bảo đảm người dùng chỉ truy cập các chức năng phù hợp với vai trò và các thao tác ảnh hưởng đến tồn kho, giá trị đơn hàng được xử lý nhất quán.
+P0110 [normal] Các nhóm người dùng chính gồm:
+P0111 [ListParagraph] Khách hàng: tìm kiếm sản phẩm, quản lý giỏ và yêu thích, đặt hàng, theo dõi đơn, đánh giá và sử dụng điểm thưởng. Khách chưa đăng nhập có thể mua qua phiên khách và tra cứu đơn bằng thông tin xác minh.
+P0112 [ListParagraph] Quản trị viên: quản lý tài khoản, danh mục, sản phẩm, nhà cung cấp, nhập kho, ưu đãi, đơn hàng và các hoạt động vận hành.
+P0113 [ListParagraph] Nhân viên: xử lý đơn, liên hệ hỗ trợ và thao tác kho theo quyền được cấp.
+P0114 [ListParagraph] Nhân viên giao hàng: nhận và cập nhật trạng thái các đơn giao nội bộ được phân công.
+P0115 [normal] GreenFarm được đề xuất như một ứng dụng web gồm frontend, backend và cơ sở dữ liệu. Frontend cung cấp giao diện cho các nhóm người dùng; backend xử lý nghiệp vụ, xác thực, phân quyền và truy cập dữ liệu; cơ sở dữ liệu lưu trữ thông tin hệ thống.
+P0116 [normal] Các nhóm chức năng được xây dựng trong phiên bản local gồm:
+P0117 [ListParagraph] Tài khoản: đăng ký, đăng nhập, hồ sơ, đổi và khôi phục mật khẩu, làm mới phiên; JWT, phân quyền và giới hạn đăng nhập sai.
+P0118 [ListParagraph] Catalog: danh mục, sản phẩm, ảnh, tìm kiếm, lọc và phân trang; quản trị thông tin và trạng thái bán.
+P0119 [ListParagraph] Mua hàng: giỏ và yêu thích theo tài khoản, giỏ khách vãng lai, địa chỉ, xem trước chi phí, tạo và tra cứu đơn.
+P0120 [ListParagraph] Thanh toán và ưu đãi: COD, tích hợp VNPAY, coupon, tích và đổi điểm, hóa đơn cùng yêu cầu hoàn tiền theo điều kiện.
+P0121 [ListParagraph] Kho: nhà cung cấp, nhập lô, hạn sử dụng, giữ hàng, xuất theo FEFO và điều chỉnh kho.
+P0122 [ListParagraph] Vận hành đơn: xử lý trạng thái, phân công giao nội bộ, nhân viên nhận giao, tích hợp GHN và lưu lịch sử.
+P0123 [ListParagraph] Chăm sóc khách hàng: đánh giá, liên hệ hỗ trợ, thông báo và trợ lý tư vấn từ catalog công khai.
+P0124 [normal] Khi tạo đơn, backend kiểm tra sản phẩm, số lượng khả dụng, thông tin nhận hàng và ưu đãi; tính lại tiền rồi ghi đơn, phân bổ hàng và cập nhật giỏ trong giao dịch. Thông tin sản phẩm, giá và người nhận được lưu tại thời điểm mua để bảo toàn lịch sử. Các tác động ở dịch vụ ngoài được xử lý theo cơ chế tích hợp riêng.
+P0125 [Heading2] 1.4 Mục tiêu nghiên cứu
+P0126 [normal] Mục tiêu tổng quát là xây dựng GreenFarm hỗ trợ quy trình kinh doanh nông sản trực tuyến, từ giới thiệu sản phẩm, đặt hàng và thanh toán đến vận hành kho, giao nhận và chăm sóc sau mua.
+P0127 [normal] Các mục tiêu cụ thể gồm:
+P0128 [ListParagraph] Xây dựng giao diện mua hàng và khu vực vận hành phù hợp từng vai trò.
+P0129 [ListParagraph] Quản lý tài khoản, xác thực, phiên và quyền sở hữu dữ liệu.
+P0130 [ListParagraph] Cung cấp catalog, giỏ hàng, địa chỉ, đặt hàng và tra cứu cho khách có tài khoản hoặc khách vãng lai.
+P0131 [ListParagraph] Tính lại giá, phí, ưu đãi và số lượng khả dụng tại backend; bảo toàn thông tin đơn hàng.
+P0132 [ListParagraph] Quản lý kho theo lô và hạn sử dụng, ưu tiên phân bổ theo FEFO.
+P0133 [ListParagraph] Hỗ trợ thanh toán, xử lý đơn, giao nhận, hóa đơn và chăm sóc sau mua theo cấu hình hệ thống.
+P0134 [ListParagraph] Tích hợp trợ lý tư vấn chỉ sử dụng dữ liệu công khai.
+P0135 [ListParagraph] Tổ chức kiến trúc, dữ liệu và kiểm thử để thuận tiện bảo trì, mở rộng.
+P0136 [Heading2] 1.5 Đối tượng và phạm vi nghiên cứu
+P0137 [normal] Đối tượng nghiên cứu là quy trình kinh doanh nông sản trực tuyến và cách tổ chức phần mềm để quản lý sản phẩm, khách hàng, đặt hàng, thanh toán, tồn kho và giao nhận nhất quán.
+P0138 [normal] Đối tượng sử dụng gồm khách vãng lai, khách hàng có tài khoản, nhân viên, nhân viên giao hàng và quản trị viên. GreenFarm được tổ chức theo mô hình một cửa hàng bán trực tiếp cho người tiêu dùng.
+P0139 [normal] Phạm vi chức năng tập trung vào:
+P0140 [ListParagraph] Cửa hàng công khai với catalog, tìm kiếm, lọc và thông tin sản phẩm.
+P0141 [ListParagraph] Tài khoản, hồ sơ, giỏ, yêu thích, địa chỉ và mua hàng khách vãng lai.
+P0142 [ListParagraph] Checkout, ưu đãi, đơn hàng, thanh toán, hóa đơn và theo dõi trạng thái.
+P0143 [ListParagraph] Quản trị tài khoản, hàng hóa, nhà cung cấp, kho, coupon và báo cáo.
+P0144 [ListParagraph] Xử lý đơn, phân công giao nội bộ và tích hợp giao nhận bên ngoài.
+P0145 [ListParagraph] Đánh giá, điểm thưởng, liên hệ, thông báo và trợ lý tư vấn.
+P0146 [normal] Phạm vi công nghệ:
+P0147 [ListParagraph] Frontend sử dụng Next.js, React và TypeScript.
+P0148 [ListParagraph] Backend cung cấp REST API, được xây dựng bằng Spring Boot và Java.
+P0149 [ListParagraph] Cơ sở dữ liệu sử dụng MySQL; Flyway được dùng để quản lý các thay đổi schema.
+P0150 [ListParagraph] Xác thực và bảo vệ API sử dụng JWT cùng Spring Security.
+P0151 [ListParagraph] Docker Compose hỗ trợ khởi chạy môi trường phát triển cục bộ.
+P0152 [normal] Phạm vi báo cáo dựa trên phiên bản GreenFarm local hiện tại. Các dịch vụ VNPAY, GHN, SMTP, Cloudinary và Gemini được sử dụng theo cấu hình thực tế; có mã tích hợp không đồng nghĩa đã được xác nhận vận hành thương mại hoặc kiểm thử đầy đủ với nhà cung cấp. VNPAY mặc định dùng sandbox. Hệ thống không thay thế phần mềm kế toán, kiểm định chất lượng thực phẩm hoặc quản lý chuỗi cung ứng chuyên dụng.
+P0153 [Heading2] 1.6 Phương pháp nghiên cứu
+P0154 [normal] Đề tài sử dụng các phương pháp chính sau:
+P0155 [ListParagraph] Nghiên cứu tài liệu: tìm hiểu kiến thức về thương mại điện tử, phát triển ứng dụng web, cơ sở dữ liệu, xác thực và bảo mật.
+P0156 [ListParagraph] Phân tích yêu cầu: xác định vai trò người dùng, chức năng và các quy tắc nghiệp vụ của quy trình mua hàng.
+P0157 [ListParagraph] Phân tích và thiết kế hệ thống: tổ chức các thành phần frontend, backend và cơ sở dữ liệu; thiết kế API và luồng xử lý.
+P0158 [ListParagraph] Phát triển phần mềm: triển khai theo nhóm tài khoản, catalog, đặt hàng, thanh toán, kho, vận hành đơn và chăm sóc khách hàng.
+P0159 [ListParagraph] Kiểm thử và đánh giá: kiểm tra các chức năng và quy tắc nghiệp vụ, đặc biệt là phân quyền, kiểm tra tồn kho và tính toán đơn hàng.
+P0160 [Heading2] 1.7 Ý nghĩa và đóng góp của đề tài
+P0161 [normal] GreenFarm cung cấp nền tảng tập trung cho mua bán nông sản và vận hành cửa hàng. Các đóng góp được xem xét trên chức năng đã xây dựng; hiệu quả sử dụng và kết quả kiểm thử cần được đánh giá bằng các trường hợp cụ thể.
+P0162 [normal] Các đóng góp chính của đề tài gồm:
+P0163 [ListParagraph] Tổ chức các chức năng xem sản phẩm, giỏ hàng, địa chỉ và đơn hàng trong một quy trình thống nhất.
+P0164 [ListParagraph] Cung cấp công cụ quản trị tài khoản, catalog, nguồn cung và kho theo lô.
+P0165 [ListParagraph] Kết nối xử lý đơn, thanh toán và giao nhận theo quyền; hỗ trợ chăm sóc sau mua và tư vấn thông tin công khai.
+P0166 [ListParagraph] Kiểm tra lại tồn kho và tính toán giá trị đơn hàng ở phía máy chủ khi đặt hàng.
+P0167 [ListParagraph] Lưu lịch sử đơn hàng cùng thông tin sản phẩm và người nhận tại thời điểm giao dịch.
+P0168 [ListParagraph] Áp dụng xác thực JWT, phân quyền và các ràng buộc dữ liệu trong các thao tác nghiệp vụ.
+P0169 [ListParagraph] Vận dụng kiến thức về kỹ thuật phần mềm, phát triển web, cơ sở dữ liệu và bảo mật vào một hệ thống có tính ứng dụng thực tế.
+P0170 [Heading2] 1.8 Bố cục báo cáo
+P0171 [normal] Báo cáo được tổ chức thành sáu chương. Chương 1 trình bày bối cảnh, bài toán, mục tiêu và phạm vi; các chương tiếp theo gồm:
+P0172 [ListParagraph] Chương 2 – Cơ sở lý thuyết và công nghệ: trình bày kiến thức nền tảng và các công nghệ được sử dụng để xây dựng GreenFarm.
+P0173 [ListParagraph] Chương 3 – Phân tích và thiết kế hệ thống: trình bày yêu cầu, tác nhân, use case, kiến trúc, thiết kế cơ sở dữ liệu, API và giao diện.
+P0174 [ListParagraph] Chương 4 – Triển khai hệ thống: mô tả môi trường phát triển và các chức năng chính đã xây dựng.
+P0175 [ListParagraph] Chương 5 – Kiểm thử và đánh giá: trình bày cách kiểm tra hệ thống, kết quả và đánh giá mức độ đáp ứng yêu cầu.
+P0176 [ListParagraph] Chương 6 – Kết luận và hướng phát triển: tổng kết kết quả, nêu hạn chế và đề xuất các hướng mở rộng.
+P0177 [normal] Từ bài toán và phạm vi trên, chương 2 trình bày các nền tảng về thương mại điện tử nông sản, kiến trúc web, giao dịch, bảo mật và AI. Những cơ sở này giải thích các lựa chọn công nghệ và làm tiền đề cho thiết kế hệ thống ở chương 3.
+P0179 [Title] CHƯƠNG 2 CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ
+P0181 [normal] Trên cơ sở bài toán và phạm vi đã xác định ở chương 1, chương này trình bày nền tảng về thương mại điện tử nông sản, kiến trúc phần mềm, dữ liệu, bảo mật và trí tuệ nhân tạo. Các công nghệ được lựa chọn cho GreenFarm được giới thiệu gắn với nghiệp vụ và cấu hình local của hệ thống.
+P0182 [Heading2] 2.1 Cơ sở lý thuyết về thương mại điện tử nông sản
+P0183 [Heading3] 2.1.1 Hệ thống thương mại điện tử
+P0184 [normal] Hệ thống thương mại điện tử là hệ thống thông tin hỗ trợ giới thiệu sản phẩm, tiếp nhận yêu cầu mua hàng và tổ chức các hoạt động liên quan thông qua môi trường mạng. Trong website bán hàng, giao diện sản phẩm là điểm tiếp xúc ban đầu; phía sau còn có nghiệp vụ quản lý khách hàng, giỏ hàng, đơn hàng, thanh toán, giao nhận và chăm sóc sau mua.
+P0185 [normal] Trong GreenFarm, khách tìm sản phẩm, chọn số lượng, đặt hàng và theo dõi đơn. Cửa hàng quản lý catalog, nguồn cung, tồn kho, ưu đãi và yêu cầu hỗ trợ. Dữ liệu giữa các khâu cần thống nhất để tránh bán hàng hết tồn hoặc ghi nhận sai thanh toán.
+P0186 [normal] GreenFarm là mô hình cửa hàng bán trực tiếp cho người tiêu dùng. Nhà cung cấp phục vụ quản lý nhập hàng; hệ thống không tổ chức gian hàng và chia doanh thu cho nhiều nhà bán.
+P0187 [Heading3] 2.1.2 Đặc điểm của nông sản trong kinh doanh trực tuyến
+P0188 [normal] Nông sản có những đặc điểm ảnh hưởng trực tiếp đến thiết kế phần mềm. Sản phẩm có thể được bán theo kilôgam, túi hoặc hộp; thời gian bảo quản và chất lượng phụ thuộc từng loại hàng. Với các lô có hạn sử dụng, số lượng còn trong kho chưa chắc đã là số lượng có thể tiếp tục bán.
+P0189 [normal] Thông tin sản phẩm gồm tên, đơn vị, giá, ảnh, nguồn gốc, chứng nhận và cách bảo quản khi có dữ liệu. Các trường này hỗ trợ người mua lựa chọn; phần mềm không thay thế việc kiểm định chất lượng và xác minh chứng nhận.
+P0190 [Caption] Bảng 2.1 Đặc điểm nghiệp vụ nông sản và yêu cầu đối với hệ thống
+P0191 [normal] Đặc điểm
+P0192 [normal] Yêu cầu đối với hệ thống
+P0193 [normal] Vận dụng trong GreenFarm
+P0194 [normal] Có nhiều đơn vị bán
+P0195 [normal] Gắn giá và số lượng với đơn vị
+P0196 [normal] Hiển thị đơn vị trên catalog và đơn
+P0197 [normal] Hàng có hạn sử dụng
+P0198 [normal] Phân biệt tồn vật lý và hàng còn bán được
+P0199 [normal] Theo dõi hạn dùng, trạng thái lô
+P0200 [normal] Nhiều lần nhập cùng sản phẩm
+P0201 [normal] Ghi nhận riêng từng đợt nhập
+P0202 [normal] Quản lý lô và nhà cung cấp
+P0203 [normal] Giá, mô tả có thể thay đổi
+P0204 [normal] Bảo toàn thông tin lúc mua
+P0205 [normal] Lưu bản chụp trong đơn
+P0206 [normal] Nhiều khách cùng đặt
+P0207 [normal] Kiểm soát số lượng đồng thời
+P0208 [normal] Khóa dữ liệu trong giao dịch
+P0209 [normal] Mua hàng từ xa
+P0210 [normal] Cung cấp thông tin và phản hồi
+P0211 [normal] Nguồn gốc, đánh giá, liên hệ
+P0212 [Heading3] 2.1.3 Giỏ hàng và quy trình đặt hàng
+P0213 [normal] Giỏ hàng biểu diễn nhu cầu mua tạm thời. Mỗi dòng giỏ tham chiếu một sản phẩm và số lượng mong muốn. Giỏ chưa phải đơn hàng đã được cửa hàng chấp nhận; giá, trạng thái bán và số lượng khả dụng có thể thay đổi từ khi thêm giỏ đến lúc thanh toán.
+P0214 [normal] Checkout kiểm tra lại giá, số lượng, địa chỉ, giao nhận và ưu đãi tại máy chủ. Dù đã có bản xem trước trên giao diện, yêu cầu tạo đơn vẫn phải được xác minh để tránh sử dụng dữ liệu cũ.
+P0215 [normal] GreenFarm hỗ trợ khách có tài khoản và khách vãng lai. Phiên khách quản lý giỏ và hỗ trợ gộp giỏ khi đăng nhập. Tra cứu đơn khách cần thông tin xác minh riêng, không chỉ dựa vào mã đơn.
+P0216 [normal] Tổng thanh toán bằng tiền hàng cộng phí vận chuyển, trừ giảm giá hợp lệ và điểm sử dụng. Backend kiểm tra giới hạn và tính lại toàn bộ số tiền, không lấy tổng do trình duyệt gửi làm kết quả quyết định.
+P0217 [normal]  [IMAGES:1]
+P0218 [Caption] Hình 2.1 Chu trình nghiệp vụ bán hàng trực tuyến ở mức khái quát
+P0219 [normal] Hình 2.1 thể hiện quan hệ giữa mua hàng và vận hành cửa hàng. Thanh toán, trạng thái đơn và giao nhận có liên quan nhưng cần được theo dõi riêng; xác nhận thu tiền không tự động có nghĩa đã giao hàng.
+P0220 [Heading3] 2.1.4 Quản lý tồn kho theo lô và nguyên tắc FEFO
+P0221 [normal] Quản lý theo lô ghi nhận riêng từng nhóm hàng nhập có chung thông tin như thời điểm nhập, nhà cung cấp, giá nhập và hạn sử dụng. Một sản phẩm có thể có nhiều lô với thời hạn bảo quản khác nhau.
+P0222 [normal] FEFO (First Expired First Out) ưu tiên xuất lô hết hạn sớm nhất để hạn chế hao hụt hàng dễ hỏng. Tiêu chí này khác FIFO, vốn ưu tiên thứ tự nhập hàng; lô nhập trước không nhất thiết hết hạn trước.
+P0223 [normal] GreenFarm theo dõi lượng vật lý còn lại và lượng đã giữ cho đơn. Với lô còn hạn, lượng khả dụng bằng lượng còn lại trừ lượng đã giữ. Khi xử lý đơn, hàng giữ chuyển thành hàng xuất; khi hủy, hệ thống giải phóng hoặc hoàn hàng theo trạng thái thực tế.
+P0224 [Heading3] 2.1.5 Vòng đời đơn hàng và thanh toán
+P0225 [normal] Vòng đời đơn hàng mô tả trạng thái từ khi tiếp nhận đến khi hoàn tất hoặc hủy. Kiểm soát chuyển trạng thái ngăn những thao tác không phù hợp, chẳng hạn đánh dấu giao thành công khi chưa giao hoặc phân công người giao cho đơn chưa sẵn sàng.
+P0226 [normal] GreenFarm quản lý các bước tiếp nhận, xử lý, sẵn sàng giao, đang giao, giao thành công và hoàn tất; đồng thời ghi nhận hủy hoặc giao thất bại. Lịch sử trạng thái cho phép tra cứu diễn biến. Các thay đổi tồn kho, coupon và thanh toán phải được thực hiện theo điều kiện của từng bước.
+P0227 [normal] COD thu tiền khi giao hàng. Thanh toán trực tuyến chuyển người mua tới cổng và nhận callback; backend kiểm tra chữ ký, mã giao dịch và số tiền trước khi ghi nhận. GreenFarm tích hợp VNPAY với cấu hình mặc định sandbox để kiểm thử.
+P0228 [Heading3] 2.1.6 Chăm sóc khách hàng và chương trình tích điểm
+P0229 [normal] Chăm sóc khách hàng bao gồm cung cấp thông tin trước mua, hỗ trợ theo dõi đơn, tiếp nhận phản hồi và xử lý yêu cầu sau mua. Đánh giá sản phẩm cần gắn với trải nghiệm mua hợp lệ để hạn chế phản hồi không phản ánh giao dịch thực tế.
+P0230 [normal] Điểm thưởng có thể đổi thành giảm giá nên cần lịch sử cộng, trừ, hoàn và điều kiện áp dụng. GreenFarm kiểm soát xử lý lặp để một sự kiện xác nhận đơn hoặc đánh giá không cấp điểm nhiều lần.
+P0231 [Heading2] 2.2 Cơ sở lý thuyết về kiến trúc phần mềm
+P0232 [Heading3] 2.2.1 Mô hình client server
+P0233 [normal] Mô hình client server phân chia ứng dụng thành bên cung cấp giao diện và bên xử lý yêu cầu. Trình duyệt đảm nhiệm tương tác; máy chủ kiểm tra dữ liệu, thực hiện nghiệp vụ và đọc ghi dữ liệu. Sự phân chia giúp giao diện và phần xử lý có thể phát triển, triển khai riêng [1].
+P0234 [normal] GreenFarm sử dụng Next.js và React ở frontend, Spring Boot ở backend. Hai thành phần trao đổi qua API. MySQL được backend truy cập, không công khai trực tiếp để trình duyệt truy vấn. Các dịch vụ thanh toán, lưu ảnh và AI được kết nối theo trách nhiệm của từng thành phần.
+P0235 [normal] Khi frontend và backend ở hai tên miền khác nhau, backend cần cho phép nguồn frontend thích hợp qua CORS. CORS là cơ chế kiểm soát truy cập của trình duyệt; không thay thế xác thực và phân quyền tại API.
+P0236 [normal]  [IMAGES:1]
+P0237 [Caption] Hình 2.2 Mô hình giao tiếp giữa các thành phần GreenFarm
+P0238 [Heading3] 2.2.2 Kết xuất giao diện và tương tác trong ứng dụng web
+P0239 [normal] Ứng dụng web hiện đại có thể kết hợp nội dung kết xuất phía máy chủ với tương tác phía trình duyệt. Trong Next.js App Router, Server Components và Client Components có vai trò khác nhau; thành phần cần trạng thái tương tác, sự kiện hoặc API của trình duyệt được đặt ở phía client phù hợp [2].
+P0240 [normal] GreenFarm kết hợp các cơ chế kết xuất của Next.js với component tương tác, thay vì chỉ có SPA thuần phía trình duyệt. Các thao tác liên quan tiền, quyền và kho luôn được kiểm tra tại backend.
+P0241 [Heading3] 2.2.3 Kiến trúc REST và giao tiếp HTTP
+P0242 [normal] REST là phong cách kiến trúc cho hệ thống phân tán được Roy Fielding trình bày. Phân tách client server, yêu cầu tự chứa thông tin cần để xử lý và giao diện thống nhất là những nền tảng để tổ chức trao đổi tài nguyên trên Web [1].
+P0243 [normal] Trong API theo hướng REST, tài nguyên được định danh bằng URI và phương thức HTTP diễn đạt thao tác. GreenFarm có các nhóm sản phẩm, giỏ, đơn và tài khoản. Dữ liệu chủ yếu ở dạng JSON; phản hồi kèm mã HTTP giúp giao diện phân biệt thành công, lỗi đầu vào, thiếu xác thực hoặc không đủ quyền.
+P0244 [Caption] Bảng 2.2 Phương thức HTTP và ví dụ trong GreenFarm
+P0245 [normal] Phương thức
+P0246 [normal] Ý nghĩa thường dùng
+P0247 [normal] Ví dụ trong dự án
+P0248 [normal] GET
+P0249 [normal] Đọc tài nguyên
+P0250 [normal] /api/orders
+P0251 [normal] POST
+P0252 [normal] Tạo tài nguyên hoặc thực hiện nghiệp vụ
+P0253 [normal] /api/orders
+P0254 [normal] PUT
+P0255 [normal] Cập nhật theo hợp đồng API
+P0256 [normal] /api/shipping-addresses/{id}
+P0257 [normal] PATCH
+P0258 [normal] Cập nhật một phần hoặc trạng thái
+P0259 [normal] /api/admin/orders/{id}/status
+P0260 [normal] DELETE
+P0261 [normal] Xóa tài nguyên được phép xóa
+P0262 [normal] /api/shipping-addresses/{id}
+P0263 [normal] Kiểm tra JSON và kiểm tra nghiệp vụ là hai bước riêng. Yêu cầu đúng định dạng vẫn bị từ chối nếu sai quyền sở hữu hoặc thiếu hàng. Tạo đơn bằng POST cần cơ chế chống lặp theo nghiệp vụ.
+P0264 [Heading3] 2.2.4 Kiến trúc phân lớp
+P0265 [normal] Backend GreenFarm tổ chức Controller tiếp nhận HTTP và chuyển dữ liệu tới Service; Service xử lý điều kiện nghiệp vụ và điều phối giao dịch; Repository đọc ghi qua JPA. Entity ánh xạ đối tượng tới bảng, còn DTO mô tả dữ liệu đầu vào và đầu ra API.
+P0266 [normal] Khi tạo đơn, Controller nhận lựa chọn; Service kiểm tra địa chỉ, hàng, kho và ưu đãi rồi phối hợp Repository lưu dữ liệu. Quy tắc chung được tập trung ở service để hạn chế sai lệch giữa các luồng mua hàng.
+P0267 [Heading3] 2.2.5 Quản lý trạng thái phía client
+P0268 [normal] Trạng thái client gồm giao diện, biểu mẫu, phiên và dữ liệu máy chủ. Trạng thái giao diện có tab hoặc hộp thoại đang mở; biểu mẫu có giá trị đang nhập. Sản phẩm, giỏ và đơn thuộc trạng thái máy chủ vì có thể được thay đổi bởi người khác hoặc tiến trình backend.
+P0269 [normal] TanStack Query hỗ trợ lấy, lưu đệm và đồng bộ dữ liệu máy chủ. Sau một thay đổi thành công, ứng dụng có thể làm mất hiệu lực truy vấn liên quan để lấy lại dữ liệu [3]. GreenFarm kết hợp thư viện này với Zustand cho trạng thái dùng chung, React Hook Form và Zod cho biểu mẫu.
+P0270 [Heading2] 2.3 Cơ sở lý thuyết về dữ liệu và bảo mật
+P0271 [Heading3] 2.3.1 Cơ sở dữ liệu quan hệ
+P0272 [normal] Cơ sở dữ liệu quan hệ tổ chức dữ liệu thành bảng, mỗi dòng là một bản ghi và mỗi cột mô tả thuộc tính. Khóa chính xác định bản ghi, khóa ngoại liên kết bảng, còn ràng buộc duy nhất ngăn trùng lặp ở những trường cần bảo đảm tính duy nhất.
+P0273 [normal] GreenFarm có nhiều quan hệ rõ ràng: một người dùng có nhiều địa chỉ và đơn; một đơn có nhiều dòng sản phẩm; một sản phẩm có nhiều ảnh và lô nhập; một vai trò có nhiều quyền. Mô hình quan hệ phù hợp để biểu diễn liên kết và truy vấn tổng hợp phục vụ quản trị.
+P0274 [normal] MySQL lưu dữ liệu nghiệp vụ. Với bảng InnoDB, giao dịch và khóa hỗ trợ xử lý đồng thời [4]. Chỉ mục được xây dựng theo nhu cầu tra cứu như lọc trạng thái hoặc tìm đơn theo người dùng; việc thêm chỉ mục cũng phát sinh chi phí ghi và dung lượng.
+P0275 [Heading3] 2.3.2 Giao dịch và tính nhất quán
+P0276 [normal] Giao dịch là tập hợp thao tác dữ liệu được xử lý như một đơn vị công việc. ACID gồm tính nguyên tử, nhất quán, cô lập và bền vững. Tính nguyên tử yêu cầu các bước liên quan cùng xác nhận hoặc hủy khi có lỗi; tính cô lập hỗ trợ kiểm soát tác động giữa các thao tác đồng thời [4].
+P0277 [normal] Khi tạo đơn, hệ thống phải ghi đơn hàng, các dòng sản phẩm, phân bổ kho, thông tin thanh toán và lượt dùng ưu đãi. Nếu lưu được đơn nhưng không giữ được hàng, dữ liệu không phản ánh đúng cam kết bán. Spring cung cấp quản lý giao dịch khai báo để nhóm các thao tác theo ranh giới nghiệp vụ [5].
+P0278 [normal] Khóa dữ liệu điều phối truy cập đồng thời. Hai khách cùng mua số hàng cuối không thể chỉ đọc tồn độc lập rồi cùng ghi giảm. GreenFarm kiểm tra và điều phối tồn trong giao dịch để hạn chế bán vượt số lượng khả dụng. Tính đúng đắn còn phụ thuộc cách đặt ranh giới giao dịch và truy cập dữ liệu.
+P0279 [normal] Giao dịch database không tự bao phủ dịch vụ ngoài. Email thất bại cần gửi lại riêng; rollback MySQL không tự hủy tác động đã phát sinh tại cổng thanh toán.
+P0280 [Heading3] 2.3.3 Bản chụp dữ liệu và xử lý lặp
+P0281 [normal] Bản chụp dữ liệu, thường gọi là snapshot, lưu giá trị tại thời điểm phát sinh nghiệp vụ. Với đơn hàng, tên sản phẩm, đơn vị, đơn giá và thông tin người nhận cần được bảo toàn để thay đổi catalog hoặc địa chỉ sau này không làm đổi nội dung đơn cũ.
+P0282 [normal] Idempotency bảo đảm xử lý lặp không tạo tác động nghiệp vụ bổ sung. GreenFarm dùng khóa checkout cho khách vãng lai và kiểm soát callback để hạn chế tạo đơn, trừ kho hoặc ghi nhận thanh toán hai lần.
+P0283 [Heading3] 2.3.4 Xác thực bằng JWT và quản lý phiên
+P0284 [normal] Xác thực xác định danh tính người gửi yêu cầu. JWT biểu diễn tập claim theo RFC 7519; dạng có chữ ký thường gồm header, payload và signature. Chữ ký hỗ trợ phát hiện sửa đổi; payload được mã hóa biểu diễn không có nghĩa đã được mã hóa bảo mật [6].
+P0285 [normal] Backend kiểm tra mật khẩu, trạng thái tài khoản và cổng đăng nhập, rồi cấp access token cùng refresh token. Các yêu cầu được bảo vệ gửi access token trong header Authorization dạng Bearer để backend xác minh.
+P0286 [normal] Access token có thời hạn; refresh token phục vụ làm mới phiên. GreenFarm xoay refresh token và thu hồi phiên khi đăng xuất hoặc đổi mật khẩu, kết hợp kiểm tra trạng thái tài khoản.
+P0287 [normal]  [IMAGES:1]
+P0288 [Caption] Hình 2.3 Luồng xác thực và kiểm tra quyền ở mức khái quát
+P0289 [Heading3] 2.3.5 Phân quyền theo vai trò và quyền sở hữu
+P0290 [normal] Phân quyền theo vai trò, hay RBAC, gắn nhóm trách nhiệm với tập quyền. GreenFarm có customer, staff, delivery_staff và admin. Khách chưa đăng nhập dùng các chức năng công khai trong phạm vi phiên khách, không được coi là có quyền của tài khoản khách hàng.
+P0291 [Caption] Bảng 2.3 Vai trò và phạm vi trách nhiệm khái quát
+P0292 [normal] Vai trò
+P0293 [normal] Trách nhiệm
+P0294 [normal] Giới hạn cần kiểm tra
+P0295 [normal] Khách vãng lai
+P0296 [normal] Xem hàng, dùng giỏ khách, đặt và tra cứu đơn khách
+P0297 [normal] Phiên khách và thông tin xác minh
+P0298 [normal] customer
+P0299 [normal] Mua hàng, quản lý hồ sơ, địa chỉ, đơn, đánh giá, điểm
+P0300 [normal] Dữ liệu thuộc tài khoản
+P0301 [normal] staff
+P0302 [normal] Xử lý đơn, liên hệ, thao tác kho được cấp
+P0303 [normal] Quyền và điều kiện nghiệp vụ
+P0304 [normal] delivery_staff
+P0305 [normal] Nhận và cập nhật giao nội bộ
+P0306 [normal] Đơn được phân công
+P0307 [normal] admin
+P0308 [normal] Quản lý người dùng, hàng hóa, kho, vận hành
+P0309 [normal] Quyền từng API và lịch sử thay đổi
+P0310 [normal] Quyền sở hữu bổ sung cho vai trò. Hai khách hàng cùng vai trò không được xem đơn của nhau. Người giao chỉ được nhận và cập nhật đơn phân công cho mình. Phân quyền phải kết hợp danh tính, nhóm quyền và quan hệ giữa tài khoản với dữ liệu.
+P0311 [Heading3] 2.3.6 Bảo vệ dữ liệu và thông tin nhạy cảm
+P0312 [normal] Dữ liệu nhạy cảm gồm mật khẩu, token, thông tin nhận hàng, khóa dịch vụ và giao dịch. Mật khẩu cần lưu dạng băm một chiều thích hợp để đối chiếu, thay vì lưu nguyên văn hoặc thiết kế chức năng giải mã. Spring Security cung cấp PasswordEncoder; GreenFarm cấu hình BCrypt cho mục đích này [7].
+P0313 [normal] Khóa JWT, thông tin MySQL, bí mật thanh toán và khóa Gemini được tách khỏi mã nguồn bằng biến môi trường. Cấu hình đưa vào JavaScript phía trình duyệt phải được xem là công khai; chỉ các giá trị như địa chỉ API mới phù hợp để công bố ở frontend.
+P0314 [normal] Bảo vệ dữ liệu còn gồm giới hạn đăng nhập sai, kiểm tra đầu vào, quyền sở hữu, kiểm soát tệp tải và không trả dấu vết lỗi nội bộ. Khi triển khai Internet cần HTTPS. Lưu token trong trình duyệt cũng đặt ra yêu cầu hạn chế XSS; có token không tự làm ứng dụng an toàn.
+P0315 [Heading3] 2.3.7 Quản lý phiên bản cấu trúc dữ liệu
+P0316 [normal] GreenFarm dùng migration SQL có phiên bản do Flyway quản lý. Database mới khởi tạo từ schema nền rồi áp dụng thay đổi theo thứ tự. Database tồn tại có thể baseline phù hợp để không tạo lại bảng cũ. Migration đã chạy cần giữ ổn định; thay đổi tiếp theo được viết thành phiên bản mới.
+P0317 [Heading2] 2.4 Cơ sở lý thuyết về trí tuệ nhân tạo trong tư vấn mua hàng
+P0318 [Heading3] 2.4.1 Trí tuệ nhân tạo tạo sinh và mô hình ngôn ngữ
+P0319 [normal] Trí tuệ nhân tạo tạo sinh tạo nội dung từ đầu vào. Với trợ lý văn bản, mô hình ngôn ngữ tiếp nhận câu hỏi cùng ngữ cảnh và sinh phản hồi theo yêu cầu. Gemini API cung cấp khả năng sinh văn bản, được GreenFarm sử dụng cho hội thoại tư vấn [8].
+P0320 [normal] Diễn đạt tự nhiên phù hợp với hỏi loại rau, giá hoặc chính sách mua hàng. Tuy nhiên, đầu ra mô hình không tự có quyền xác nhận giao dịch hay thay đổi dữ liệu. AI trong GreenFarm hỗ trợ tư vấn; đặt hàng, tính tiền và kiểm tra quyền vẫn do mã chương trình xử lý.
+P0321 [normal] Đề tài tích hợp mô hình có sẵn qua API, tập trung vào điều phối câu hỏi, lựa chọn ngữ cảnh và kiểm soát phản hồi; không tự huấn luyện mô hình ngôn ngữ.
+P0322 [Heading3] 2.4.2 Prompt và ngữ cảnh nghiệp vụ
+P0323 [normal] Prompt là hướng dẫn gửi tới mô hình để xác định nhiệm vụ và cách trả lời. Với trợ lý mua sắm, prompt cần xác định vai trò, phạm vi tư vấn, dữ liệu được dùng và cách phản hồi khi thiếu thông tin.
+P0324 [normal] Ngữ cảnh phải được tạo từ dữ liệu đáng tin cậy. Nếu chỉ gửi câu hỏi mà không có catalog, mô hình có thể trả thông tin không khớp hàng hóa. GreenFarm tạo ngữ cảnh ở backend từ sản phẩm công khai và chính sách; frontend không tự khai báo giá hay tồn kho làm căn cứ tư vấn.
+P0325 [Heading3] 2.4.3 Tư vấn dựa trên dữ liệu công khai
+P0326 [normal] Phạm vi dữ liệu đưa vào mô hình được giới hạn ở thông tin được phép hiển thị công khai. Với GreenFarm, đó là sản phẩm đang hiển thị, giá, tồn kho và chính sách. Tài khoản, đơn riêng, doanh thu, nhân sự và cấu hình nội bộ không thuộc phạm vi tư vấn.
+P0327 [normal] Lịch sử hội thoại giúp hiểu câu hỏi tiếp nối nhưng cần giới hạn và tách theo chủ thể. GreenFarm phân biệt lịch sử tài khoản với phiên khách. Backend lưu giá trị băm token phiên chat khách để hạn chế lưu token thô trong database.
+P0328 [normal]  [IMAGES:1]
+P0329 [Caption] Hình 2.4 Luồng cung cấp ngữ cảnh và phản hồi của trợ lý GreenFarm
+P0330 [Heading3] 2.4.4 Bảo vệ dữ liệu khi tích hợp AI
+P0331 [normal] Câu hỏi có thể chứa email, số điện thoại hoặc thông tin thanh toán. Trước khi lưu và gửi AI, hệ thống cần giảm dữ liệu không cần thiết. GreenFarm che một số mẫu thông tin cá nhân trong hội thoại và lọc lại lịch sử khi tạo ngữ cảnh.
+P0332 [normal] Yêu cầu tiết lộ cấu hình hoặc dữ liệu cá nhân phải bị từ chối. Lọc nội dung và hướng dẫn mô hình giúp giảm rủi ro prompt injection nhưng không bảo đảm loại bỏ mọi cách khai thác.
+P0333 [normal] Khóa AI chỉ đặt ở backend. Phản hồi được kiểm soát khi hiển thị; thẻ sản phẩm được đối chiếu catalog, không mặc nhiên tin mọi nội dung mô hình tạo ra.
+P0334 [Heading3] 2.4.5 Hạn chế và cơ chế dự phòng
+P0335 [normal] Chất lượng phản hồi có thể thay đổi theo cách hỏi, ngữ cảnh và phiên bản mô hình. Mô hình có thể suy diễn sai hoặc tạo thông tin thiếu căn cứ. API ngoài có thể lỗi, chậm hoặc không sẵn sàng, ảnh hưởng trải nghiệm tư vấn.
+P0336 [normal] GreenFarm trả lời dự phòng bằng catalog và chính sách khi chưa có khóa Gemini hoặc dịch vụ lỗi. Cách này duy trì hỗ trợ cơ bản, nhưng không bảo đảm linh hoạt tương đương mô hình ngôn ngữ.
+P0337 [normal] AI chỉ hỗ trợ tư vấn, không quyết định tiền, quyền hay trạng thái giao dịch. Độ chính xác cần được đánh giá bằng bộ câu hỏi và tiêu chí cụ thể.
+P0338 [Heading2] 2.5 Các công nghệ sử dụng
+P0339 [Heading3] 2.5.1 Tổng quan công nghệ
+P0340 [normal] Các công nghệ theo cấu hình GreenFarm local được tổng hợp trong Bảng 2.4. Phiên bản là khai báo trong dự án; những phụ thuộc theo dải được quản lý thêm bằng tệp lock.
+P0341 [Caption] Bảng 2.4 Các công nghệ chính sử dụng trong GreenFarm
+P0342 [normal] Nhóm
+P0343 [normal] Công nghệ và phiên bản khai báo
+P0344 [normal] Vai trò
+P0345 [normal] Giao diện
+P0346 [normal] Next.js 16.3.3, React 19.2.4
+P0347 [normal] Trang, điều hướng, component
+P0348 [normal] Ngôn ngữ frontend
+P0349 [normal] TypeScript 5.9.3
+P0350 [normal] Kiểm tra kiểu dữ liệu
+P0351 [normal] Định dạng giao diện
+P0352 [normal] Tailwind CSS 4.3.3
+P0353 [normal] Giao diện responsive
+P0354 [normal] Dữ liệu frontend
+P0355 [normal] TanStack Query 5.102.3, Axios 1.19.0
+P0356 [normal] Truy cập và đồng bộ API
+P0357 [normal] Trạng thái, biểu mẫu
+P0358 [normal] Zustand 5.0.15, React Hook Form 7.86.0, Zod 4.4.3
+P0359 [normal] Trạng thái và kiểm tra đầu vào
+P0360 [normal] Backend
+P0361 [normal] Java 21, Spring Boot 4.1.0
+P0362 [normal] API và nghiệp vụ
+P0363 [normal] Bảo mật
+P0364 [normal] Spring Security, JJWT 0.12.6, BCrypt
+P0365 [normal] Xác thực, kiểm tra quyền
+P0366 [normal] Dữ liệu
+P0367 [normal] MySQL 8.0.44 trong Compose, Spring Data JPA
+P0368 [normal] Lưu trữ và truy cập dữ liệu
+P0369 [normal] Migration
+P0370 [normal] Flyway, SQL có phiên bản
+P0371 [normal] Quản lý thay đổi schema
+P0372 [normal] Hình ảnh
+P0373 [normal] Cloudinary SDK 2.4.0 hoặc thư mục upload
+P0374 [normal] Ảnh sản phẩm, danh mục, avatar
+P0375 [normal] Dịch vụ nghiệp vụ
+P0376 [normal] VNPAY, GHN, SMTP
+P0377 [normal] Thanh toán, giao nhận, email
+P0378 [normal] Trợ lý tư vấn
+P0379 [normal] Gemini API
+P0380 [normal] Phản hồi theo dữ liệu công khai
+P0381 [normal] Kiểm thử, hợp đồng
+P0382 [normal] Spring Boot Test, Testcontainers 1.20.6, OpenAPI
+P0383 [normal] Kiểm thử và mô tả API
+P0384 [normal] Môi trường local
+P0385 [normal] Docker, Docker Compose, Node.js
+P0386 [normal] Chạy backend, MySQL và frontend local
+P0387 [Heading3] 2.5.2 Công nghệ frontend
+P0388 [normal] Next.js tổ chức trang, layout và điều hướng trên nền React. GreenFarm dùng App Router, chia các khu vực khách hàng, quản trị, nhân viên và giao hàng theo tuyến đường. React hỗ trợ component tái sử dụng; TypeScript kiểm tra kiểu dữ liệu.
+P0389 [normal] Tailwind CSS định dạng giao diện responsive; Axios và TanStack Query truy cập, đồng bộ API; Zustand quản lý trạng thái chung. React Hook Form và Zod hỗ trợ biểu mẫu. Kiểm tra phía client cải thiện trải nghiệm, không thay thế xác minh tại backend.
+P0390 [Heading3] 2.5.3 Công nghệ backend
+P0391 [normal] Java 21 và Spring Boot 4.1.0 xây dựng backend với Web MVC, validation, JPA, bảo mật và email. Controller, Service, Repository tách trách nhiệm; nghiệp vụ tạo đơn và phân bổ kho được điều phối tại service.
+P0392 [normal] Spring Security kết hợp bộ lọc JWT với kiểm tra quyền. Spring Data JPA ánh xạ và truy cập dữ liệu; springdoc cung cấp hợp đồng OpenAPI cùng Swagger. Lombok giảm mã lặp trong lớp Java.
+P0393 [Heading3] 2.5.4 Công nghệ dữ liệu và lưu trữ
+P0394 [normal] MySQL lưu dữ liệu nghiệp vụ; Flyway quản lý migration và JPA hỗ trợ truy cập. Ràng buộc SQL bảo vệ toàn vẹn dữ liệu.
+P0395 [normal] Ảnh được lưu trên Cloudinary khi có cấu hình hoặc trong thư mục upload local; database giữ đường dẫn. Docker Compose có volume cho MySQL và upload để dữ liệu tồn tại khi tạo lại container. Volume vẫn cần sao lưu độc lập.
+P0396 [Heading3] 2.5.5 Công nghệ tích hợp dịch vụ ngoài
+P0397 [normal] VNPAY hỗ trợ thanh toán trực tuyến, backend xác minh chữ ký callback; sandbox phục vụ kiểm thử. GHN hỗ trợ giao nhận bên ngoài, tách với luồng phân công nhân viên giao nội bộ.
+P0398 [normal] SMTP gửi hóa đơn và hỗ trợ retry; Gemini phục vụ tư vấn, Cloudinary lưu ảnh. Thông tin xác thực đặt tại backend, các chức năng hoạt động theo cấu hình dịch vụ thực tế.
+P0399 [Heading3] 2.5.6 Công nghệ kiểm thử và công cụ phát triển
+P0400 [normal] Spring Boot Test và Testcontainers hỗ trợ kiểm thử backend, gồm những tình huống cần MySQL thật. Frontend dùng ESLint và build Next.js để kiểm tra mã và cấu hình; các bước này không thay thế kiểm thử chức năng đầu cuối.
+P0401 [normal] Git quản lý mã nguồn, npm quản lý frontend và Maven build backend. Các ca kiểm thử và kết quả thực tế được trình bày tại chương 5.
+P0402 [Heading3] 2.5.7 Công nghệ đóng gói và môi trường local
+P0403 [normal] Docker đóng gói ứng dụng cùng môi trường chạy trong image và thực thi bằng container [9]. Dockerfile GreenFarm có nhiều giai đoạn: Maven xây dựng ứng dụng, JRE chạy JAR. Compose tổ chức backend, MySQL và volume cho local.
+P0404 [normal] Trong môi trường local, frontend chạy bằng Node.js tại cổng mặc định 3000; backend cung cấp API tại cổng 8080. MySQL trong mạng Docker dùng cổng 3306 và được ánh xạ ra cổng 3307 của máy host theo cấu hình mặc định. Địa chỉ và cổng có thể được thay đổi qua cấu hình dự án.
+P0405 [normal] Frontend mặc định gọi http://localhost:8080/api để lấy dữ liệu backend và MySQL local. VNPAY, GHN, SMTP, Cloudinary và Gemini hoạt động theo cấu hình dịch vụ thực tế.
+P0406 [normal] Những cơ sở trong chương xác lập cách xử lý giao dịch, tổ chức dữ liệu, phân quyền và tích hợp dịch vụ. Chương tiếp theo cụ thể hóa thành yêu cầu, tác nhân, use case, thiết kế dữ liệu, API và giao diện.
+P0423 [Title] CHƯƠNG 3 PHÂN TÍCH THIẾT KẾ HỆ THỐNG
+P0424 [BodyText] Chương này xác định yêu cầu và thiết kế hệ thống kinh doanh nông sản trực tuyến GreenFarm. Nội dung được tổ chức từ phạm vi, tác nhân và quy tắc nghiệp vụ đến use case, kiến trúc, cơ sở dữ liệu, API và giao diện. Thiết kế tập trung vào tính nhất quán giữa đơn hàng, thanh toán và tồn kho; đồng thời hỗ trợ khách vãng lai, khách hàng có tài khoản và các bộ phận vận hành.
+P0425 [Heading2] 3.1 Phạm vi và tác nhân của hệ thống
+P0426 [ListParagraph] 3.1.1 Phạm vi hệ thống
+P0427 [BodyText] GreenFarm phục vụ hoạt động bán hàng của một đơn vị kinh doanh nông sản. Khách có thể tìm sản phẩm, đặt hàng và theo dõi đơn; bộ phận vận hành quản lý hàng hóa, kho, giao nhận và chăm sóc khách hàng. Hệ thống không tổ chức gian hàng cho nhiều nhà bán độc lập.
+P0428 [BodyText] Bảng 3.1. Phạm vi của hệ thống GreenFarm
+P0429 [TableParagraph] Khía cạnh
+P0430 [TableParagraph] Nội dung trong phạm vi
+P0431 [TableParagraph] Giới hạn
+P0432 [TableParagraph] Mua sắm
+P0433 [TableParagraph] Danh mục, tìm kiếm, bộ lọc, chi tiết, nguồn gốc, chứng nhận và bảo quản; giỏ hàng, yêu thích
+P0434 [TableParagraph] Không có sàn nhiều nhà bán hoặc đấu giá
+P0435 [TableParagraph] Tài khoản
+P0436 [TableParagraph] Đăng ký, đăng nhập theo vai trò, hồ sơ, avatar, đổi và khôi phục mật khẩu
+P0437 [TableParagraph] Chưa có đăng nhập Google hoặc quy trình xác minh email
+P0438 [TableParagraph] Đơn hàng
+P0439 [TableParagraph] Địa chỉ, xem trước tiền, đặt hàng tài khoản/khách, hóa đơn, lịch sử, hủy và yêu cầu hoàn tiền
+P0440 [TableParagraph] Khách vãng lai không có đầy đủ quyền lợi tài khoản
+P0441 [TableParagraph] Thanh toán
+P0442 [TableParagraph] COD, VNPAY, xác minh callback, hết hạn và hoàn tiền
+P0443 [TableParagraph] VNPAY sử dụng cấu hình sandbox của đề tài
+P0444 [TableParagraph] Kho và nguồn cung
+P0445 [TableParagraph] Nhà cung cấp, nhập lô, hạn dùng, giữ hàng, xuất FEFO, điều chỉnh và lịch sử
+P0446 [TableParagraph] Không có quản lý nhiều kho hoặc kế toán giá vốn đầy đủ
+P0447 [TableParagraph] Giao nhận
+P0448 [TableParagraph] Phân công giao nội bộ; báo phí, vận đơn, sự kiện và đối soát COD GHN
+P0449 [TableParagraph] GHN staging; một kiện ước tính và chỉ hàng đủ điều kiện
+P0450 [TableParagraph] Khuyến mại
+P0451 [TableParagraph] Coupon đơn/sản phẩm/danh mục, miễn phí vận chuyển, điểm thưởng
+P0452 [TableParagraph] Không có ví tiền hoặc quy đổi điểm thành tiền mặt
+P0453 [TableParagraph] Hỗ trợ và quản trị
+P0454 [TableParagraph] Đánh giá, liên hệ, thông báo SSE, báo cáo/CSV và chatbot Gemini
+P0455 [TableParagraph] Chatbot chỉ tư vấn dữ liệu công khai, không thao tác giao dịch
+P0456 [TableParagraph] Triển khai
+P0457 [TableParagraph] Frontend trên Vercel; backend và MySQL trên Railway; ảnh trên Cloudinary
+P0458 [TableParagraph] Mô hình triển khai đích của báo cáo; không đặt ra số liệu SLA chưa đo
+P0459 [ListParagraph] 3.1.2 Các tác nhân của hệ thống
+P0460 [BodyText] Các tác nhân nghiệp vụ gồm năm nhóm người dùng. Dịch vụ ngoài đóng vai trò tác nhân hỗ trợ; MySQL là thành phần lưu trữ bên trong kiến trúc, không phải người dùng của use case.
+P0461 [BodyText] Bảng 3.2. Các tác nhân của hệ thống
+P0462 [TableParagraph] Mã
+P0463 [TableParagraph] Tác nhân
+P0464 [TableParagraph] Vai trò và phạm vi truy cập
+P0465 [TableParagraph] ACT-01
+P0466 [TableParagraph] Khách vãng lai
+P0467 [TableParagraph] Xem nội dung công khai, giỏ theo phiên, đặt COD/VNPAY, tra cứu đơn bằng thông tin xác minh, gửi liên hệ và chat
+P0468 [TableParagraph] ACT-02
+P0469 [TableParagraph] Khách hàng
+P0470 [TableParagraph] Vai trò customer; sử dụng mua sắm, quản lý dữ liệu cá nhân, đánh giá, điểm và yêu cầu hoàn tiền
+P0471 [TableParagraph] ACT-03
+P0472 [TableParagraph] Nhân viên
+P0473 [TableParagraph] Vai trò staff; xử lý đơn, phân công giao nội bộ, sản phẩm theo quyền, liên hệ và điều chỉnh kho được phép
+P0474 [TableParagraph] ACT-04
+P0475 [TableParagraph] Nhân viên giao hàng
+P0476 [TableParagraph] Vai trò delivery_staff; chỉ nhận và cập nhật đơn nội bộ được phân công
+P0477 [TableParagraph] ACT-05
+P0478 [TableParagraph] Quản trị viên
+P0479 [TableParagraph] Vai trò admin; quản lý tài khoản, catalog, coupon, nguồn cung, kho, đơn, vận đơn, hoàn tiền và báo cáo
+P0480 [TableParagraph] ACT-06
+P0481 [TableParagraph] VNPAY
+P0482 [TableParagraph] Tiếp nhận thanh toán, gửi Return/IPN và xử lý yêu cầu hoàn tiền có chữ ký
+P0483 [TableParagraph] ACT-07
+P0484 [TableParagraph] GHN
+P0485 [TableParagraph] Báo phí, tạo/tra cứu/hủy/in vận đơn; gửi sự kiện giao hàng và chuyển tiền COD
+P0486 [TableParagraph] ACT-08
+P0487 [TableParagraph] Dịch vụ hỗ trợ
+P0488 [TableParagraph] SMTP gửi email; Cloudinary lưu ảnh; Gemini cung cấp phản hồi tư vấn
+P0489 [ListParagraph] 3.1.3 Sơ đồ ngữ cảnh
+P0490 [BodyText] Hình ngữ cảnh thể hiện GreenFarm là đầu mối xử lý nghiệp vụ. Trình duyệt gọi API của hệ thống; khóa VNPAY, GHN, SMTP, Cloudinary và Gemini được sử dụng tại backend.
+P0491 [normal]  [IMAGES:1]
+P0492 [BodyText] Hình 3.1. Sơ đồ ngữ cảnh hệ thống GreenFarm
+P0493 [Heading2] 3.2 Phân tích yêu cầu hệ thống
+P0494 [ListParagraph] 3.2.1 Yêu cầu chức năng
+P0495 [BodyText] Các yêu cầu được nhóm theo mục tiêu sử dụng. Mức ưu tiên Cao dành cho chức năng hình thành giao dịch và bảo vệ dữ liệu; mức Trung bình dành cho chức năng hỗ trợ trải nghiệm và quản trị.
+P0496 [BodyText] Bảng 3.3. Yêu cầu chức năng của GreenFarm
+P0497 [TableParagraph] Mã
+P0498 [TableParagraph] Yêu cầu
+P0499 [TableParagraph] Tác nhân
+P0500 [TableParagraph] Xử lý và kết quả chính
+P0501 [TableParagraph] Ưu tiên
+P0502 [TableParagraph] FR-01
+P0503 [TableParagraph] Tài khoản và phiên
+P0504 [TableParagraph] Khách, mọi vai trò
+P0505 [TableParagraph] Đăng ký customer; đăng nhập đúng cổng; refresh xoay vòng; đăng xuất thu hồi phiên
+P0506 [TableParagraph] Cao
+P0507 [TableParagraph] FR-02
+P0508 [TableParagraph] Hồ sơ và mật khẩu
+P0509 [TableParagraph] Người đã đăng nhập
+P0510 [TableParagraph] Cập nhật hồ sơ/ảnh; đổi mật khẩu; khôi phục qua email bằng token dùng một lần
+P0511 [TableParagraph] Cao
+P0512 [TableParagraph] FR-03
+P0513 [TableParagraph] Catalog
+P0514 [TableParagraph] Mọi khách
+P0515 [TableParagraph] Tìm/lọc/phân trang; xem danh mục, ảnh, giá, đơn vị, nguồn gốc, chứng nhận và bảo quản
+P0516 [TableParagraph] Cao
+P0517 [TableParagraph] FR-04
+P0518 [TableParagraph] Giỏ và yêu thích
+P0519 [TableParagraph] Khách, khách hàng
+P0520 [TableParagraph] Giỏ tài khoản hoặc phiên khách; kiểm tra số lượng/tồn; yêu thích dành cho customer
+P0521 [TableParagraph] Cao
+P0522 [TableParagraph] FR-05
+P0523 [TableParagraph] Gộp giỏ khách
+P0524 [TableParagraph] Khách hàng
+P0525 [TableParagraph] Gộp sau đăng nhập; khóa và kiểm tra cả giỏ; không cộng lặp cùng phiên
+P0526 [TableParagraph] Cao
+P0527 [TableParagraph] FR-06
+P0528 [TableParagraph] Địa chỉ và báo phí
+P0529 [TableParagraph] Khách, khách hàng
+P0530 [TableParagraph] Địa chỉ mặc định; chọn giao nội bộ/GHN; kiểm tra tuyến và điều kiện vận chuyển
+P0531 [TableParagraph] Cao
+P0532 [TableParagraph] FR-07
+P0533 [TableParagraph] Checkout và đặt hàng
+P0534 [TableParagraph] Khách, khách hàng
+P0535 [TableParagraph] Tính tiền tại server; giữ kho/coupon; lưu đơn, dòng hàng, thanh toán và lịch sử
+P0536 [TableParagraph] Cao
+P0537 [TableParagraph] FR-08
+P0538 [TableParagraph] Thanh toán
+P0539 [TableParagraph] Khách, khách hàng, VNPAY
+P0540 [TableParagraph] COD hoặc URL VNPAY; xác minh chữ ký/mã/số tiền; xử lý lặp và hết hạn
+P0541 [TableParagraph] Cao
+P0542 [TableParagraph] FR-09
+P0543 [TableParagraph] Theo dõi và hóa đơn
+P0544 [TableParagraph] Khách, khách hàng
+P0545 [TableParagraph] Xem đơn đã xác thực; trạng thái, lịch sử, vận đơn; xem/in hóa đơn và gửi email
+P0546 [TableParagraph] Cao
+P0547 [TableParagraph] FR-10
+P0548 [TableParagraph] Hủy và hoàn tiền
+P0549 [TableParagraph] Khách hàng, admin
+P0550 [TableParagraph] Hủy đơn chờ chưa trả tiền; gửi/duyệt yêu cầu; hoàn COD hoặc qua VNPAY
+P0551 [TableParagraph] Cao
+P0552 [TableParagraph] FR-11
+P0553 [TableParagraph] Vận hành đơn
+P0554 [TableParagraph] Staff, admin
+P0555 [TableParagraph] Xác nhận, chuẩn bị, sẵn sàng giao, giao lại; kiểm tra chuyển trạng thái
+P0556 [TableParagraph] Cao
+P0557 [TableParagraph] FR-12
+P0558 [TableParagraph] Giao hàng nội bộ
+P0559 [TableParagraph] Staff, admin, giao hàng
+P0560 [TableParagraph] Phân công người đang hoạt động; nhận đơn; giao thành công/thất bại và ghi lý do
+P0561 [TableParagraph] Cao
+P0562 [TableParagraph] FR-13
+P0563 [TableParagraph] Vận đơn GHN
+P0564 [TableParagraph] Admin, GHN
+P0565 [TableParagraph] Tạo, đồng bộ, hủy, in; nhận webhook; đối soát COD; chặn sự kiện cũ/lặp
+P0566 [TableParagraph] Cao
+P0567 [TableParagraph] FR-14
+P0568 [TableParagraph] Catalog quản trị
+P0569 [TableParagraph] Admin, staff theo quyền
+P0570 [TableParagraph] Quản lý danh mục/sản phẩm/ảnh; trạng thái bán, xuất xứ và thông số gói hàng
+P0571 [TableParagraph] Cao
+P0572 [TableParagraph] FR-15
+P0573 [TableParagraph] Nguồn cung và nhập kho
+P0574 [TableParagraph] Admin
+P0575 [TableParagraph] Quản lý nhà cung cấp; nhập lô có hạn dùng, giá nhập và người thực hiện
+P0576 [TableParagraph] Cao
+P0577 [TableParagraph] FR-16
+P0578 [TableParagraph] Vận hành kho
+P0579 [TableParagraph] Admin, staff
+P0580 [TableParagraph] Xem tồn/lô; FEFO; điều chỉnh, hư hỏng, hết hạn, trả hàng và lịch sử
+P0581 [TableParagraph] Cao
+P0582 [TableParagraph] FR-17
+P0583 [TableParagraph] Coupon và miễn phí giao
+P0584 [TableParagraph] Admin, người mua
+P0585 [TableParagraph] Thời hạn, phạm vi, lượt dùng, mức tối thiểu/tối đa; giữ/dùng/trả lượt theo đơn
+P0586 [TableParagraph] Cao
+P0587 [TableParagraph] FR-18
+P0588 [TableParagraph] Điểm GreenFarm Rewards
+P0589 [TableParagraph] Khách hàng
+P0590 [TableParagraph] Xem số dư/lịch sử; nhận điểm đơn/đánh giá; dùng điểm và hoàn/điều chỉnh theo giao dịch
+P0591 [TableParagraph] Trung bình
+P0592 [TableParagraph] FR-19
+P0593 [TableParagraph] Đánh giá sản phẩm
+P0594 [TableParagraph] Khách hàng
+P0595 [TableParagraph] Chỉ sản phẩm đã nhận; 1–5 sao; một đánh giá mỗi tài khoản/sản phẩm, có thể sửa
+P0596 [TableParagraph] Trung bình
+P0597 [TableParagraph] FR-20
+P0598 [TableParagraph] Liên hệ và thông báo
+P0599 [TableParagraph] Mọi khách, vận hành
+P0600 [TableParagraph] Gửi/phản hồi/đóng liên hệ; thông báo riêng, số chưa đọc và SSE
+P0601 [TableParagraph] Trung bình
+P0602 [TableParagraph] FR-21
+P0603 [TableParagraph] Tư vấn AI
+P0604 [TableParagraph] Mọi khách, Gemini
+P0605 [TableParagraph] Hội thoại theo tài khoản/phiên; catalog công khai; che dữ liệu; có trả lời dự phòng
+P0606 [TableParagraph] Trung bình
+P0607 [TableParagraph] FR-22
+P0608 [TableParagraph] Quản trị người dùng
+P0609 [TableParagraph] Admin
+P0610 [TableParagraph] Tìm/lọc, đổi vai trò/trạng thái; xem quyền; bảo vệ tài khoản admin đang thao tác
+P0611 [TableParagraph] Cao
+P0612 [TableParagraph] FR-23
+P0613 [TableParagraph] Báo cáo kinh doanh
+P0614 [TableParagraph] Admin
+P0615 [TableParagraph] Doanh thu, đơn, khách mới, hàng bán chạy, tồn thấp, coupon; lọc ngày và xuất CSV
+P0616 [TableParagraph] Trung bình
+P0617 [ListParagraph] 3.2.2 Yêu cầu phi chức năng
+P0618 [BodyText] Các tiêu chí dưới đây là yêu cầu thiết kế và kiểm chứng, không được dùng thay cho kết quả đo hiệu năng hoặc nghiệm thu triển khai.
+P0619 [BodyText] Bảng 3.4. Yêu cầu phi chức năng
+P0620 [TableParagraph] Mã
+P0621 [TableParagraph] Nhóm
+P0622 [TableParagraph] Yêu cầu và tiêu chí kiểm chứng
+P0623 [TableParagraph] Ưu tiên
+P0624 [TableParagraph] NFR-01
+P0625 [TableParagraph] Xác thực
+P0626 [TableParagraph] JWT hợp lệ, trạng thái tài khoản và phiên bản thông tin xác thực được kiểm tra; thiếu/sai token trả 401
+P0627 [TableParagraph] Cao
+P0628 [TableParagraph] NFR-02
+P0629 [TableParagraph] Phân quyền
+P0630 [TableParagraph] Kiểm tra role/permission tại backend; kiểm tra chủ sở hữu đơn, địa chỉ, giỏ và thông báo; trái quyền bị từ chối
+P0631 [TableParagraph] Cao
+P0632 [TableParagraph] NFR-03
+P0633 [TableParagraph] Bảo vệ bí mật
+P0634 [TableParagraph] BCrypt cho mật khẩu; hash token nhạy cảm; khóa dịch vụ chỉ ở backend; không trả bí mật trong lỗi
+P0635 [TableParagraph] Cao
+P0636 [TableParagraph] NFR-04
+P0637 [TableParagraph] Toàn vẹn giao dịch
+P0638 [TableParagraph] Đặt/hủy đơn đồng bộ kho, coupon, điểm và payment bằng transaction; lỗi giữa chừng phải rollback
+P0639 [TableParagraph] Cao
+P0640 [TableParagraph] NFR-05
+P0641 [TableParagraph] Đồng thời và chống lặp
+P0642 [TableParagraph] Khóa tài nguyên quan trọng, unique nghiệp vụ, khóa checkout khách và callback idempotent
+P0643 [TableParagraph] Cao
+P0644 [TableParagraph] NFR-06
+P0645 [TableParagraph] Tính đúng tiền
+P0646 [TableParagraph] Tính bằng BigDecimal tại backend; kiểm tra tiền VNPAY; không dùng tổng tiền client làm nguồn quyết định
+P0647 [TableParagraph] Cao
+P0648 [TableParagraph] NFR-07
+P0649 [TableParagraph] Khả năng phục hồi
+P0650 [TableParagraph] Email có retry; AI có fallback; thông báo được lưu để tải lại khi SSE gián đoạn
+P0651 [TableParagraph] Trung bình
+P0652 [TableParagraph] NFR-08
+P0653 [TableParagraph] Hiệu năng
+P0654 [TableParagraph] Phân trang danh sách, chỉ mục tìm kiếm/quan hệ, cache dữ liệu frontend; đo tải trước khi kết luận tốc độ
+P0655 [TableParagraph] Trung bình
+P0656 [TableParagraph] NFR-09
+P0657 [TableParagraph] Giao diện
+P0658 [TableParagraph] Responsive; có loading, rỗng, lỗi và phản hồi thao tác; không khóa luồng khi thiếu cấu hình dịch vụ tùy chọn
+P0659 [TableParagraph] Trung bình
+P0660 [TableParagraph] NFR-10
+P0661 [TableParagraph] Bảo trì
+P0662 [TableParagraph] Controller–Service–Repository, DTO/validation, lỗi chuẩn hóa và Flyway cho thay đổi schema
+P0663 [TableParagraph] Trung bình
+P0664 [TableParagraph] NFR-11
+P0665 [TableParagraph] Vận hành
+P0666 [TableParagraph] HTTPS, biến môi trường, log và health endpoint; dữ liệu MySQL dùng lưu trữ bền vững; quy trình sao lưu/khôi phục
+P0667 [TableParagraph] Cao
+P0668 [TableParagraph] NFR-12
+P0669 [TableParagraph] Giới hạn AI
+P0670 [TableParagraph] Không truy xuất dữ liệu cá nhân hoặc thực hiện đặt hàng/thanh toán; phản hồi sản phẩm đối chiếu catalog
+P0671 [TableParagraph] Cao
+P0672 [ListParagraph] 3.2.3 Quy tắc nghiệp vụ
+P0673 [BodyText] Bảng 3.5. Các quy tắc nghiệp vụ trọng tâm
+P0674 [TableParagraph] Mã
+P0675 [TableParagraph] Quy tắc
+P0676 [TableParagraph] BR-01
+P0677 [TableParagraph] Tài khoản đăng ký nhận role customer. Sai mật khẩu 5 lần liên tiếp khóa tạm 15 phút theo mặc định; đăng nhập khác cổng vai trò bị từ chối.
+P0678 [TableParagraph] BR-02
+P0679 [TableParagraph] Refresh token mặc định 30 ngày và xoay vòng. Token khôi phục mật khẩu hết hạn sau 30 phút, dùng một lần; đổi/đặt lại mật khẩu làm mất hiệu lực thông tin xác thực cũ.
+P0680 [TableParagraph] BR-03
+P0681 [TableParagraph] Giá và trạng thái bán được đọc lại khi checkout. Sản phẩm ẩn không được phục vụ qua catalog công khai; không sửa trực tiếp tồn bằng API sản phẩm.
+P0682 [TableParagraph] BR-04
+P0683 [TableParagraph] Tồn khả dụng của một sản phẩm bằng tổng remaining_quantity − reserved_quantity của lô chưa hết hạn. Ngày hết hạn bằng ngày hiện tại vẫn hợp lệ; lô cũ chưa biết hạn được xử lý riêng.
+P0684 [TableParagraph] BR-05
+P0685 [TableParagraph] Đặt hàng giữ lô theo FEFO; chuyển processing mới xuất kho. Nếu lô giữ đã hết hạn thì phân bổ lại; hủy giải phóng/hoàn đúng lô một lần.
+P0686 [TableParagraph] BR-06
+P0687 [TableParagraph] Tồn thấp là 1–10 đơn vị khả dụng. Cảnh báo gần hạn mặc định 3 ngày; tác vụ định kỳ đồng bộ tồn khi lô hết hạn. Điều chỉnh không được làm âm tồn hoặc xâm phạm phần đang giữ.
+P0688 [TableParagraph] BR-07
+P0689 [TableParagraph] Mỗi đơn dùng tối đa một coupon ORDER_DISCOUNT và một FREESHIP, có thể kết hợp điểm. Phạm vi ALL/CATEGORY/PRODUCT và hạn mức được kiểm tra lại khi tạo đơn.
+P0690 [TableParagraph] BR-08
+P0691 [TableParagraph] Tiền thanh toán = tạm tính − giảm hàng − giảm điểm + phí giao − giảm phí giao. Các khoản giảm được giới hạn theo điều kiện để không tạo tổng tiền âm.
+P0692 [TableParagraph] BR-09
+P0693 [TableParagraph] Mỗi 10.000 đồng giá trị đơn hợp lệ nhận 1 điểm; 1 điểm đổi 100 đồng. Mức đổi tối đa 50% tạm tính sau coupon hàng hóa, chưa cộng phí giao; điểm đánh giá không được cộng lặp.
+P0694 [TableParagraph] BR-10
+P0695 [TableParagraph] VNPAY chờ thanh toán tối đa 15 phút; chỉ chấp nhận kết quả khớp chữ ký, mã tham chiếu và số tiền. Đơn trực tuyến chưa thanh toán không được xác nhận xử lý.
+P0696 [TableParagraph] BR-11
+P0697 [TableParagraph] Giao nội bộ chỉ dành cho nhân viên đang hoạt động được phân công; phải nhận đơn trước khi đi giao. Giao thất bại cần lý do và có thể chuẩn bị giao lại.
+P0698 [TableParagraph] BR-12
+P0699 [TableParagraph] GHN chỉ áp dụng khi toàn bộ giỏ đủ điều kiện; không tự gán khả năng vận chuyển cho hàng tươi/sống/đông lạnh. Mã khách hàng GF-<orderId> dùng để tránh tạo vận đơn trùng.
+P0700 [TableParagraph] BR-13
+P0701 [TableParagraph] Giao thành công nội bộ xác nhận COD; GHN delivered chưa đồng nghĩa đã chuyển tiền COD. Chỉ ghi thanh toán GHN khi thông tin chuyển tiền và số tiền phù hợp.
+P0702 [TableParagraph] BR-14
+P0703 [TableParagraph] Khách hàng chỉ tự hủy đơn pending chưa thanh toán. Đơn đã thanh toán cần quy trình hoàn tiền; yêu cầu hoàn tiền đang xử lý không được tạo lặp.
+P0704 [TableParagraph] BR-15
+P0705 [TableParagraph] Chỉ khách đã nhận sản phẩm được đánh giá; mỗi cặp tài khoản–sản phẩm có một đánh giá. Khách vãng lai không nhận điểm, không đánh giá hoặc tự gửi yêu cầu hoàn tiền theo API tài khoản.
+P0706 [TableParagraph] BR-16
+P0707 [TableParagraph] Doanh thu báo cáo dựa vào payment completed và paid_at trong kỳ; đơn hoàn tiền toàn phần không còn tính doanh thu. Doanh số sản phẩm là giá dòng hàng trước phân bổ ưu đãi, không đồng nhất với doanh thu thuần.
+P0708 [TableParagraph] BR-17
+P0709 [TableParagraph] Giao nội bộ tiêu chuẩn thu 30.000 đồng, miễn phí khi tạm tính từ 500.000 đồng. Luồng khách có thêm express 50.000 đồng; miễn phí theo ngưỡng áp dụng cho standard. Phí GHN lấy từ báo giá, không dùng biểu phí nội bộ.
+P0710 [TableParagraph] BR-18
+P0711 [TableParagraph] GHN ước tính một kiện, tối đa 50 kg và 200 cm mỗi chiều; tiền VND nguyên, COD tối đa 50 triệu đồng. Chưa hỗ trợ chia kiện hoặc thay tiền COD sau đặt.
+P0712 [Heading2] 3.3 Phân tích use case
+P0713 [ListParagraph] 3.3.1 Sơ đồ use case tổng quát
+P0714 [BodyText] Use case mô tả mục tiêu của từng tác nhân; xác thực và quyền sở hữu là tiền điều kiện của chức năng bảo vệ. Sơ đồ không gắn quan hệ include vào mọi use case để tránh che khuất các mục tiêu nghiệp vụ. Các bước tính tiền, giữ kho và xác minh thanh toán được thể hiện chi tiết trong đặc tả và biểu đồ tuần tự.
+P0715 [normal]  [IMAGES:1]
+P0716 [BodyText] Hình 3.2. Sơ đồ use case tổng quát của GreenFarm
+P0717 [ListParagraph] 3.3.2 Use case mua sắm và vận hành
+P0718 [BodyText] Khách vãng lai có thể hoàn thành giao dịch bằng phiên khách; khách hàng có thêm dữ liệu cá nhân, điểm và quyền hậu mãi. Staff xử lý đơn và kho trong phạm vi cho phép, còn quản trị viên quản lý cấu hình nghiệp vụ và quyết định hoàn tiền. Nhân viên giao hàng chỉ thao tác trên các đơn nội bộ được giao cho mình.
+P0719 [normal]  [IMAGES:1]
+P0720 [BodyText] Hình 3.3. Sơ đồ use case của khách vãng lai và khách hàng
+P0721 [normal]  [IMAGES:1]
+P0722 [BodyText] Hình 3.4. Sơ đồ use case của quản trị và nhân viên vận hành
+P0723 [ListParagraph] 3.3.3 Danh sách use case
+P0724 [BodyText] Bảng 3.6. Danh sách use case và yêu cầu liên quan
+P0725 [TableParagraph] Mã
+P0726 [TableParagraph] Tên use case
+P0727 [TableParagraph] Yêu cầu
+P0728 [TableParagraph] UC-01
+P0729 [TableParagraph] Đăng ký tài khoản
+P0730 [TableParagraph] FR-01
+P0731 [TableParagraph] UC-02
+P0732 [TableParagraph] Đăng nhập đăng xuất và làm mới phiên
+P0733 [TableParagraph] FR-01
+P0734 [TableParagraph] UC-03
+P0735 [TableParagraph] Quản lý hồ sơ và khôi phục mật khẩu
+P0736 [TableParagraph] FR-02
+P0737 [TableParagraph] UC-04
+P0738 [TableParagraph] Tra cứu catalog và chi tiết sản phẩm
+P0739 [TableParagraph] FR-03
+P0740 [TableParagraph] UC-05
+P0741 [TableParagraph] Quản lý giỏ hàng và yêu thích
+P0742 [TableParagraph] FR-04
+P0743 [TableParagraph] UC-06
+P0744 [TableParagraph] Gộp giỏ khách vào tài khoản
+P0745 [TableParagraph] FR-05
+P0746 [TableParagraph] UC-07
+P0747 [TableParagraph] Quản lý địa chỉ và đặt hàng tài khoản
+P0748 [TableParagraph] FR-06, FR-07, FR-17, FR-18
+P0749 [TableParagraph] UC-08
+P0750 [TableParagraph] Đặt và tra cứu đơn không cần tài khoản
+P0751 [TableParagraph] FR-06, FR-07, FR-09
+P0752 [TableParagraph] UC-09
+P0753 [TableParagraph] Thanh toán và nhận hóa đơn
+P0754 [TableParagraph] FR-08, FR-09
+P0755 [TableParagraph] UC-10
+P0756 [TableParagraph] Hủy đơn và xử lý hoàn tiền
+P0757 [TableParagraph] FR-10
+P0758 [TableParagraph] UC-11
+P0759 [TableParagraph] Tiếp nhận và chuẩn bị đơn hàng
+P0760 [TableParagraph] FR-11
+P0761 [TableParagraph] UC-12
+P0762 [TableParagraph] Phân công nhận và cập nhật giao nội bộ
+P0763 [TableParagraph] FR-12
+P0764 [TableParagraph] UC-13
+P0765 [TableParagraph] Quản lý vận đơn và sự kiện GHN
+P0766 [TableParagraph] FR-13
+P0767 [TableParagraph] UC-14
+P0768 [TableParagraph] Quản lý danh mục sản phẩm và ảnh
+P0769 [TableParagraph] FR-14
+P0770 [TableParagraph] UC-15
+P0771 [TableParagraph] Quản lý nhà cung cấp và nhập lô
+P0772 [TableParagraph] FR-15
+P0773 [TableParagraph] UC-16
+P0774 [TableParagraph] Theo dõi điều chỉnh và phân bổ kho
+P0775 [TableParagraph] FR-16
+P0776 [TableParagraph] UC-17
+P0777 [TableParagraph] Quản lý và sử dụng coupon
+P0778 [TableParagraph] FR-17
+P0779 [TableParagraph] UC-18
+P0780 [TableParagraph] Đánh giá sản phẩm và điểm thưởng
+P0781 [TableParagraph] FR-18, FR-19
+P0782 [TableParagraph] UC-19
+P0783 [TableParagraph] Liên hệ hỗ trợ và nhận thông báo
+P0784 [TableParagraph] FR-20
+P0785 [TableParagraph] UC-20
+P0786 [TableParagraph] Tư vấn mua sắm bằng chatbot
+P0787 [TableParagraph] FR-21
+P0788 [TableParagraph] UC-21
+P0789 [TableParagraph] Quản lý tài khoản vai trò và trạng thái
+P0790 [TableParagraph] FR-22
+P0791 [TableParagraph] UC-22
+P0792 [TableParagraph] Xem báo cáo và xuất dữ liệu kinh doanh
+P0793 [TableParagraph] FR-23
+P0794 [ListParagraph] 3.3.4 Đặc tả các use case
+P0795 [BodyText] Các đặc tả dưới đây dùng cùng biểu mẫu Thuộc tính–Nội dung của báo cáo tham chiếu. Những thao tác cùng mục tiêu như thêm/sửa/xóa hoặc tải lại dữ liệu được gộp trong một use case; các giao dịch có quy tắc riêng vẫn được tách để thể hiện điều kiện, luồng thay thế và ngoại lệ.
+P0796 [ListParagraph] 3.3.4.1 UC-01 Đăng ký tài khoản
+P0797 [BodyText] Bảng 3.7. Đặc tả use case UC-01
+P0798 [TableParagraph] Thuộc tính
+P0799 [TableParagraph] Nội dung
+P0800 [TableParagraph] Mã và tên
+P0801 [TableParagraph] UC-01 — Đăng ký tài khoản
+P0802 [TableParagraph] Tác nhân và ưu tiên
+P0803 [TableParagraph] Khách vãng lai; ưu tiên cao. FR-01.
+P0804 [TableParagraph] Kích hoạt và tiền điều kiện
+P0805 [TableParagraph] Khách chọn Đăng ký; họ tên, email và mật khẩu hợp lệ; email chưa được sử dụng.
+P0806 [TableParagraph] Điều kiện sau
+P0807 [TableParagraph] Tài khoản customer hoạt động và phiên đăng nhập được tạo.
+P0808 [TableParagraph] Luồng chính
+P0809 [TableParagraph] 1. Nhập thông tin. 2. Frontend gửi đăng ký. 3. Backend validate và kiểm tra email. 4. Băm BCrypt, lưu user với role customer. 5. Cấp token và trả hồ sơ.
+P0810 [TableParagraph] Luồng thay thế
+P0811 [TableParagraph] Khách đã có tài khoản chuyển sang đăng nhập.
+P0812 [TableParagraph] Ngoại lệ
+P0813 [TableParagraph] Email trùng hoặc dữ liệu sai: trả lỗi, không tạo tài khoản trùng.
+P0814 [ListParagraph] 3.3.4.2 UC-02 Đăng nhập đăng xuất và làm mới phiên
+P0815 [BodyText] Bảng 3.8. Đặc tả use case UC-02
+P0816 [TableParagraph] Thuộc tính
+P0817 [TableParagraph] Nội dung
+P0818 [TableParagraph] Mã và tên
+P0819 [TableParagraph] UC-02 — Đăng nhập đăng xuất và làm mới phiên
+P0820 [TableParagraph] Tác nhân và ưu tiên
+P0821 [TableParagraph] Mọi vai trò; ưu tiên cao. FR-01.
+P0822 [TableParagraph] Kích hoạt và tiền điều kiện
+P0823 [TableParagraph] Người dùng mở cổng tương ứng; tài khoản tồn tại, hoạt động và không bị khóa tạm.
+P0824 [TableParagraph] Điều kiện sau
+P0825 [TableParagraph] Có phiên hợp lệ; refresh được xoay vòng hoặc thu hồi khi đăng xuất.
+P0826 [TableParagraph] Luồng chính
+P0827 [TableParagraph] 1. Gửi email, mật khẩu, vai trò cổng. 2. Kiểm tra mật khẩu/khóa/role. 3. Cấp JWT và refresh, lưu hash refresh. 4. Client dùng Bearer token. 5. Khi cần, đổi refresh lấy cặp mới.
+P0828 [TableParagraph] Luồng thay thế
+P0829 [TableParagraph] Đăng xuất thu hồi refresh của phiên. Phát hiện dùng lại refresh đã thay thế thì thu hồi các phiên tài khoản.
+P0830 [TableParagraph] Ngoại lệ
+P0831 [TableParagraph] Sai mật khẩu tăng bộ đếm; mặc định sai 5 lần khóa 15 phút. Sai cổng, tài khoản khóa hoặc refresh không hợp lệ bị từ chối.
+P0832 [normal]  [IMAGES:1]
+P0833 [BodyText] Hình 3.5. Biểu đồ tuần tự xác thực và làm mới phiên
+P0834 [ListParagraph] 3.3.4.3 UC-03 Quản lý hồ sơ và khôi phục mật khẩu
+P0835 [BodyText] Bảng 3.9. Đặc tả use case UC-03
+P0836 [TableParagraph] Thuộc tính
+P0837 [TableParagraph] Nội dung
+P0838 [TableParagraph] Mã và tên
+P0839 [TableParagraph] UC-03 — Quản lý hồ sơ và khôi phục mật khẩu
+P0840 [TableParagraph] Tác nhân và ưu tiên
+P0841 [TableParagraph] Người dùng; SMTP; ưu tiên cao. FR-02.
+P0842 [TableParagraph] Kích hoạt và tiền điều kiện
+P0843 [TableParagraph] Người dùng mở hồ sơ hoặc chọn Quên mật khẩu; sửa hồ sơ yêu cầu xác thực.
+P0844 [TableParagraph] Điều kiện sau
+P0845 [TableParagraph] Hồ sơ/ảnh được cập nhật hoặc mật khẩu mới được lưu; phiên cũ mất hiệu lực khi đổi mật khẩu.
+P0846 [TableParagraph] Luồng chính
+P0847 [TableParagraph] 1. Tải hồ sơ của principal. 2. Sửa trường được phép hoặc tải ảnh. 3. Backend validate và lưu. 4. Với quên mật khẩu, tạo token hash và gửi liên kết email. 5. Xác minh token rồi băm/lưu mật khẩu mới.
+P0848 [TableParagraph] Luồng thay thế
+P0849 [TableParagraph] Đổi mật khẩu trong tài khoản phải xác minh mật khẩu hiện tại. Reset dùng token một lần, hạn 30 phút.
+P0850 [TableParagraph] Ngoại lệ
+P0851 [TableParagraph] Ảnh sai loại/quá 5 MB, token hết hạn/đã dùng, dữ liệu sai: từ chối. Yêu cầu quên mật khẩu không tiết lộ email có tài khoản.
+P0852 [ListParagraph] 3.3.4.4 UC-04 Tra cứu catalog và chi tiết sản phẩm
+P0853 [BodyText] Bảng 3.10. Đặc tả use case UC-04
+P0854 [TableParagraph] Thuộc tính
+P0855 [TableParagraph] Nội dung
+P0856 [TableParagraph] Mã và tên
+P0857 [TableParagraph] UC-04 — Tra cứu catalog và chi tiết sản phẩm
+P0858 [TableParagraph] Tác nhân và ưu tiên
+P0859 [TableParagraph] Khách; khách hàng; ưu tiên cao. FR-03.
+P0860 [TableParagraph] Kích hoạt và tiền điều kiện
+P0861 [TableParagraph] Người dùng truy cập cửa hàng, nhập từ khóa hoặc chọn danh mục/bộ lọc.
+P0862 [TableParagraph] Điều kiện sau
+P0863 [TableParagraph] Nhận danh sách phân trang hoặc chi tiết sản phẩm công khai.
+P0864 [TableParagraph] Luồng chính
+P0865 [TableParagraph] 1. Nhập tìm kiếm, danh mục, giá hoặc tình trạng hàng. 2. Backend lọc dữ liệu được công khai. 3. Trả ảnh, giá và tồn. 4. Mở chi tiết theo slug để xem mô tả, nguồn gốc, chứng nhận, bảo quản và đánh giá.
+P0866 [TableParagraph] Luồng thay thế
+P0867 [TableParagraph] Không có kết quả hiển thị trạng thái rỗng và cho thay bộ lọc.
+P0868 [TableParagraph] Ngoại lệ
+P0869 [TableParagraph] Slug không tồn tại hoặc sản phẩm bị ẩn: không trả chi tiết công khai; lỗi tải dữ liệu cho phép thử lại.
+P0870 [ListParagraph] 3.3.4.5 UC-05 Quản lý giỏ hàng và yêu thích
+P0871 [BodyText] Bảng 3.11. Đặc tả use case UC-05
+P0872 [TableParagraph] Thuộc tính
+P0873 [TableParagraph] Nội dung
+P0874 [TableParagraph] Mã và tên
+P0875 [TableParagraph] UC-05 — Quản lý giỏ hàng và yêu thích
+P0876 [TableParagraph] Tác nhân và ưu tiên
+P0877 [TableParagraph] Khách; khách hàng; ưu tiên cao. FR-04.
+P0878 [TableParagraph] Kích hoạt và tiền điều kiện
+P0879 [TableParagraph] Khách có phiên guest hợp lệ hoặc customer đã đăng nhập; sản phẩm còn được bán.
+P0880 [TableParagraph] Điều kiện sau
+P0881 [TableParagraph] Giỏ lưu tại server; yêu thích lưu theo tài khoản.
+P0882 [TableParagraph] Luồng chính
+P0883 [TableParagraph] 1. Thêm sản phẩm/số lượng. 2. Xác định chủ giỏ từ JWT hoặc guest token. 3. Kiểm tra sản phẩm, số lượng và tồn. 4. Lưu/cập nhật dòng. 5. Trả giỏ với giá hiện tại.
+P0884 [TableParagraph] Luồng thay thế
+P0885 [TableParagraph] Sửa số lượng, xóa một dòng hoặc xóa giỏ. Customer thêm/xóa sản phẩm yêu thích.
+P0886 [TableParagraph] Ngoại lệ
+P0887 [TableParagraph] Vượt tồn, sản phẩm ẩn/ngừng bán, phiên hết hạn hoặc dòng khác chủ: từ chối; giỏ không đồng nghĩa hàng đã được giữ.
+P0888 [ListParagraph] 3.3.4.6 UC-06 Gộp giỏ khách vào tài khoản
+P0889 [BodyText] Bảng 3.12. Đặc tả use case UC-06
+P0890 [TableParagraph] Thuộc tính
+P0891 [TableParagraph] Nội dung
+P0892 [TableParagraph] Mã và tên
+P0893 [TableParagraph] UC-06 — Gộp giỏ khách vào tài khoản
+P0894 [TableParagraph] Tác nhân và ưu tiên
+P0895 [TableParagraph] Khách hàng; ưu tiên cao. FR-05.
+P0896 [TableParagraph] Kích hoạt và tiền điều kiện
+P0897 [TableParagraph] Đăng nhập/đăng ký xong; có guest token và giỏ khách còn hợp lệ.
+P0898 [TableParagraph] Điều kiện sau
+P0899 [TableParagraph] Giỏ tài khoản chứa lượng hợp lệ đã gộp; phiên guest không được gộp lần hai.
+P0900 [TableParagraph] Luồng chính
+P0901 [TableParagraph] 1. Client gửi token khách với JWT. 2. Backend khóa user/guest session. 3. Tổng hợp giỏ hai phía. 4. Kiểm tra toàn bộ sản phẩm và tổng số lượng. 5. Lưu giỏ, đánh dấu phiên đã gộp trong một transaction.
+P0902 [TableParagraph] Luồng thay thế
+P0903 [TableParagraph] Gửi lại phiên đã gộp không cộng số lượng lần nữa.
+P0904 [TableParagraph] Ngoại lệ
+P0905 [TableParagraph] Bất kỳ dòng vượt tồn hoặc không bán: rollback toàn bộ; người dùng chỉnh giỏ trước khi thử lại.
+P0906 [ListParagraph] 3.3.4.7 UC-07 Quản lý địa chỉ và đặt hàng tài khoản
+P0907 [BodyText] Bảng 3.13. Đặc tả use case UC-07
+P0908 [TableParagraph] Thuộc tính
+P0909 [TableParagraph] Nội dung
+P0910 [TableParagraph] Mã và tên
+P0911 [TableParagraph] UC-07 — Quản lý địa chỉ và đặt hàng tài khoản
+P0912 [TableParagraph] Tác nhân và ưu tiên
+P0913 [TableParagraph] Khách hàng; ưu tiên cao. FR-06, FR-07, FR-17, FR-18.
+P0914 [TableParagraph] Kích hoạt và tiền điều kiện
+P0915 [TableParagraph] Customer có giỏ hợp lệ và địa chỉ của mình; chọn phương thức thanh toán/giao nhận khả dụng.
+P0916 [TableParagraph] Điều kiện sau
+P0917 [TableParagraph] Đơn, dòng snapshot, payment và lịch sử được lưu; kho/coupon được giữ, điểm được ghi nhận sử dụng.
+P0918 [TableParagraph] Luồng chính
+P0919 [TableParagraph] 1. Chọn/tạo địa chỉ, coupon và điểm. 2. Gọi preview để đọc lại giá/phí. 3. Xác nhận đặt. 4. Backend khóa tài nguyên và kiểm tra lại. 5. Giữ lô FEFO, coupon, trừ điểm, lưu đơn/payment. 6. Trả kết quả COD hoặc URL VNPAY.
+P0920 [TableParagraph] Luồng thay thế
+P0921 [TableParagraph] Địa chỉ có thể đặt mặc định. GHN chỉ chọn khi sản phẩm/địa chỉ và báo phí hợp lệ.
+P0922 [TableParagraph] Ngoại lệ
+P0923 [TableParagraph] Giá/tổng thay đổi, thiếu tồn/điểm, coupon sai hoặc báo phí lỗi: trả lỗi; không lưu giao dịch dở dang.
+P0924 [normal]  [IMAGES:1]
+P0925 [BodyText] Hình 3.6. Biểu đồ tuần tự đặt hàng và giữ tồn kho
+P0926 [ListParagraph] 3.3.4.8 UC-08 Đặt và tra cứu đơn không cần tài khoản
+P0927 [BodyText] Bảng 3.14. Đặc tả use case UC-08
+P0928 [TableParagraph] Thuộc tính
+P0929 [TableParagraph] Nội dung
+P0930 [TableParagraph] Mã và tên
+P0931 [TableParagraph] UC-08 — Đặt và tra cứu đơn không cần tài khoản
+P0932 [TableParagraph] Tác nhân và ưu tiên
+P0933 [TableParagraph] Khách vãng lai; ưu tiên cao. FR-06, FR-07, FR-09.
+P0934 [TableParagraph] Kích hoạt và tiền điều kiện
+P0935 [TableParagraph] Có guest session/giỏ hợp lệ; nhập liên hệ, địa chỉ và idempotencyKey.
+P0936 [TableParagraph] Điều kiện sau
+P0937 [TableParagraph] Tạo đơn guest không tạo user; có lookupToken để xem đơn và hóa đơn.
+P0938 [TableParagraph] Luồng chính
+P0939 [TableParagraph] 1. Nhập thông tin và preview. 2. Gửi đặt với token/khóa checkout. 3. Backend kiểm tra, giữ lô/coupon và lưu đơn. 4. Trả order, lookupToken, paymentUrl và replayed. 5. Tra cứu bằng mã đơn, email và lookupToken.
+P0940 [TableParagraph] Luồng thay thế
+P0941 [TableParagraph] Gửi lại cùng token/khóa trả đơn cũ; recovery lấy kết quả đã commit. Sau thành công giỏ/phiên checkout được vô hiệu hóa.
+P0942 [TableParagraph] Ngoại lệ
+P0943 [TableParagraph] Sai token/khóa hoặc thông tin tra cứu: không trả đơn. Mất mã xác minh cần liên hệ hỗ trợ; không tự cấp lại qua OTP.
+P0944 [normal]  [IMAGES:1]
+P0945 [BodyText] Hình 3.7. Biểu đồ tuần tự đặt hàng khách và khôi phục kết quả
+P0946 [ListParagraph] 3.3.4.9 UC-09 Thanh toán và nhận hóa đơn
+P0947 [BodyText] Bảng 3.15. Đặc tả use case UC-09
+P0948 [TableParagraph] Thuộc tính
+P0949 [TableParagraph] Nội dung
+P0950 [TableParagraph] Mã và tên
+P0951 [TableParagraph] UC-09 — Thanh toán và nhận hóa đơn
+P0952 [TableParagraph] Tác nhân và ưu tiên
+P0953 [TableParagraph] Người mua; VNPAY; SMTP; ưu tiên cao. FR-08, FR-09.
+P0954 [TableParagraph] Kích hoạt và tiền điều kiện
+P0955 [TableParagraph] Đơn đã được tạo; VNPAY có cấu hình hợp lệ nếu chọn trực tuyến.
+P0956 [TableParagraph] Điều kiện sau
+P0957 [TableParagraph] Payment phản ánh kết quả xác minh; hóa đơn xem/in được; email được gửi hoặc chờ retry.
+P0958 [TableParagraph] Luồng chính
+P0959 [TableParagraph] 1. COD tạo payment pending; VNPAY tạo URL ký. 2. Khách thanh toán. 3. Backend nhận Return/IPN, kiểm tra HMAC, tham chiếu và số tiền. 4. Cập nhật kết quả một lần. 5. Hiển thị hóa đơn và gửi email theo điều kiện.
+P0960 [TableParagraph] Luồng thay thế
+P0961 [TableParagraph] COD gửi hóa đơn sau tạo đơn; VNPAY sau xác nhận thành công. SMTP lỗi được lưu để retry, không rollback đơn đã xác nhận.
+P0962 [TableParagraph] Ngoại lệ
+P0963 [TableParagraph] Chữ ký/số tiền sai không ghi nhận thành công. VNPAY hết 15 phút hoặc thất bại kích hoạt hủy, trả kho/coupon/điểm theo nghiệp vụ.
+P0964 [normal]  [IMAGES:1]
+P0965 [BodyText] Hình 3.8. Biểu đồ tuần tự xác minh thanh toán VNPAY
+P0966 [ListParagraph] 3.3.4.10 UC-10 Hủy đơn và xử lý hoàn tiền
+P0967 [BodyText] Bảng 3.16. Đặc tả use case UC-10
+P0968 [TableParagraph] Thuộc tính
+P0969 [TableParagraph] Nội dung
+P0970 [TableParagraph] Mã và tên
+P0971 [TableParagraph] UC-10 — Hủy đơn và xử lý hoàn tiền
+P0972 [TableParagraph] Tác nhân và ưu tiên
+P0973 [TableParagraph] Khách hàng; quản trị viên; VNPAY; ưu tiên cao. FR-10.
+P0974 [TableParagraph] Kích hoạt và tiền điều kiện
+P0975 [TableParagraph] Khách là chủ đơn. Tự hủy chỉ khi pending chưa trả tiền; yêu cầu hoàn tiền cần payment completed và đơn chưa hủy.
+P0976 [TableParagraph] Điều kiện sau
+P0977 [TableParagraph] Đơn được hủy hợp lệ hoặc yêu cầu hoàn có quyết định; thay đổi tiền/kho/điểm có lịch sử.
+P0978 [TableParagraph] Luồng chính
+P0979 [TableParagraph] 1. Khách hủy hoặc gửi lý do hoàn tiền. 2. Backend kiểm tra/khóa đơn. 3. Admin xét yêu cầu. 4. Nếu duyệt, hoàn COD nội bộ hoặc gọi refund VNPAY. 5. Chỉ khi đủ điều kiện mới xác nhận hoàn và hủy; thông báo khách.
+P0980 [TableParagraph] Luồng thay thế
+P0981 [TableParagraph] Admin có API hoàn một phần VNPAY; yêu cầu khách mặc định xử lý hoàn toàn phần. Hoàn một phần không tự hủy toàn bộ đơn.
+P0982 [TableParagraph] Ngoại lệ
+P0983 [TableParagraph] Không tạo hai yêu cầu đang chờ. Gateway còn processing không được báo hoàn tất; lỗi chữ ký/kết quả không xác nhận thì giữ trạng thái phù hợp.
+P0984 [normal]  [IMAGES:1]
+P0985 [BodyText] Hình 3.9. Biểu đồ tuần tự yêu cầu và xác nhận hoàn tiền
+P0986 [ListParagraph] 3.3.4.11 UC-11 Tiếp nhận và chuẩn bị đơn hàng
+P0987 [BodyText] Bảng 3.17. Đặc tả use case UC-11
+P0988 [TableParagraph] Thuộc tính
+P0989 [TableParagraph] Nội dung
+P0990 [TableParagraph] Mã và tên
+P0991 [TableParagraph] UC-11 — Tiếp nhận và chuẩn bị đơn hàng
+P0992 [TableParagraph] Tác nhân và ưu tiên
+P0993 [TableParagraph] Nhân viên; quản trị viên; ưu tiên cao. FR-11.
+P0994 [TableParagraph] Kích hoạt và tiền điều kiện
+P0995 [TableParagraph] Có quyền xử lý đơn; đơn ở trạng thái cho phép; VNPAY phải thanh toán thành công.
+P0996 [TableParagraph] Điều kiện sau
+P0997 [TableParagraph] Đơn chuyển trạng thái hợp lệ; processing xuất đúng lô; có lịch sử/thông báo.
+P0998 [TableParagraph] Luồng chính
+P0999 [TableParagraph] 1. Mở danh sách theo trạng thái. 2. Kiểm tra chi tiết/thanh toán. 3. Xác nhận processing. 4. Backend xuất lô đã giữ, kiểm tra lại hạn dùng. 5. Chuẩn bị và chuyển ready_for_delivery.
+P1000 [TableParagraph] Luồng thay thế
+P1001 [TableParagraph] Từ chối/hủy khi nghiệp vụ cho phép. Đơn giao nội bộ thất bại có thể đưa về hàng chờ để giao lại.
+P1002 [TableParagraph] Ngoại lệ
+P1003 [TableParagraph] Không bỏ bước trạng thái; đơn đã trả tiền phải hoàn trước khi hủy. Thiếu lô hợp lệ khi xuất thì dừng xử lý và trả lỗi.
+P1004 [ListParagraph] 3.3.4.12 UC-12 Phân công nhận và cập nhật giao nội bộ
+P1005 [BodyText] Bảng 3.18. Đặc tả use case UC-12
+P1006 [TableParagraph] Thuộc tính
+P1007 [TableParagraph] Nội dung
+P1008 [TableParagraph] Mã và tên
+P1009 [TableParagraph] UC-12 — Phân công nhận và cập nhật giao nội bộ
+P1010 [TableParagraph] Tác nhân và ưu tiên
+P1011 [TableParagraph] Staff; admin; nhân viên giao hàng; ưu tiên cao. FR-12.
+P1012 [TableParagraph] Kích hoạt và tiền điều kiện
+P1013 [TableParagraph] Đơn internal ở ready_for_delivery; người được giao có role delivery_staff và đang hoạt động.
+P1014 [TableParagraph] Điều kiện sau
+P1015 [TableParagraph] Lưu người phân công, thời điểm nhận/giao và kết quả; COD nội bộ hoàn tất khi giao thành công.
+P1016 [TableParagraph] Luồng chính
+P1017 [TableParagraph] 1. Staff/admin phân công. 2. Người được phân công xem và nhận đơn. 3. Chuyển out_for_delivery. 4. Giao thành công hoặc ghi thất bại và lý do. 5. Backend cập nhật lịch sử, payment COD, điểm và thông báo theo kết quả.
+P1018 [TableParagraph] Luồng thay thế
+P1019 [TableParagraph] Nhận lại cùng đơn không ghi trùng. Giao lại xóa thông tin nhận/phân công cũ trước lần phân công mới.
+P1020 [TableParagraph] Ngoại lệ
+P1021 [TableParagraph] Người khác, đơn chưa được nhận hoặc đơn GHN không được cập nhật bằng luồng giao nội bộ.
+P1022 [normal]  [IMAGES:1]
+P1023 [BodyText] Hình 3.10. Biểu đồ tuần tự vận hành và giao hàng nội bộ
+P1024 [BodyText] Các trạng thái dưới đây là trạng thái đơn GreenFarm; trạng thái vận đơn GHN được ánh xạ riêng. Nhánh hoàn tiền là nghiệp vụ có điều kiện, không phải đường hủy tự do từ mọi trạng thái.
+P1025 [normal]  [IMAGES:1]
+P1026 [BodyText] Hình 3.11. Sơ đồ trạng thái vòng đời đơn hàng
+P1027 [ListParagraph] 3.3.4.13 UC-13 Quản lý vận đơn và sự kiện GHN
+P1028 [BodyText] Bảng 3.19. Đặc tả use case UC-13
+P1029 [TableParagraph] Thuộc tính
+P1030 [TableParagraph] Nội dung
+P1031 [TableParagraph] Mã và tên
+P1032 [TableParagraph] UC-13 — Quản lý vận đơn và sự kiện GHN
+P1033 [TableParagraph] Tác nhân và ưu tiên
+P1034 [TableParagraph] Quản trị viên; GHN; ưu tiên cao. FR-13.
+P1035 [TableParagraph] Kích hoạt và tiền điều kiện
+P1036 [TableParagraph] GHN staging được bật; sản phẩm đủ điều kiện; đơn ready_for_delivery; VNPAY đã trả nếu áp dụng.
+P1037 [TableParagraph] Điều kiện sau
+P1038 [TableParagraph] Có vận đơn và lịch sử sự kiện; trạng thái/COD chỉ cập nhật sau xác minh phù hợp.
+P1039 [TableParagraph] Luồng chính
+P1040 [TableParagraph] 1. Admin yêu cầu tạo. 2. Tra theo GF-<orderId> và kiểm tra lại phí. 3. Tạo hoặc khôi phục vận đơn. 4. Nhận webhook/đồng bộ. 5. Xác minh secret, shop, mã đơn, chống lặp/cũ. 6. Cập nhật giao nhận và đối soát COD.
+P1041 [TableParagraph] Luồng thay thế
+P1042 [TableParagraph] Admin lấy phiếu in, sync thủ công hoặc hủy khi GHN cho phép. Timeout tạo phải tra cứu lại trước tạo mới.
+P1043 [TableParagraph] Ngoại lệ
+P1044 [TableParagraph] Phí đổi, hàng không đủ điều kiện, webhook sai hoặc COD chưa khớp: không xác nhận tương ứng. Phải hủy vận đơn GHN trước khi hủy đơn có vận đơn còn hiệu lực.
+P1045 [normal]  [IMAGES:1]
+P1046 [BodyText] Hình 3.12. Biểu đồ tuần tự tạo vận đơn và nhận sự kiện GHN
+P1047 [ListParagraph] 3.3.4.14 UC-14 Quản lý danh mục sản phẩm và ảnh
+P1048 [BodyText] Bảng 3.20. Đặc tả use case UC-14
+P1049 [TableParagraph] Thuộc tính
+P1050 [TableParagraph] Nội dung
+P1051 [TableParagraph] Mã và tên
+P1052 [TableParagraph] UC-14 — Quản lý danh mục sản phẩm và ảnh
+P1053 [TableParagraph] Tác nhân và ưu tiên
+P1054 [TableParagraph] Admin; staff theo quyền; ưu tiên cao. FR-14.
+P1055 [TableParagraph] Kích hoạt và tiền điều kiện
+P1056 [TableParagraph] Đã xác thực và có manage_categories hoặc manage_products theo tài nguyên.
+P1057 [TableParagraph] Điều kiện sau
+P1058 [TableParagraph] Catalog lưu dữ liệu hợp lệ; ảnh có URL; thay đổi không làm sửa snapshot đơn cũ.
+P1059 [TableParagraph] Luồng chính
+P1060 [TableParagraph] 1. Xem danh sách/tìm sản phẩm. 2. Nhập tên, giá, đơn vị, danh mục, mô tả và nguồn gốc. 3. Tải ảnh hoặc khai báo URL. 4. Kiểm tra slug/quan hệ. 5. Lưu và chọn trạng thái bán.
+P1061 [TableParagraph] Luồng thay thế
+P1062 [TableParagraph] Admin cấu hình khả năng GHN và kích thước/khối lượng khi đã xác minh hàng được vận chuyển. Có thể ẩn sản phẩm.
+P1063 [TableParagraph] Ngoại lệ
+P1064 [TableParagraph] Dữ liệu sai, slug trùng, ảnh sai loại/kích thước hoặc danh mục có ràng buộc: trả lỗi. Không cập nhật stock trực tiếp.
+P1065 [ListParagraph] 3.3.4.15 UC-15 Quản lý nhà cung cấp và nhập lô
+P1066 [BodyText] Bảng 3.21. Đặc tả use case UC-15
+P1067 [TableParagraph] Thuộc tính
+P1068 [TableParagraph] Nội dung
+P1069 [TableParagraph] Mã và tên
+P1070 [TableParagraph] UC-15 — Quản lý nhà cung cấp và nhập lô
+P1071 [TableParagraph] Tác nhân và ưu tiên
+P1072 [TableParagraph] Quản trị viên; ưu tiên cao. FR-15.
+P1073 [TableParagraph] Kích hoạt và tiền điều kiện
+P1074 [TableParagraph] Role admin; sản phẩm tồn tại; lượng/giá nhập hợp lệ và lô mới có hạn dùng.
+P1075 [TableParagraph] Điều kiện sau
+P1076 [TableParagraph] Nhà cung cấp/lô được lưu; tồn khả dụng và lịch sử nhập cập nhật.
+P1077 [TableParagraph] Luồng chính
+P1078 [TableParagraph] 1. Thêm/chọn nhà cung cấp. 2. Nhập sản phẩm, số lượng, giá, ngày và ghi chú. 3. Backend kiểm tra ngày và nhà cung cấp. 4. Tạo mã lô duy nhất. 5. Ghi lịch sử/người nhập và đồng bộ stock.
+P1079 [TableParagraph] Luồng thay thế
+P1080 [TableParagraph] Có thể nhập không gắn nhà cung cấp. Nhà cung cấp đã có liên kết được ngừng sử dụng theo điều kiện nghiệp vụ.
+P1081 [TableParagraph] Ngoại lệ
+P1082 [TableParagraph] Nhập lô quá hạn, lượng không dương hoặc dữ liệu tham chiếu sai bị từ chối. Staff không được gọi API nhập lô admin.
+P1083 [ListParagraph] 3.3.4.16 UC-16 Theo dõi điều chỉnh và phân bổ kho
+P1084 [BodyText] Bảng 3.22. Đặc tả use case UC-16
+P1085 [TableParagraph] Thuộc tính
+P1086 [TableParagraph] Nội dung
+P1087 [TableParagraph] Mã và tên
+P1088 [TableParagraph] UC-16 — Theo dõi điều chỉnh và phân bổ kho
+P1089 [TableParagraph] Tác nhân và ưu tiên
+P1090 [TableParagraph] Admin; staff; ưu tiên cao. FR-16.
+P1091 [TableParagraph] Kích hoạt và tiền điều kiện
+P1092 [TableParagraph] Dùng endpoint đúng vai trò; lô tồn tại; điều chỉnh có loại và lý do.
+P1093 [TableParagraph] Điều kiện sau
+P1094 [TableParagraph] Tồn/giữ và lịch sử thống nhất; không xuất hàng quá hạn hoặc hoàn lặp.
+P1095 [TableParagraph] Luồng chính
+P1096 [TableParagraph] 1. Xem sản phẩm, lô, hạn dùng và lịch sử. 2. Chọn lô để kiểm kê/hư hỏng/hết hạn/trả hàng. 3. Khóa dữ liệu và kiểm tra số khả dụng. 4. Ghi trước/sau và người thực hiện. 5. Đồng bộ stock.
+P1097 [TableParagraph] Luồng thay thế
+P1098 [TableParagraph] Tạo đơn tự giữ lô FEFO; processing tự xuất; hủy tự giải phóng/hoàn. Scheduler cập nhật khả dụng khi lô hết hạn.
+P1099 [TableParagraph] Ngoại lệ
+P1100 [TableParagraph] Không cho số còn âm hoặc thấp hơn phần giữ. DAMAGED/EXPIRED chỉ giảm, RETURN chỉ tăng; lô quá hạn không tham gia bán mới.
+P1101 [normal]  [IMAGES:1]
+P1102 [BodyText] Hình 3.13. Biểu đồ tuần tự giữ xuất và hoàn kho theo lô
+P1103 [ListParagraph] 3.3.4.17 UC-17 Quản lý và sử dụng coupon
+P1104 [BodyText] Bảng 3.23. Đặc tả use case UC-17
+P1105 [TableParagraph] Thuộc tính
+P1106 [TableParagraph] Nội dung
+P1107 [TableParagraph] Mã và tên
+P1108 [TableParagraph] UC-17 — Quản lý và sử dụng coupon
+P1109 [TableParagraph] Tác nhân và ưu tiên
+P1110 [TableParagraph] Admin; người mua; ưu tiên cao. FR-17.
+P1111 [TableParagraph] Kích hoạt và tiền điều kiện
+P1112 [TableParagraph] Admin có manage_coupons; người mua có giỏ và coupon thỏa điều kiện.
+P1113 [TableParagraph] Điều kiện sau
+P1114 [TableParagraph] Ưu đãi áp dụng đúng phạm vi; lượt dùng có vòng đời và không vượt hạn mức.
+P1115 [TableParagraph] Luồng chính
+P1116 [TableParagraph] 1. Admin tạo mã, loại, mức giảm, phạm vi/thời hạn/giới hạn. 2. Người mua chọn mã và preview. 3. Khi đặt, backend khóa coupon, kiểm tra lại và giữ lượt RESERVED. 4. Thanh toán/xử lý đánh USED; hủy đủ điều kiện RELEASED.
+P1117 [TableParagraph] Luồng thay thế
+P1118 [TableParagraph] Kết hợp một giảm hàng và một miễn phí vận chuyển; dùng cùng điểm. Admin tạm dừng mã hoặc xem lịch sử.
+P1119 [TableParagraph] Ngoại lệ
+P1120 [TableParagraph] Mã hết hạn/hết lượt/sai phạm vi bị từ chối. Sau có lịch sử không sửa điều kiện làm thay đổi quyền lợi đã ghi nhận; hoàn sau hoàn tất không tự phát lại mã.
+P1121 [ListParagraph] 3.3.4.18 UC-18 Đánh giá sản phẩm và điểm thưởng
+P1122 [BodyText] Bảng 3.24. Đặc tả use case UC-18
+P1123 [TableParagraph] Thuộc tính
+P1124 [TableParagraph] Nội dung
+P1125 [TableParagraph] Mã và tên
+P1126 [TableParagraph] UC-18 — Đánh giá sản phẩm và điểm thưởng
+P1127 [TableParagraph] Tác nhân và ưu tiên
+P1128 [TableParagraph] Khách hàng; ưu tiên trung bình. FR-18, FR-19.
+P1129 [TableParagraph] Kích hoạt và tiền điều kiện
+P1130 [TableParagraph] Customer đã nhận sản phẩm; dùng điểm cần số dư đủ và checkout hợp lệ.
+P1131 [TableParagraph] Điều kiện sau
+P1132 [TableParagraph] Lưu đánh giá duy nhất; số dư và lịch sử điểm có căn cứ, không cộng/trừ lặp.
+P1133 [TableParagraph] Luồng chính
+P1134 [TableParagraph] 1. Xem đơn đã giao và chọn sản phẩm. 2. Gửi 1–5 sao/nội dung. 3. Backend kiểm tra đã mua và chủ đánh giá. 4. Lưu/tính thưởng hợp lệ. 5. Khách xem điểm và chọn số dùng khi checkout.
+P1135 [TableParagraph] Luồng thay thế
+P1136 [TableParagraph] Sửa đánh giá không nhận thưởng lần nữa. Đơn giao thành công thưởng theo quy tắc; hủy/hoàn điều chỉnh theo lịch sử điểm.
+P1137 [TableParagraph] Ngoại lệ
+P1138 [TableParagraph] Chưa mua/chưa nhận, sửa đánh giá người khác hoặc vượt số dư bị từ chối. Mức đổi được chặn ở 50% tạm tính sau coupon hàng.
+P1139 [ListParagraph] 3.3.4.19 UC-19 Liên hệ hỗ trợ và nhận thông báo
+P1140 [BodyText] Bảng 3.25. Đặc tả use case UC-19
+P1141 [TableParagraph] Thuộc tính
+P1142 [TableParagraph] Nội dung
+P1143 [TableParagraph] Mã và tên
+P1144 [TableParagraph] UC-19 — Liên hệ hỗ trợ và nhận thông báo
+P1145 [TableParagraph] Tác nhân và ưu tiên
+P1146 [TableParagraph] Khách; người dùng; staff; admin; ưu tiên trung bình. FR-20.
+P1147 [TableParagraph] Kích hoạt và tiền điều kiện
+P1148 [TableParagraph] Gửi liên hệ công khai; xem lịch sử/thông báo cần tài khoản; xử lý hỗ trợ cần manage_contacts.
+P1149 [TableParagraph] Điều kiện sau
+P1150 [TableParagraph] Yêu cầu có trạng thái open/replied/resolved; thông báo lưu đúng người nhận.
+P1151 [TableParagraph] Luồng chính
+P1152 [TableParagraph] 1. Khách gửi họ tên, email, điện thoại và nội dung. 2. Lưu và báo bộ phận vận hành. 3. Staff/admin phản hồi hoặc đóng. 4. Khách có tài khoản xem lịch sử. 5. Sự kiện được phát SSE và hiển thị số chưa đọc.
+P1153 [TableParagraph] Luồng thay thế
+P1154 [TableParagraph] Người dùng đánh dấu một/tất cả đã đọc; khi mất kết nối tải lại từ dữ liệu lưu.
+P1155 [TableParagraph] Ngoại lệ
+P1156 [TableParagraph] Liên hệ khách không gắn tài khoản không có trang lịch sử riêng. Không được đọc/đánh dấu thông báo người khác; nội dung sai validation bị từ chối.
+P1157 [ListParagraph] 3.3.4.20 UC-20 Tư vấn mua sắm bằng chatbot
+P1158 [BodyText] Bảng 3.26. Đặc tả use case UC-20
+P1159 [TableParagraph] Thuộc tính
+P1160 [TableParagraph] Nội dung
+P1161 [TableParagraph] Mã và tên
+P1162 [TableParagraph] UC-20 — Tư vấn mua sắm bằng chatbot
+P1163 [TableParagraph] Tác nhân và ưu tiên
+P1164 [TableParagraph] Khách; khách hàng; Gemini; ưu tiên trung bình. FR-21.
+P1165 [TableParagraph] Kích hoạt và tiền điều kiện
+P1166 [TableParagraph] Người dùng gửi câu hỏi; phiên chat tách theo tài khoản hoặc token khách.
+P1167 [TableParagraph] Điều kiện sau
+P1168 [TableParagraph] Trả tư vấn trong phạm vi công khai; lưu hội thoại đã lọc, không thay đổi giao dịch.
+P1169 [TableParagraph] Luồng chính
+P1170 [TableParagraph] 1. Nhận câu hỏi/phiên. 2. Che mẫu dữ liệu nhạy cảm, kiểm tra phạm vi. 3. Đọc catalog/chính sách và lịch sử giới hạn. 4. Gọi Gemini với prompt backend. 5. Kiểm tra phản hồi/sản phẩm và trả client.
+P1171 [TableParagraph] Luồng thay thế
+P1172 [TableParagraph] Thiếu khóa hoặc API lỗi dùng bộ trả lời dự phòng. Câu hỏi tiếp nối dùng lịch sử cùng chủ thể.
+P1173 [TableParagraph] Ngoại lệ
+P1174 [TableParagraph] Yêu cầu hồ sơ riêng, đơn cá nhân, doanh thu, bí mật hoặc thao tác thanh toán bị từ chối; không tin giá/tồn do client đưa vào prompt.
+P1175 [normal]  [IMAGES:1]
+P1176 [BodyText] Hình 3.14. Biểu đồ tuần tự tư vấn bằng chatbot
+P1177 [ListParagraph] 3.3.4.21 UC-21 Quản lý tài khoản vai trò và trạng thái
+P1178 [BodyText] Bảng 3.27. Đặc tả use case UC-21
+P1179 [TableParagraph] Thuộc tính
+P1180 [TableParagraph] Nội dung
+P1181 [TableParagraph] Mã và tên
+P1182 [TableParagraph] UC-21 — Quản lý tài khoản vai trò và trạng thái
+P1183 [TableParagraph] Tác nhân và ưu tiên
+P1184 [TableParagraph] Quản trị viên; ưu tiên cao. FR-22.
+P1185 [TableParagraph] Kích hoạt và tiền điều kiện
+P1186 [TableParagraph] Tài khoản có manage_users và truy cập khu vực quản trị.
+P1187 [TableParagraph] Điều kiện sau
+P1188 [TableParagraph] Lưu role/trạng thái hợp lệ; người dùng bị kiểm soát theo cấu hình mới.
+P1189 [TableParagraph] Luồng chính
+P1190 [TableParagraph] 1. Tìm/lọc người dùng. 2. Xem role/permission hiện có. 3. Chọn vai trò hoặc trạng thái. 4. Backend kiểm tra tự bảo vệ và dữ liệu. 5. Lưu, tải lại danh sách.
+P1191 [TableParagraph] Luồng thay thế
+P1192 [TableParagraph] Không tạo mô hình role/permission tùy ý ngoài chức năng hiện có; sử dụng các role được seed.
+P1193 [TableParagraph] Ngoại lệ
+P1194 [TableParagraph] Admin không tự đổi role/trạng thái của chính mình qua API này. Thiếu quyền hoặc role không hợp lệ bị từ chối.
+P1195 [ListParagraph] 3.3.4.22 UC-22 Xem báo cáo và xuất dữ liệu kinh doanh
+P1196 [BodyText] Bảng 3.28. Đặc tả use case UC-22
+P1197 [TableParagraph] Thuộc tính
+P1198 [TableParagraph] Nội dung
+P1199 [TableParagraph] Mã và tên
+P1200 [TableParagraph] UC-22 — Xem báo cáo và xuất dữ liệu kinh doanh
+P1201 [TableParagraph] Tác nhân và ưu tiên
+P1202 [TableParagraph] Quản trị viên; ưu tiên trung bình. FR-23.
+P1203 [TableParagraph] Kích hoạt và tiền điều kiện
+P1204 [TableParagraph] Role admin; khoảng ngày hợp lệ, tối đa hai năm.
+P1205 [TableParagraph] Điều kiện sau
+P1206 [TableParagraph] Trả các chỉ số và CSV cùng kỳ, cùng quy tắc tổng hợp.
+P1207 [TableParagraph] Luồng chính
+P1208 [TableParagraph] 1. Chọn kỳ 7/30/90 ngày hoặc nhập ngày. 2. Backend tổng hợp payment completed theo paid_at. 3. Lấy đơn theo trạng thái, sản phẩm, khách mới, tồn thấp và coupon. 4. Hiển thị dashboard. 5. Xuất CSV UTF-8 khi yêu cầu.
+P1209 [TableParagraph] Luồng thay thế
+P1210 [TableParagraph] Không truyền ngày dùng 30 ngày gần nhất tính cả hôm nay. Không có dữ liệu trả tập rỗng/chỉ số phù hợp.
+P1211 [TableParagraph] Ngoại lệ
+P1212 [TableParagraph] Khoảng ngày đảo hoặc quá giới hạn bị từ chối; không cộng đơn chỉ mới tạo vào doanh thu đã thu.
+P1213 [Heading2] 3.4 Thiết kế kiến trúc hệ thống
+P1214 [ListParagraph] 3.4.1 Lựa chọn mô hình kiến trúc
+P1215 [BodyText] GreenFarm sử dụng mô hình web client–server, frontend Next.js và backend Spring Boot cung cấp REST API. Backend là một ứng dụng nguyên khối được tổ chức theo các lớp và dịch vụ nghiệp vụ, cùng đóng gói trong một JAR. Lựa chọn này giúp đặt đơn, giữ kho, ghi coupon và trừ điểm trong cùng giao dịch dữ liệu.
+P1216 [BodyText] Bảng 3.29. Quyết định kiến trúc và đánh đổi
+P1217 [TableParagraph] Quyết định
+P1218 [TableParagraph] Căn cứ và lợi ích
+P1219 [TableParagraph] Đánh đổi
+P1220 [TableParagraph] Next.js tách Spring Boot
+P1221 [TableParagraph] Phát triển giao diện và API riêng; tổ chức trang theo vai trò
+P1222 [TableParagraph] Cần quản lý token, CORS, cache và địa chỉ API
+P1223 [TableParagraph] Backend nguyên khối phân lớp
+P1224 [TableParagraph] Nghiệp vụ liên kết chặt; transaction tập trung, dễ triển khai đồ án
+P1225 [TableParagraph] Các dịch vụ cùng tiến trình và phiên bản triển khai
+P1226 [TableParagraph] MySQL, JPA và Flyway
+P1227 [TableParagraph] Quan hệ rõ, khóa/ràng buộc, truy cập ORM và migration có phiên bản
+P1228 [TableParagraph] Phải đồng bộ entity với SQL, kiểm soát truy vấn và khóa
+P1229 [TableParagraph] Snapshot đơn hàng
+P1230 [TableParagraph] Giữ tên, giá, đơn vị, ảnh, địa chỉ và gói hàng lúc mua
+P1231 [TableParagraph] Lặp một phần dữ liệu để bảo toàn lịch sử
+P1232 [TableParagraph] SSE và tác vụ định kỳ
+P1233 [TableParagraph] Thông báo một chiều, retry email và quét hết hạn phù hợp một backend
+P1234 [TableParagraph] Luồng SSE trong bộ nhớ cần thiết kế thêm khi chạy nhiều replica
+P1235 [TableParagraph] Tích hợp tại backend
+P1236 [TableParagraph] Giữ bí mật và tập trung xác minh dữ liệu dịch vụ ngoài
+P1237 [TableParagraph] Phải xử lý timeout, callback lặp và trạng thái chưa xác định
+P1238 [TableParagraph] Vercel và Railway
+P1239 [TableParagraph] Tách nơi phục vụ frontend với tiến trình Java và MySQL
+P1240 [TableParagraph] Cần thống nhất domain, biến môi trường và cấu hình callback
+P1241 [ListParagraph] 3.4.2 Kiến trúc tổng thể và thành phần
+P1242 [BodyText] Trình duyệt tải giao diện Next.js, gửi yêu cầu HTTPS đến Spring Boot. JwtAuthenticationFilter xác minh access token và tạo principal; Spring Security cùng kiểm tra tại phương thức quyết định quyền truy cập. Controller nhận DTO hợp lệ, Service xử lý nghiệp vụ, Repository đọc/ghi MySQL qua JPA. GlobalExceptionHandler và các bộ xử lý bảo mật chuẩn hóa lỗi.
+P1243 [normal]  [IMAGES:1]
+P1244 [BodyText] Hình 3.15. Kiến trúc tổng thể của hệ thống GreenFarm
+P1245 [BodyText] Bảng 3.30. Trách nhiệm các thành phần
+P1246 [TableParagraph] Thành phần
+P1247 [TableParagraph] Trách nhiệm
+P1248 [TableParagraph] Trang và component Next.js
+P1249 [TableParagraph] Cửa hàng, tài khoản, portal admin/staff/giao hàng; biểu mẫu và trạng thái tương tác
+P1250 [TableParagraph] Axios, TanStack Query, Zustand
+P1251 [TableParagraph] Gọi API, quản lý dữ liệu/cache, làm mới phiên và trạng thái dùng chung
+P1252 [TableParagraph] Security và AuthService
+P1253 [TableParagraph] JWT, BCrypt, phiên refresh, khóa đăng nhập, khôi phục mật khẩu và quyền
+P1254 [TableParagraph] Catalog, Cart, GuestCommerce
+P1255 [TableParagraph] Dữ liệu công khai, giỏ tài khoản/khách, gộp giỏ và đặt hàng khách
+P1256 [TableParagraph] OrderService, OrderLifecycleService
+P1257 [TableParagraph] Báo giá, snapshot, tạo đơn, chuyển trạng thái và phối hợp thanh toán–kho–điểm
+P1258 [TableParagraph] Inventory, Supplier
+P1259 [TableParagraph] Lô, FEFO, giữ/xuất/hoàn hàng, kiểm kê, hạn dùng và nhà cung cấp
+P1260 [TableParagraph] CouponEngine, Loyalty
+P1261 [TableParagraph] Kiểm tra ưu đãi, vòng đời lượt dùng, số dư và lịch sử điểm
+P1262 [TableParagraph] Payment, VnpayRefund, RefundRequest
+P1263 [TableParagraph] Callback, hết hạn thanh toán, yêu cầu/ghi nhận hoàn tiền
+P1264 [TableParagraph] GhnShipment, GhnWebhook
+P1265 [TableParagraph] Tính phí, vận đơn, xác minh sự kiện, đồng bộ trạng thái và đối soát COD
+P1266 [TableParagraph] Review, Contact, Notification
+P1267 [TableParagraph] Đánh giá đã mua, hỗ trợ, thông báo lưu bền và luồng SSE
+P1268 [TableParagraph] Chatbot, ImageStorage, InvoiceEmail
+P1269 [TableParagraph] Tư vấn công khai, lưu ảnh, gửi hóa đơn và retry email
+P1270 [TableParagraph] BusinessReport và scheduler
+P1271 [TableParagraph] Tổng hợp/CSV; quét payment/lô hết hạn và gửi lại email
+P1273 [BodyText] Một đơn hàng không được cập nhật trực tiếp từ giao diện bằng cách ghi cơ sở dữ liệu. Mọi thay đổi trạng thái đi qua nghiệp vụ kiểm tra điều kiện và ghi lịch sử. Các lời gọi ngoài có thể thành công dù kết nối trả kết quả bị gián đoạn; mã yêu cầu, mã tham chiếu và thao tác tra cứu lại giúp hạn chế xử lý trùng.
+P1274 [ListParagraph] 3.4.3 Mô hình triển khai trên Railway và Vercel
+P1275 [BodyText] Trong mô hình triển khai của đề tài, frontend được triển khai trên Vercel, backend Spring Boot được đóng gói Docker và chạy trên Railway. MySQL được tổ chức thành dịch vụ dữ liệu riêng trong Railway với volume bền vững; ảnh mới được lưu trên Cloudinary. Cách bố trí này tách giao diện, tiến trình nghiệp vụ và dữ liệu, đồng thời cho phép backend nhận Return/IPN và webhook qua địa chỉ HTTPS công khai.
+P1276 [normal]  [IMAGES:1]
+P1277 [BodyText] Hình 3.16. Sơ đồ triển khai GreenFarm trên Vercel và Railway
+P1278 [BodyText] Frontend sử dụng thư mục gốc frontend, cài đặt theo package-lock.json và build Next.js. NEXT_PUBLIC_API_BASE_URL trỏ tới URL backend kèm /api. Biến có tiền tố NEXT_PUBLIC_ có thể xuất hiện trong mã gửi xuống trình duyệt, vì vậy chỉ chứa địa chỉ công khai. Việc thay biến build của frontend được áp dụng qua bản triển khai mới theo cơ chế Vercel [1].
+P1279 [BodyText] Backend được build từ Dockerfile tại gốc repository; server.port đọc PORT do nền tảng cung cấp. railway.json khai báo healthcheck /api/health, thời gian chờ 300 giây và khởi động lại khi lỗi tối đa 10 lần. Healthcheck hỗ trợ quyết định đưa bản triển khai vào phục vụ, không thay thế giám sát liên tục hoặc kiểm tra toàn bộ nghiệp vụ [2].
+P1280 [BodyText] Bảng 3.31. Cấu hình các thành phần triển khai
+P1281 [TableParagraph] Thành phần
+P1282 [TableParagraph] Cấu hình chính
+P1283 [TableParagraph] Mục đích
+P1284 [TableParagraph] Vercel
+P1285 [TableParagraph] Root frontend; framework Next.js; npm run build; NEXT_PUBLIC_API_BASE_URL
+P1286 [TableParagraph] Phục vụ web và trỏ tới REST API công khai
+P1287 [TableParagraph] Railway backend
+P1288 [TableParagraph] Dockerfile; PORT; /api/health; restart ON_FAILURE
+P1289 [TableParagraph] Chạy JVM, scheduler và endpoint HTTPS
+P1290 [TableParagraph] Railway MySQL
+P1291 [TableParagraph] MySQL tương thích schema; volume /var/lib/mysql; DB_URL hoặc DB_HOST/PORT/NAME
+P1292 [TableParagraph] Lưu dữ liệu nghiệp vụ bền vững, kết nối từ backend
+P1293 [TableParagraph] Spring Security
+P1294 [TableParagraph] APP_CORS_ALLOWED_ORIGINS chứa origin Vercel hợp lệ; JWT_SECRET và tham số phiên
+P1295 [TableParagraph] Cho phép frontend đã xác định, bảo vệ API
+P1296 [TableParagraph] Flyway
+P1297 [TableParagraph] FLYWAY_ENABLED; migration V1–V25; backup trước nâng cấp
+P1298 [TableParagraph] Quản lý cấu trúc và kiểm soát thay đổi dữ liệu
+P1299 [TableParagraph] Email và ảnh
+P1300 [TableParagraph] MAIL_*; INVOICE_EMAIL_*; STOREFRONT_URL; CLOUDINARY_*
+P1301 [TableParagraph] Hóa đơn, khôi phục mật khẩu và tài nguyên ảnh
+P1302 [TableParagraph] VNPAY
+P1303 [TableParagraph] Merchant/secret; VNPAY_RETURN_URL; URL trang kết quả frontend; đăng ký IPN backend
+P1304 [TableParagraph] Callback đúng môi trường và xác minh thanh toán
+P1305 [TableParagraph] GHN
+P1306 [TableParagraph] GHN_ENABLED; token/shop/secret staging; webhook backend
+P1307 [TableParagraph] Báo phí, vận đơn và nhận sự kiện được xác thực
+P1308 [TableParagraph] Gemini
+P1309 [TableParagraph] GEMINI_API_KEY; GEMINI_CHAT_MODEL tại backend
+P1310 [TableParagraph] Tư vấn theo catalog mà không lộ khóa
+P1312 [BodyText] MySQL không được truy cập trực tiếp từ trình duyệt. Các URL frontend/backend ở cấu hình email và thanh toán phải đồng nhất với bản triển khai. Nếu tiếp tục dùng ảnh local cũ, backend cần volume cho UPLOAD_DIRECTORY; hệ thống tệp tạm của container không được coi là nơi lưu bền. Với mô hình chọn Cloudinary, URL ảnh được lưu trong MySQL để giao diện tải tài nguyên trực tiếp.
+P1313 [BodyText] Thông báo SSE kết nối đến backend Railway và gửi kèm xác thực theo cách client đang sử dụng. Phương án một backend phù hợp cơ chế phát thông báo trong bộ nhớ hiện tại; khi chạy nhiều replica cần bổ sung cơ chế chia sẻ sự kiện. Việc sao lưu MySQL, thử khôi phục, kiểm tra callback và theo dõi log là các công việc vận hành riêng, không suy ra từ healthcheck thành công.
+P1314 [ListParagraph] 3.4.4 Thiết kế trợ lý tư vấn AI
+P1315 [BodyText] Chatbot tiếp nhận câu hỏi và lấy lịch sử theo user_id hoặc hash token phiên khách. Backend che các mẫu email, số điện thoại và chuỗi số nhạy cảm trước khi lưu/gửi; giới hạn ngữ cảnh vào sản phẩm công khai, giá, tồn và chính sách mua hàng. Câu hỏi yêu cầu dữ liệu cá nhân, doanh thu hoặc cấu hình nội bộ bị từ chối.
+P1316 [normal]  [IMAGES:1]
+P1317 [BodyText] Hình 3.17. Luồng xử lý và kiểm soát dữ liệu của chatbot
+P1318 [BodyText] ChatbotService tạo prompt tại backend, gọi Gemini khi có cấu hình và xử lý phản hồi trước khi trả giao diện. Thẻ sản phẩm được đối chiếu catalog. Khi không có khóa hoặc dịch vụ lỗi, bộ trả lời dự phòng sử dụng dữ liệu công khai. Cơ chế này hỗ trợ tư vấn nhưng không bảo đảm loại bỏ mọi sai sót của mô hình. AI không được quyết định giá, trừ kho, tạo đơn hoặc xác nhận thanh toán.
+P1319 [Heading2] 3.5 Thiết kế cơ sở dữ liệu
+P1320 [ListParagraph] 3.5.1 Mô hình dữ liệu khái niệm
+P1321 [BodyText] Mô hình xoay quanh sản phẩm, người mua và đơn hàng. Danh mục phân loại sản phẩm; mỗi sản phẩm có nhiều ảnh và nhiều lô kho. Người mua có thể là tài khoản hoặc phiên khách. Đơn lưu các dòng hàng, lịch sử, giao dịch thanh toán và thông tin giao nhận; phân bổ kho nối từng dòng hàng với các lô thực tế.
+P1322 [normal]  [IMAGES:1]
+P1323 [BodyText] Hình 3.18. Sơ đồ thực thể liên kết mức khái quát
+P1324 [ListParagraph] 3.5.2 Tổng quan lược đồ quan hệ
+P1325 [BodyText] Các migration V1–V25 khai báo 36 tên bảng khác nhau, gồm 35 bảng phục vụ mô hình hiện tại và bảng password_reset_tokens kế thừa. Chức năng khôi phục mật khẩu hiện dùng greenfarm_password_reset_tokens. flyway_schema_history là bảng kỹ thuật do Flyway quản lý, không tính vào 36 bảng này.
+P1326 [BodyText] Bảng 3.32. Phân nhóm các bảng dữ liệu
+P1327 [TableParagraph] Nhóm
+P1328 [TableParagraph] Số bảng
+P1329 [TableParagraph] Các bảng
+P1330 [TableParagraph] Tài khoản và địa chỉ
+P1331 [TableParagraph] 8
+P1332 [TableParagraph] users, roles, permissions, role_permissions, refresh_tokens, greenfarm_password_reset_tokens, password_reset_tokens, shipping_addresses
+P1333 [TableParagraph] Catalog
+P1334 [TableParagraph] 3
+P1335 [TableParagraph] categories, products, product_images
+P1336 [TableParagraph] Giỏ và phiên khách
+P1337 [TableParagraph] 4
+P1338 [TableParagraph] cart_items, wishlists, guest_sessions, guest_cart_items
+P1339 [TableParagraph] Đơn và thanh toán
+P1340 [TableParagraph] 6
+P1341 [TableParagraph] orders, order_items, order_status_history, payments, refund_requests, vnpay_refunds
+P1342 [TableParagraph] Ưu đãi
+P1343 [TableParagraph] 4
+P1344 [TableParagraph] coupons, coupon_categories, coupon_products, coupon_usages
+P1345 [TableParagraph] Kho và nguồn cung
+P1346 [TableParagraph] 4
+P1347 [TableParagraph] suppliers, inventory_batches, order_inventory_allocations, inventory_transactions
+P1348 [TableParagraph] Giao nhận GHN
+P1349 [TableParagraph] 2
+P1350 [TableParagraph] shipments, shipment_events
+P1351 [TableParagraph] Tương tác và điểm
+P1352 [TableParagraph] 5
+P1353 [TableParagraph] reviews, contacts, notifications, loyalty_point_transactions, chat_messages
+P1354 [TableParagraph] Tổng
+P1355 [TableParagraph] 36
+P1356 [TableParagraph] Không bao gồm bảng metadata của Flyway
+P1357 [BodyText] Các bảng nghiệp vụ thường dùng khóa số tự tăng, khóa ngoại và thời điểm tạo/cập nhật. role_permissions và các bảng nối phạm vi coupon dùng cặp khóa liên kết. Bảng password_reset_tokens cũ được giữ để tương thích dữ liệu, không đại diện cho một quy trình khôi phục đang hoạt động khác.
+P1358 [ListParagraph] 3.5.3 Quan hệ và ràng buộc toàn vẹn
+P1359 [BodyText] Bảng 3.33. Quan hệ chính và ràng buộc nghiệp vụ
+P1360 [TableParagraph] Quan hệ hoặc tài nguyên
+P1361 [TableParagraph] Ràng buộc thiết kế
+P1362 [TableParagraph] roles–users; roles–permissions
+P1363 [TableParagraph] Một role có nhiều users; role và permission N–N qua role_permissions; mỗi user hiện gắn một role
+P1364 [TableParagraph] categories–products–product_images
+P1365 [TableParagraph] Danh mục 1–N sản phẩm; sản phẩm 1–N ảnh; slug sản phẩm/danh mục duy nhất
+P1366 [TableParagraph] Giỏ và yêu thích
+P1367 [TableParagraph] Mỗi cặp user–product hoặc guest_session–product là một dòng; số lượng phải dương
+P1368 [TableParagraph] Chủ đơn
+P1369 [TableParagraph] user_id được phép rỗng với khách; guest_session_id và snapshot liên hệ xác định ngữ cảnh mua; kiểm tra chủ sở hữu ở service
+P1370 [TableParagraph] orders–order_items/history
+P1371 [TableParagraph] Một đơn có nhiều dòng và mốc lịch sử; dòng giữ snapshot giá/tên/đơn vị/ảnh/gói hàng
+P1372 [TableParagraph] orders–payments/shipments
+P1373 [TableParagraph] Luồng hiện tại tạo một payment cho đơn nhưng SQL chưa unique payments.order_id; shipments.order_id có unique nên tối đa một hồ sơ vận chuyển mỗi đơn
+P1374 [TableParagraph] coupon_usages
+P1375 [TableParagraph] Unique (coupon_id, order_id); khóa coupon trước kiểm tra hạn mức; vòng đời RESERVED/USED/RELEASED
+P1376 [TableParagraph] Lô và phân bổ
+P1377 [TableParagraph] Một sản phẩm có nhiều lô; một dòng đơn phân bổ nhiều lô; không âm tồn/giữ và không hoàn một phân bổ hai lần
+P1378 [TableParagraph] reviews và điểm
+P1379 [TableParagraph] Unique user–product; đánh giá kiểm tra đã mua; chỉ mục/khóa nghiệp vụ chống thưởng, dùng và hoàn điểm lặp
+P1380 [TableParagraph] Vận đơn và sự kiện
+P1381 [TableParagraph] order_id, client_order_code, provider_order_code duy nhất; event_key duy nhất trong một shipment
+P1382 [TableParagraph] Token nhạy cảm
+P1383 [TableParagraph] Refresh, phiên khách, tra cứu đơn, chat khách và reset dùng hash trong lưu trữ; thời hạn/trạng thái dùng được kiểm tra
+P1384 [TableParagraph] Hoàn tiền
+P1385 [TableParagraph] Lưu request ID duy nhất và trạng thái gateway; không gửi yêu cầu mới khi yêu cầu trước còn chờ xử lý
+P1386 [BodyText] Các quan hệ khai báo trong database bảo vệ tham chiếu; điều kiện như vai trò nhân viên giao, chủ đơn, hạn coupon hoặc đã mua sản phẩm được kiểm tra trong service. Không coi mọi điều kiện nghiệp vụ đều là CHECK constraint của MySQL.
+P1387 [ListParagraph] 3.5.4 Sơ đồ thực thể liên kết theo nhóm
+P1388 [BodyText] Các ERD dưới đây giữ tên bảng và trường tham chiếu theo mã nguồn, lược bớt trường mô tả và thời gian để dễ đọc. PK là khóa chính, FK là khóa ngoại; số lượng 0..1 và 0..N thể hiện liên kết tùy chọn. Những thực thể xuất hiện ở nhiều hình là điểm nối giữa các nhóm.
+P1389 [normal]  [IMAGES:1]
+P1390 [BodyText] Hình 3.19. ERD nhóm tài khoản phiên và giỏ hàng
+P1391 [normal]  [IMAGES:1]
+P1392 [BodyText] Hình 3.20. ERD nhóm catalog đơn hàng và thanh toán
+P1393 [normal]  [IMAGES:1]
+P1394 [BodyText] Hình 3.21. ERD nhóm nhà cung cấp kho và phân bổ lô
+P1395 [normal]  [IMAGES:1]
+P1396 [BodyText] Hình 3.22. ERD nhóm ưu đãi điểm tương tác và giao nhận
+P1397 [ListParagraph] 3.5.5 Từ điển dữ liệu trọng tâm
+P1398 [BodyText] Từ điển tập trung vào trường nhận diện, quan hệ và dữ liệu quyết định nghiệp vụ; các cột mô tả phụ, created_at và updated_at được lược khi không ảnh hưởng cách hiểu. Kiểu ghi theo SQL migration; cột trạng thái có thể là ENUM hoặc chuỗi được chuyển đổi từ enum Java tùy bảng.
+P1399 [BodyText] Bảng 3.34. Từ điển dữ liệu tài khoản và phiên
+P1400 [TableParagraph] Bảng
+P1401 [TableParagraph] Trường trọng tâm
+P1402 [TableParagraph] Kiểu chính
+P1403 [TableParagraph] Ý nghĩa và ràng buộc
+P1404 [TableParagraph] users
+P1405 [TableParagraph] id; role_id; email; password
+P1406 [TableParagraph] BIGINT; VARCHAR
+P1407 [TableParagraph] PK; FK roles; email unique; password BCrypt. Có status, credential_version, bộ đếm khóa và loyalty_points_balance.
+P1408 [TableParagraph] roles; permissions
+P1409 [TableParagraph] id; name
+P1410 [TableParagraph] BIGINT; VARCHAR
+P1411 [TableParagraph] PK; tên role/permission duy nhất; role_permissions(role_id, permission_id) là bảng nối N–N.
+P1412 [TableParagraph] refresh_tokens
+P1413 [TableParagraph] id; user_id; token_hash; expires_at; revoked_at; replaced_by_hash
+P1414 [TableParagraph] BIGINT; CHAR(64); TIMESTAMP
+P1415 [TableParagraph] Lưu hash duy nhất, hạn và quan hệ xoay vòng; không lưu refresh token thô.
+P1416 [TableParagraph] greenfarm_password_reset_tokens
+P1417 [TableParagraph] id; user_id; token_hash; credential_version; expires_at; used_at
+P1418 [TableParagraph] BIGINT; CHAR(64); INT; DATETIME
+P1419 [TableParagraph] Token reset hiện tại; hash unique; kiểm tra hạn, phiên bản và thời điểm đã dùng.
+P1420 [TableParagraph] password_reset_tokens
+P1421 [TableParagraph] email; token; created_at
+P1422 [TableParagraph] VARCHAR; TIMESTAMP
+P1423 [TableParagraph] Bảng kế thừa từ baseline; email là khóa chính, không dùng cho luồng reset hiện tại.
+P1424 [TableParagraph] shipping_addresses
+P1425 [TableParagraph] id; user_id; full_name; phone; address; city; default
+P1426 [TableParagraph] BIGINT; VARCHAR; BOOLEAN
+P1427 [TableParagraph] Địa chỉ theo user; cột default xác định mặc định; có ghn_province_id/name và ghn_ward_id/name cho GHN.
+P1428 [BodyText] Bảng 3.35. Từ điển dữ liệu catalog giỏ và phiên khách
+P1429 [TableParagraph] Bảng
+P1430 [TableParagraph] Trường trọng tâm
+P1431 [TableParagraph] Kiểu chính
+P1432 [TableParagraph] Ý nghĩa và ràng buộc
+P1433 [TableParagraph] categories
+P1434 [TableParagraph] id; name; slug; description; image
+P1435 [TableParagraph] BIGINT; VARCHAR; TEXT
+P1436 [TableParagraph] Tên/slug unique; ảnh URL. Có trường tên/mô tả tiếng Anh trong schema.
+P1437 [TableParagraph] products
+P1438 [TableParagraph] id; category_id; slug; price; stock; status; unit
+P1439 [TableParagraph] BIGINT; VARCHAR; DECIMAL; INT; ENUM
+P1440 [TableParagraph] FK danh mục; stock là tồn khả dụng đồng bộ; có origin, certification, storage_instructions.
+P1441 [TableParagraph] products
+P1442 [TableParagraph] ghn_eligible; package_weight_g; package_length_cm/width_cm/height_cm
+P1443 [TableParagraph] BOOLEAN; INT
+P1444 [TableParagraph] Điều kiện GHN và gói hàng; thông số không tự chứng minh hàng được nhận vận chuyển.
+P1445 [TableParagraph] product_images
+P1446 [TableParagraph] id; product_id; image
+P1447 [TableParagraph] BIGINT; VARCHAR
+P1448 [TableParagraph] Ảnh 1–N theo sản phẩm; lưu đường dẫn, không lưu nhị phân ảnh.
+P1449 [TableParagraph] cart_items; wishlists
+P1450 [TableParagraph] id; user_id; product_id; quantity (giỏ)
+P1451 [TableParagraph] BIGINT; INT
+P1452 [TableParagraph] Unique user–product từng bảng; chỉ giỏ có quantity dương.
+P1453 [TableParagraph] guest_sessions
+P1454 [TableParagraph] id; token_hash; expires_at; consumed_at; merged_user_id
+P1455 [TableParagraph] BIGINT; CHAR(64); TIMESTAMP
+P1456 [TableParagraph] Hash unique, thời hạn, mốc tiêu thụ và tài khoản gộp; không tự tạo user.
+P1457 [TableParagraph] guest_cart_items
+P1458 [TableParagraph] id; guest_session_id; product_id; quantity
+P1459 [TableParagraph] BIGINT; INT
+P1460 [TableParagraph] FK phiên/sản phẩm; unique cặp phiên–sản phẩm; quantity dương.
+P1461 [BodyText] Bảng 3.36. Từ điển dữ liệu đơn hàng và thanh toán
+P1462 [TableParagraph] Bảng
+P1463 [TableParagraph] Trường trọng tâm
+P1464 [TableParagraph] Kiểu chính
+P1465 [TableParagraph] Ý nghĩa và ràng buộc
+P1466 [TableParagraph] orders
+P1467 [TableParagraph] id; user_id; guest_session_id; delivery_staff_id; shipping_address_id
+P1468 [TableParagraph] BIGINT
+P1469 [TableParagraph] PK và các FK; user/địa chỉ tài khoản có thể rỗng với đơn khách.
+P1470 [TableParagraph] orders
+P1471 [TableParagraph] subtotal; discount_amount; loyalty_discount_amount; shipping_fee; shipping_discount_amount; total_price
+P1472 [TableParagraph] DECIMAL
+P1473 [TableParagraph] Các thành phần tiền được tính tại backend; có loyalty_points_used và snapshot mã coupon.
+P1474 [TableParagraph] orders
+P1475 [TableParagraph] status; recipient_name/phone; shipping_address_line/city; shipping_provider
+P1476 [TableParagraph] ENUM; VARCHAR
+P1477 [TableParagraph] Trạng thái và snapshot giao nhận; có tỉnh/phường GHN, mốc nhận/giao, lý do thất bại.
+P1478 [TableParagraph] orders
+P1479 [TableParagraph] guest_lookup_token_hash; guest_checkout_key
+P1480 [TableParagraph] CHAR(64); VARCHAR(64)
+P1481 [TableParagraph] Xác minh tra cứu và chống đặt lặp; khóa checkout gắn ngữ cảnh guest session.
+P1482 [TableParagraph] order_items
+P1483 [TableParagraph] id; order_id; product_id; product_name/unit/image; quantity; price
+P1484 [TableParagraph] BIGINT; VARCHAR; INT; DECIMAL
+P1485 [TableParagraph] FK đơn/sản phẩm; snapshot giá/tên/ảnh/đơn vị và thông số gói hàng.
+P1486 [TableParagraph] order_status_history
+P1487 [TableParagraph] id; order_id; status; changed_at; note
+P1488 [TableParagraph] BIGINT; ENUM; TIMESTAMP; TEXT
+P1489 [TableParagraph] Dòng lịch sử theo đơn, trạng thái và thời điểm; note ghi ngữ cảnh thao tác.
+P1490 [TableParagraph] payments
+P1491 [TableParagraph] id; order_id; payment_method; amount; status; reference_code; transaction_id
+P1492 [TableParagraph] BIGINT; ENUM; DECIMAL; VARCHAR
+P1493 [TableParagraph] Mã reference_code unique; order_id có index nhưng chưa unique; nghiệp vụ hiện dùng một payment cho đơn.
+P1494 [TableParagraph] payments
+P1495 [TableParagraph] invoice_email_sent_at; invoice_email_attempts; invoice_email_next_retry_at; invoice_email_last_error
+P1496 [TableParagraph] TIMESTAMP; INT; VARCHAR(500)
+P1497 [TableParagraph] Theo dõi gửi hóa đơn và retry; gateway_payload lưu dữ liệu phục vụ đối chiếu.
+P1498 [TableParagraph] refund_requests
+P1499 [TableParagraph] id; order_id; reason; details; status; reviewed_by; reviewed_at; admin_note
+P1500 [TableParagraph] BIGINT; VARCHAR; DATETIME
+P1501 [TableParagraph] Lý do khách, trạng thái và quyết định admin; không thay thế bản ghi gateway.
+P1502 [TableParagraph] vnpay_refunds
+P1503 [TableParagraph] id; payment_id; request_id; refund_amount; transaction_type; status
+P1504 [TableParagraph] BIGINT; VARCHAR; DECIMAL
+P1505 [TableParagraph] request_id unique; lưu mã phản hồi/trạng thái giao dịch và response_payload.
+P1506 [BodyText] Bảng 3.37. Từ điển dữ liệu coupon và điểm thưởng
+P1507 [TableParagraph] Bảng
+P1508 [TableParagraph] Trường trọng tâm
+P1509 [TableParagraph] Kiểu chính
+P1510 [TableParagraph] Ý nghĩa và ràng buộc
+P1511 [TableParagraph] coupons
+P1512 [TableParagraph] id; code; coupon_type; discount_type; scope_type
+P1513 [TableParagraph] BIGINT; VARCHAR
+P1514 [TableParagraph] Mã unique; loại giảm hàng/miễn giao, cách giảm và phạm vi ALL/CATEGORY/PRODUCT.
+P1515 [TableParagraph] coupons
+P1516 [TableParagraph] discount_percentage; discount_amount; max_discount_amount; minimum_order_amount
+P1517 [TableParagraph] INT; DECIMAL
+P1518 [TableParagraph] Giá trị, trần giảm và tối thiểu; có starts_at, expires_at, is_active và giới hạn lượt.
+P1519 [TableParagraph] coupon_categories; coupon_products
+P1520 [TableParagraph] coupon_id; category_id hoặc product_id
+P1521 [TableParagraph] BIGINT
+P1522 [TableParagraph] PK ghép và FK; định nghĩa phạm vi áp dụng coupon.
+P1523 [TableParagraph] coupon_usages
+P1524 [TableParagraph] id; coupon_id; order_id; user_id; guest_session_id; discount_amount; status
+P1525 [TableParagraph] BIGINT; DECIMAL; VARCHAR
+P1526 [TableParagraph] Unique coupon–order; chủ tài khoản hoặc khách; RESERVED/USED/RELEASED và các mốc thời gian.
+P1527 [TableParagraph] loyalty_point_transactions
+P1528 [TableParagraph] id; user_id; order_id; review_id; product_id; type; points; description
+P1529 [TableParagraph] BIGINT; VARCHAR; INT
+P1530 [TableParagraph] Điểm có dấu; truy vết thưởng, đổi, hoàn/điều chỉnh; khóa nghiệp vụ chống xử lý lặp.
+P1531 [BodyText] Bảng 3.38. Từ điển dữ liệu kho và nguồn cung
+P1532 [TableParagraph] Bảng
+P1533 [TableParagraph] Trường trọng tâm
+P1534 [TableParagraph] Kiểu chính
+P1535 [TableParagraph] Ý nghĩa và ràng buộc
+P1536 [TableParagraph] suppliers
+P1537 [TableParagraph] id; supplier_code; name; phone; email; address; status; note
+P1538 [TableParagraph] BIGINT; VARCHAR
+P1539 [TableParagraph] supplier_code unique; thông tin nguồn cung, liên hệ và trạng thái sử dụng.
+P1540 [TableParagraph] inventory_batches
+P1541 [TableParagraph] id; batch_code; product_id; supplier_id; quantity; remaining_quantity; reserved_quantity
+P1542 [TableParagraph] BIGINT; VARCHAR(64); INT
+P1543 [TableParagraph] Mã lô unique; số nhập, còn vật lý và đang giữ; tham chiếu sản phẩm/nhà cung cấp.
+P1544 [TableParagraph] inventory_batches
+P1545 [TableParagraph] import_price; manufacture_date; expiry_date; imported_at; created_by
+P1546 [TableParagraph] DECIMAL; DATE; DATETIME; BIGINT
+P1547 [TableParagraph] Giá nhập, ngày sản xuất/hạn, thời điểm và người nhập; lô mới yêu cầu hạn dùng.
+P1548 [TableParagraph] order_inventory_allocations
+P1549 [TableParagraph] id; order_item_id; batch_id; quantity; status; exported_at; restored_at
+P1550 [TableParagraph] BIGINT; INT; VARCHAR; DATETIME
+P1551 [TableParagraph] Nối dòng đơn với lô; trạng thái giữ/xuất/hoàn và mốc chống hoàn lặp.
+P1552 [TableParagraph] inventory_transactions
+P1553 [TableParagraph] id; product_id; batch_id; type; quantity; quantity_before/after; reserved_before/after
+P1554 [TableParagraph] BIGINT; VARCHAR; INT
+P1555 [TableParagraph] Nhật ký biến động lô và phần giữ; có created_by, reference_id, reason và created_at.
+P1556 [BodyText] Bảng 3.39. Từ điển dữ liệu giao nhận và tương tác
+P1557 [TableParagraph] Bảng
+P1558 [TableParagraph] Trường trọng tâm
+P1559 [TableParagraph] Kiểu chính
+P1560 [TableParagraph] Ý nghĩa và ràng buộc
+P1561 [TableParagraph] shipments
+P1562 [TableParagraph] id; order_id; provider; provider_order_code; client_order_code; shop_id
+P1563 [TableParagraph] BIGINT; VARCHAR; INT
+P1564 [TableParagraph] Unique order/mã khách/mã GHN; liên kết một hồ sơ vận chuyển theo đơn.
+P1565 [TableParagraph] shipments
+P1566 [TableParagraph] customer_shipping_fee; carrier_shipping_fee; cod_amount; shipping_status; last_event_at; cod_transferred_at
+P1567 [TableParagraph] DECIMAL; VARCHAR; DATETIME
+P1568 [TableParagraph] Phí khách/phí hãng, COD, trạng thái và mốc sự kiện/chuyển tiền; có last_error.
+P1569 [TableParagraph] shipment_events
+P1570 [TableParagraph] id; shipment_id; event_key; event_type; shipping_status; event_at
+P1571 [TableParagraph] BIGINT; VARCHAR; DATETIME
+P1572 [TableParagraph] Unique shipment–event_key; lịch sử webhook/sync và mô tả.
+P1573 [TableParagraph] reviews
+P1574 [TableParagraph] id; user_id; product_id; rating; comment
+P1575 [TableParagraph] BIGINT; INT; TEXT
+P1576 [TableParagraph] Unique user–product; rating 1–5; được service kiểm tra đã mua/nhận.
+P1577 [TableParagraph] contacts
+P1578 [TableParagraph] id; user_id; full_name; email; phone_number; message; status; response; responded_by/at
+P1579 [TableParagraph] BIGINT; VARCHAR; TEXT; TIMESTAMP
+P1580 [TableParagraph] Khách có thể không có user_id; dữ liệu phản hồi và người xử lý.
+P1581 [TableParagraph] notifications
+P1582 [TableParagraph] id; user_id; type; message; link; is_read
+P1583 [TableParagraph] BIGINT; VARCHAR; TEXT; BOOLEAN
+P1584 [TableParagraph] Thông báo riêng theo user; link dẫn tới tài nguyên liên quan.
+P1585 [TableParagraph] chat_messages
+P1586 [TableParagraph] id; user_id; guest_token_hash; sender; message; created_at
+P1587 [TableParagraph] BIGINT; CHAR(64); ENUM; TEXT; TIMESTAMP
+P1588 [TableParagraph] Tách lịch sử user/guest hash; nội dung được lọc trước lưu/gửi AI.
+P1589 [ListParagraph] 3.5.6 Chỉ mục lưu trữ và quản lý thay đổi
+P1590 [BodyText] Chỉ mục ưu tiên email/slug/mã duy nhất, cột khóa ngoại, trạng thái và thời gian dùng trong danh sách. Các bảng lịch sử theo đơn, token theo hash, lô theo sản phẩm/hạn dùng và sự kiện theo shipment hỗ trợ truy vấn nghiệp vụ tương ứng. Sản phẩm.stock là giá trị đồng bộ để catalog đọc nhanh; nguồn quyết định khả dụng là các lô còn hạn và phần đang giữ.
+P1591 [BodyText] Flyway thực hiện thay đổi có thứ tự, Hibernate không tự sinh schema ở cấu hình hiện tại. Khi bổ sung nghiệp vụ, tạo migration mới và kiểm tra tương thích dữ liệu đang có. Trước thay đổi cấu trúc hoặc nhập dữ liệu lên Railway cần có bản sao lưu; volume bền vững không thay thế bản sao lưu độc lập.
+P1592 [Heading2] 3.6 Thiết kế API
+P1593 [ListParagraph] 3.6.1 Quy ước thiết kế và phản hồi
+P1594 [BodyText] API đặt dưới tiền tố /api, trao đổi JSON UTF-8, tách đường dẫn công khai, tài khoản, vận hành và quản trị. Tên biến {id}, {productId} hoặc {orderId} biểu diễn định danh tài nguyên tương ứng. Các endpoint trong bảng giữ đúng đường dẫn đang được controller khai báo; tham số tìm kiếm/phân trang được truyền qua query khi chức năng hỗ trợ.
+P1595 [BodyText] Bảng 3.40. Quy ước API
+P1596 [TableParagraph] Nội dung
+P1597 [TableParagraph] Quy ước
+P1598 [TableParagraph] Phương thức
+P1599 [TableParagraph] GET đọc; POST tạo/thao tác nghiệp vụ; PUT thay dữ liệu; PATCH cập nhật từng phần/trạng thái; DELETE xóa khi được phép
+P1600 [TableParagraph] Xác thực
+P1601 [TableParagraph] Authorization: Bearer <access-token>; principal quyết định user_id, role và permission
+P1602 [TableParagraph] Khách vãng lai
+P1603 [TableParagraph] X-Guest-Token cho giỏ/checkout/recovery; tra cứu đơn gửi orderId, email và lookupToken trong body
+P1604 [TableParagraph] Thành công
+P1605 [TableParagraph] ApiResponse gồm success, message, data, timestamp; tạo mới có thể trả HTTP 201
+P1606 [TableParagraph] Lỗi
+P1607 [TableParagraph] ApiError gồm timestamp, status, error, code, message, path và fieldErrors
+P1608 [TableParagraph] Phân trang
+P1609 [TableParagraph] page, size, sort theo Spring Pageable; PageResponse chứa nội dung và metadata phân trang
+P1610 [TableParagraph] File và dòng sự kiện
+P1611 [TableParagraph] Ảnh dùng multipart/form-data; xuất báo cáo text/csv; SSE dùng text/event-stream
+P1612 [TableParagraph] Ngoại lệ hợp đồng
+P1613 [TableParagraph] VNPAY IPN trả RspCode/Message theo gateway; Return chuyển hướng; webhook GHN hợp lệ trả 204
+P1614 [TableParagraph] Kiểm tra đầu vào
+P1615 [TableParagraph] Bean Validation tại DTO và quy tắc tại service; backend đọc lại giá, tồn và quyền
+P1616 [BodyText] Bảng 3.41. Nhóm mã lỗi tiêu biểu
+P1617 [TableParagraph] HTTP
+P1618 [TableParagraph] Mã nghiệp vụ ví dụ
+P1619 [TableParagraph] Ý nghĩa
+P1620 [TableParagraph] 400
+P1621 [TableParagraph] VALIDATION_ERROR, INVALID_ORDER_STATUS
+P1622 [TableParagraph] Dữ liệu đầu vào hoặc giá trị trạng thái không hợp lệ
+P1623 [TableParagraph] 401
+P1624 [TableParagraph] INVALID_CREDENTIALS
+P1625 [TableParagraph] Chưa xác thực, thông tin đăng nhập/token không hợp lệ; thông báo cụ thể theo endpoint
+P1626 [TableParagraph] 403
+P1627 [TableParagraph] ACCESS_DENIED, ROLE_MISMATCH
+P1628 [TableParagraph] Thiếu quyền hoặc đăng nhập sai cổng vai trò
+P1629 [TableParagraph] 404
+P1630 [TableParagraph] ORDER_NOT_FOUND, PRODUCT_NOT_FOUND
+P1631 [TableParagraph] Không có tài nguyên trong phạm vi truy cập của người dùng
+P1632 [TableParagraph] 409
+P1633 [TableParagraph] EMAIL_EXISTS, INVALID_ORDER_TRANSITION
+P1634 [TableParagraph] Xung đột dữ liệu hoặc điều kiện trạng thái nghiệp vụ
+P1635 [TableParagraph] 409
+P1636 [TableParagraph] PAYMENT_NOT_COMPLETED, PAYMENT_REFUND_REQUIRED
+P1637 [TableParagraph] Chưa xác nhận thanh toán hoặc phải hoàn tiền trước khi hủy
+P1638 [TableParagraph] 409
+P1639 [TableParagraph] REFUND_REQUEST_EXISTS, LOYALTY_INSUFFICIENT_POINTS
+P1640 [TableParagraph] Có yêu cầu hoàn tiền đang xử lý hoặc thiếu điểm
+P1641 [TableParagraph] 409
+P1642 [TableParagraph] GHN_STATUS_SYNC_ONLY, GHN_PAYMENT_PENDING
+P1643 [TableParagraph] Trạng thái phải lấy từ GHN hoặc chưa đối soát thanh toán
+P1644 [TableParagraph] 423
+P1645 [TableParagraph] ACCOUNT_LOCKED
+P1646 [TableParagraph] Tài khoản tạm khóa do vượt giới hạn đăng nhập sai
+P1647 [BodyText] HTTP cụ thể của một lỗi phụ thuộc nơi phát sinh; bảng không thay thế hợp đồng trả lỗi của từng endpoint. Chi tiết trường sai nằm trong fieldErrors; không trả stack trace hoặc khóa kết nối cho client.
+P1648 [ListParagraph] 3.6.2 Danh mục API theo phân hệ
+P1649 [BodyText] Để bao quát chức năng mà không lặp đặc tả CRUD, các đường dẫn cùng tài nguyên được nhóm trong một dòng. Dấu {id} là tham số đường dẫn, không phải query. Toàn bộ thao tác vẫn chịu kiểm tra quyền ở backend kể cả khi frontend đã ẩn nút.
+P1650 [BodyText] Các hậu tố trong cột API được nối vào đường dẫn gốc ở đầu ô; dấu / đứng riêng nghĩa là chính đường dẫn gốc, không thêm một cấp tài nguyên.
+P1651 [BodyText] Bảng 3.42. API công khai và xác thực
+P1652 [TableParagraph] Nhóm chức năng
+P1653 [TableParagraph] Đường dẫn gốc và phương thức theo hậu tố
+P1654 [TableParagraph] Use case
+P1655 [TableParagraph] Xác thực và phiên
+P1656 [TableParagraph] /api/authPOST /forgot-password; POST /reset-password; POST /register; POST /login; POST /refresh; POST /logout
+P1657 [TableParagraph] UC-01–03
+P1658 [TableParagraph] Danh mục công khai
+P1659 [TableParagraph] /api/public/categoriesGET /; GET /{slug}
+P1660 [TableParagraph] UC-04
+P1661 [TableParagraph] Hội thoại tư vấn
+P1662 [TableParagraph] /api/public/chat/messagesGET/POST /
+P1663 [TableParagraph] UC-20
+P1664 [TableParagraph] Gửi liên hệ
+P1665 [TableParagraph] /api/public/contactsPOST /
+P1666 [TableParagraph] UC-19
+P1667 [TableParagraph] Gợi ý coupon
+P1668 [TableParagraph] /api/public/couponsGET /
+P1669 [TableParagraph] UC-17
+P1670 [TableParagraph] Trạng thái và địa chỉ GHN
+P1671 [TableParagraph] /api/public/ghnGET /status; GET /provinces; GET /wards
+P1672 [TableParagraph] UC-07,13
+P1673 [TableParagraph] Webhook GHN
+P1674 [TableParagraph] /api/webhooks/ghn/ordersPOST /
+P1675 [TableParagraph] UC-13
+P1676 [TableParagraph] Phiên giỏ và đơn khách
+P1677 [TableParagraph] /api/public/guestPOST /sessions; GET /payment-methods; GET/DELETE /cart; POST /cart/items; PATCH/DELETE /cart/items/{id}; POST /checkout/preview; POST /orders; GET /orders/recovery; POST /orders/lookup
+P1678 [TableParagraph] UC-05,08
+P1679 [TableParagraph] Health backend
+P1680 [TableParagraph] /api/healthGET /
+P1681 [TableParagraph] Vận hành
+P1682 [TableParagraph] Sản phẩm công khai
+P1683 [TableParagraph] /api/public/productsGET /; GET /{slug}
+P1684 [TableParagraph] UC-04
+P1685 [TableParagraph] Đánh giá công khai
+P1686 [TableParagraph] /api/public/products/{productId}/reviewsGET /
+P1687 [TableParagraph] UC-04,18
+P1688 [BodyText] Bảng 3.43. API tài khoản và mua sắm
+P1689 [TableParagraph] Nhóm chức năng
+P1690 [TableParagraph] Đường dẫn gốc và phương thức theo hậu tố
+P1691 [TableParagraph] Use case
+P1692 [TableParagraph] Giỏ và gộp giỏ
+P1693 [TableParagraph] /api/cartPOST /merge-guest; GET/DELETE /; POST /items; PATCH/DELETE /items/{itemId}; POST /merge
+P1694 [TableParagraph] UC-05,06
+P1695 [TableParagraph] Preview checkout
+P1696 [TableParagraph] /api/checkout/previewPOST /
+P1697 [TableParagraph] UC-07
+P1698 [TableParagraph] Liên hệ của tài khoản
+P1699 [TableParagraph] /api/contacts/mineGET /
+P1700 [TableParagraph] UC-19
+P1701 [TableParagraph] Điểm thưởng
+P1702 [TableParagraph] /api/loyaltyGET /
+P1703 [TableParagraph] UC-18
+P1704 [TableParagraph] Thông báo và SSE
+P1705 [TableParagraph] /api/notificationsGET /stream; GET /; GET /unread-count; PATCH /{id}/read; PATCH /read-all
+P1706 [TableParagraph] UC-19
+P1707 [TableParagraph] Đơn và hậu mãi khách
+P1708 [TableParagraph] /api/ordersPOST/GET /; GET /{id}; PATCH /{id}/cancel; POST /{id}/refund-requests; GET /{id}/refund-request
+P1709 [TableParagraph] UC-07,09,10
+P1710 [TableParagraph] Thanh toán và callback
+P1711 [TableParagraph] /api/paymentsGET /methods; GET /vnpay/return; GET /vnpay/ipn
+P1712 [TableParagraph] UC-09
+P1713 [TableParagraph] Đánh giá đã mua
+P1714 [TableParagraph] /api/reviewsGET /eligibility/{productId}; POST /; PUT /{id}
+P1715 [TableParagraph] UC-18
+P1716 [TableParagraph] Địa chỉ
+P1717 [TableParagraph] /api/shipping-addressesGET/POST /; PUT/DELETE /{id}; PATCH /{id}/default
+P1718 [TableParagraph] UC-07
+P1719 [TableParagraph] Hồ sơ và mật khẩu
+P1720 [TableParagraph] /api/users/mePOST /avatar; GET/PATCH /; PUT /password
+P1721 [TableParagraph] UC-03
+P1722 [TableParagraph] Yêu thích
+P1723 [TableParagraph] /api/wishlistGET /; POST /items; DELETE /items/{productId}
+P1724 [TableParagraph] UC-05
+P1725 [BodyText] Bảng 3.44. API quản trị
+P1726 [TableParagraph] Nhóm chức năng
+P1727 [TableParagraph] Đường dẫn gốc và phương thức theo hậu tố
+P1728 [TableParagraph] Use case
+P1729 [TableParagraph] Báo cáo/CSV
+P1730 [TableParagraph] /api/admin/reportsGET /; GET /export.csv
+P1731 [TableParagraph] UC-22
+P1732 [TableParagraph] Quản lý danh mục
+P1733 [TableParagraph] /api/admin/categoriesGET/POST /; PUT/DELETE /{categoryId}
+P1734 [TableParagraph] UC-14
+P1735 [TableParagraph] Quản lý coupon
+P1736 [TableParagraph] /api/admin/couponsGET/POST /; GET/PUT/DELETE /{id}; GET /{id}/usages; PATCH /{id}/active
+P1737 [TableParagraph] UC-17
+P1738 [TableParagraph] Vận đơn GHN
+P1739 [TableParagraph] /api/admin/orders/{orderId}POST /ghn/create; POST /ghn/sync; POST /ghn/cancel; GET /ghn/print; GET /ghn/events
+P1740 [TableParagraph] UC-13
+P1741 [TableParagraph] Kho admin
+P1742 [TableParagraph] /api/admin/inventoryGET /summary; GET /; GET /batches; GET /transactions; GET /{productId}; POST /import; POST /adjust
+P1743 [TableParagraph] UC-15,16
+P1744 [TableParagraph] Đơn và hoàn tiền admin
+P1745 [TableParagraph] /api/admin/ordersGET /; GET /{id}; PATCH /{id}/status; PATCH /{id}/refund-confirmation; PATCH /{id}/delivery-staff
+P1746 [TableParagraph] UC-10–12
+P1747 [TableParagraph] Quản lý sản phẩm/ảnh
+P1748 [TableParagraph] /api/admin/productsPOST /{productId}/images/upload; GET/POST /; PUT /{productId}; PATCH /{productId}/status; POST /{productId}/images; DELETE /{productId}/images/{imageId}
+P1749 [TableParagraph] UC-14
+P1750 [TableParagraph] Xét yêu cầu hoàn tiền
+P1751 [TableParagraph] /api/admin/refund-requestsGET /; PATCH /{id}/approve; PATCH /{id}/reject
+P1752 [TableParagraph] UC-10
+P1753 [TableParagraph] Danh sách role/quyền
+P1754 [TableParagraph] /api/rolesGET /
+P1755 [TableParagraph] UC-21
+P1756 [TableParagraph] Danh sách giao nhận
+P1757 [TableParagraph] /api/admin/shipmentsGET /
+P1758 [TableParagraph] UC-13
+P1759 [TableParagraph] Nhà cung cấp
+P1760 [TableParagraph] /api/admin/suppliersGET/POST /; GET/PUT/DELETE /{id}
+P1761 [TableParagraph] UC-15
+P1762 [TableParagraph] Upload ảnh dùng chung
+P1763 [TableParagraph] /api/admin/uploads/imagesPOST /
+P1764 [TableParagraph] UC-14
+P1765 [TableParagraph] Quản lý người dùng
+P1766 [TableParagraph] /api/admin/usersGET /; PATCH /{userId}
+P1767 [TableParagraph] UC-21
+P1768 [BodyText] Bảng 3.45. API vận hành và giao hàng
+P1769 [TableParagraph] Nhóm chức năng
+P1770 [TableParagraph] Đường dẫn gốc và phương thức theo hậu tố
+P1771 [TableParagraph] Use case
+P1772 [TableParagraph] Giao hàng nội bộ
+P1773 [TableParagraph] /api/delivery/ordersGET /; POST /{id}/claim; PATCH /{id}/status
+P1774 [TableParagraph] UC-12
+P1775 [TableParagraph] Liên hệ vận hành
+P1776 [TableParagraph] /api/operations/contactsGET /; PATCH /{id}/reply; PATCH /{id}/resolve
+P1777 [TableParagraph] UC-19
+P1778 [TableParagraph] Kho staff
+P1779 [TableParagraph] /api/staff/inventoryGET /; GET /{productId}; POST /adjust
+P1780 [TableParagraph] UC-16
+P1781 [TableParagraph] Xử lý/phân công đơn
+P1782 [TableParagraph] /api/staff/ordersGET /delivery-staff; PATCH /{id}/delivery-staff; GET /; PATCH /{id}/status
+P1783 [TableParagraph] UC-11,12
+P1784 [ListParagraph] 3.6.3 Đặc tả các giao dịch API trọng tâm
+P1785 [BodyText] Bảng 3.46. Hợp đồng dữ liệu của các giao dịch trọng tâm
+P1786 [TableParagraph] API
+P1787 [TableParagraph] Đầu vào chính
+P1788 [TableParagraph] Kết quả và điều kiện
+P1789 [TableParagraph] POST /api/auth/login
+P1790 [TableParagraph] email, password, role tùy chọn
+P1791 [TableParagraph] Access/refresh token và hồ sơ; kiểm tra khóa, trạng thái và vai trò cổng
+P1792 [TableParagraph] POST /api/checkout/preview
+P1793 [TableParagraph] shippingAddressId, shippingMethod/provider, mã coupon, điểm
+P1794 [TableParagraph] Breakdown giá/giảm/phí/tổng; chưa giữ kho hoặc lượt coupon
+P1795 [TableParagraph] POST /api/orders
+P1796 [TableParagraph] Dữ liệu checkout, paymentMethod, expectedTotal khi áp dụng
+P1797 [TableParagraph] Order/payment và URL VNPAY nếu chọn; giữ lô, coupon, trừ điểm trong transaction
+P1798 [TableParagraph] POST /api/public/guest/orders
+P1799 [TableParagraph] Token header; liên hệ, địa chỉ, coupon, payment, idempotencyKey
+P1800 [TableParagraph] order, lookupToken, replayed, paymentUrl; gửi lại cùng khóa trả đơn cũ
+P1801 [TableParagraph] POST /api/public/guest/orders/lookup
+P1802 [TableParagraph] orderId, email, lookupToken
+P1803 [TableParagraph] Chi tiết đơn khi cả thông tin xác minh hợp lệ; không đưa lookupToken lên URL
+P1804 [TableParagraph] GET /api/payments/vnpay/ipn
+P1805 [TableParagraph] Tham số VNPAY và vnp_SecureHash
+P1806 [TableParagraph] Kiểm tra chữ ký/tham chiếu/số tiền; cập nhật một lần và trả mã gateway
+P1807 [TableParagraph] POST /api/admin/inventory/import
+P1808 [TableParagraph] productId, quantity, importPrice, manufactureDate, expiryDate, supplierId, note
+P1809 [TableParagraph] Lô mới, tồn và lịch sử nhập; hạn dùng bắt buộc với lô mới
+P1810 [TableParagraph] POST /api/staff/inventory/adjust
+P1811 [TableParagraph] batchId, quantityChange, type, reason
+P1812 [TableParagraph] Điều chỉnh có lịch sử người thực hiện; không xâm phạm phần giữ
+P1813 [TableParagraph] POST /api/webhooks/ghn/orders
+P1814 [TableParagraph] Header secret và payload sự kiện GHN
+P1815 [TableParagraph] Xác minh shop/vận đơn/ClientOrderCode; chống cũ/lặp; 204 nếu được tiếp nhận
+P1816 [TableParagraph] POST /api/public/chat/messages
+P1817 [TableParagraph] message, guestToken tùy chọn; JWT nếu có
+P1818 [TableParagraph] Phản hồi, sản phẩm phù hợp và định danh phiên; fallback khi Gemini lỗi
+P1819 [ListParagraph] 3.6.4 Ma trận vai trò và quyền truy cập
+P1820 [BodyText] Bảng 3.47. Ma trận truy cập nghiệp vụ
+P1821 [TableParagraph] Nhóm chức năng
+P1822 [TableParagraph] Khách
+P1823 [TableParagraph] Customer
+P1824 [TableParagraph] Staff
+P1825 [TableParagraph] Delivery
+P1826 [TableParagraph] Admin
+P1827 [TableParagraph] Catalog, liên hệ công khai, chat
+P1828 [TableParagraph] Có
+P1829 [TableParagraph] Có
+P1830 [TableParagraph] Công khai
+P1831 [TableParagraph] Công khai
+P1832 [TableParagraph] Có
+P1833 [TableParagraph] Giỏ và đặt hàng guest
+P1834 [TableParagraph] Phiên khách
+P1835 [TableParagraph] Khi dùng phiên guest
+P1836 [TableParagraph] —
+P1837 [TableParagraph] —
+P1838 [TableParagraph] —
+P1839 [TableParagraph] Giỏ/yêu thích/địa chỉ/đơn tài khoản
+P1840 [TableParagraph] —
+P1841 [TableParagraph] Của mình
+P1842 [TableParagraph] —
+P1843 [TableParagraph] —
+P1844 [TableParagraph] —
+P1845 [TableParagraph] Đánh giá, điểm, yêu cầu hoàn tiền
+P1846 [TableParagraph] —
+P1847 [TableParagraph] Của mình, đủ điều kiện
+P1848 [TableParagraph] —
+P1849 [TableParagraph] —
+P1850 [TableParagraph] Duyệt hoàn tiền
+P1851 [TableParagraph] Hồ sơ và thông báo
+P1852 [TableParagraph] —
+P1853 [TableParagraph] Của mình
+P1854 [TableParagraph] Của mình
+P1855 [TableParagraph] Của mình
+P1856 [TableParagraph] Của mình
+P1857 [TableParagraph] Quản lý sản phẩm
+P1858 [TableParagraph] —
+P1859 [TableParagraph] —
+P1860 [TableParagraph] manage_products
+P1861 [TableParagraph] —
+P1862 [TableParagraph] Có
+P1863 [TableParagraph] Quản lý danh mục/coupon/tài khoản
+P1864 [TableParagraph] —
+P1865 [TableParagraph] —
+P1866 [TableParagraph] —
+P1867 [TableParagraph] —
+P1868 [TableParagraph] Quyền tương ứng
+P1869 [TableParagraph] Xử lý và phân công đơn nội bộ
+P1870 [TableParagraph] —
+P1871 [TableParagraph] —
+P1872 [TableParagraph] manage_orders
+P1873 [TableParagraph] —
+P1874 [TableParagraph] Có
+P1875 [TableParagraph] Nhận/cập nhật giao nội bộ
+P1876 [TableParagraph] —
+P1877 [TableParagraph] —
+P1878 [TableParagraph] —
+P1879 [TableParagraph] Đơn được giao
+P1880 [TableParagraph] Quản lý/phân công
+P1881 [TableParagraph] Xem/điều chỉnh kho
+P1882 [TableParagraph] —
+P1883 [TableParagraph] —
+P1884 [TableParagraph] Endpoint staff
+P1885 [TableParagraph] —
+P1886 [TableParagraph] Có
+P1887 [TableParagraph] Nhập kho và nhà cung cấp
+P1888 [TableParagraph] —
+P1889 [TableParagraph] —
+P1890 [TableParagraph] —
+P1891 [TableParagraph] —
+P1892 [TableParagraph] Có
+P1893 [TableParagraph] Liên hệ vận hành
+P1894 [TableParagraph] —
+P1895 [TableParagraph] —
+P1896 [TableParagraph] manage_contacts
+P1897 [TableParagraph] —
+P1898 [TableParagraph] Có
+P1899 [TableParagraph] GHN, báo cáo, duyệt hoàn tiền
+P1900 [TableParagraph] —
+P1901 [TableParagraph] —
+P1902 [TableParagraph] —
+P1903 [TableParagraph] —
+P1904 [TableParagraph] Có
+P1905 [BodyText] Các quyền hiện có gồm manage_users, manage_products, manage_orders, manage_categories, manage_contacts, manage_deliveries và manage_coupons. Một số API như kho, vận đơn, báo cáo và hoàn tiền yêu cầu role ADMIN trực tiếp; không thể suy ra quyền chỉ từ tiền tố /admin. Khách đọc đơn guest bằng bộ thông tin xác minh, không nhận quyền tài khoản. Khóa quản trị không được cấp từ dữ liệu role do client tự gửi.
+P1906 [Heading2] 3.7 Thiết kế giao diện
+P1907 [ListParagraph] 3.7.1 Nguyên tắc và sơ đồ điều hướng
+P1908 [BodyText] Giao diện tổ chức thành cửa hàng và ba portal vận hành. Cửa hàng ưu tiên tìm sản phẩm, kiểm tra giỏ và thanh toán; portal dùng menu theo nhiệm vụ. Biểu mẫu hiển thị lỗi tại trường và phản hồi từ API. Khi một dịch vụ thanh toán/giao hàng không khả dụng, giao diện thể hiện trạng thái thay vì cho người dùng lựa chọn một phương án không thực hiện được.
+P1909 [normal]  [IMAGES:1]
+P1910 [BodyText] Hình 3.23. Sơ đồ điều hướng giao diện GreenFarm
+P1911 [ListParagraph] 3.7.2 Danh sách màn hình theo use case
+P1912 [BodyText] Các màn hình động dùng [id] hoặc [slug] theo App Router. Modal/khung chat và thông báo là thành phần dùng chung, không được tính như tuyến trang độc lập.
+P1913 [BodyText] Bảng 3.48. Danh sách màn hình và chức năng tương ứng
+P1914 [TableParagraph] Nhóm màn hình
+P1915 [TableParagraph] Tuyến giao diện
+P1916 [TableParagraph] Use case
+P1917 [TableParagraph] Dữ liệu và thao tác
+P1918 [TableParagraph] Cửa hàng
+P1919 [TableParagraph] /, /store, /products, /categories/[slug], /products/[slug]
+P1920 [TableParagraph] UC-04
+P1921 [TableParagraph] Catalog công khai, danh mục, ảnh và đánh giá
+P1922 [TableParagraph] Xác thực khách
+P1923 [TableParagraph] /login, /register, /forgot-password, /reset-password
+P1924 [TableParagraph] UC-01–03
+P1925 [TableParagraph] Đăng ký/đăng nhập/khôi phục; auth API
+P1926 [TableParagraph] Hồ sơ cá nhân
+P1927 [TableParagraph] /profile
+P1928 [TableParagraph] UC-03
+P1929 [TableParagraph] Hồ sơ, avatar, mật khẩu
+P1930 [TableParagraph] Giỏ và yêu thích
+P1931 [TableParagraph] /cart, /wishlist
+P1932 [TableParagraph] UC-05,06
+P1933 [TableParagraph] Giỏ guest hoặc tài khoản; gộp và yêu thích
+P1934 [TableParagraph] Địa chỉ và checkout
+P1935 [TableParagraph] /addresses, /checkout
+P1936 [TableParagraph] UC-07,08,17,18
+P1937 [TableParagraph] Địa chỉ, preview, coupon/điểm, provider và payment
+P1938 [TableParagraph] Đơn tài khoản
+P1939 [TableParagraph] /orders, /orders/[id], /orders/[id]/invoice
+P1940 [TableParagraph] UC-09,10,18
+P1941 [TableParagraph] Chi tiết, lịch sử, hủy/hoàn, đánh giá và in hóa đơn
+P1942 [TableParagraph] Đơn khách và kết quả trả tiền
+P1943 [TableParagraph] /guest-orders, /guest-orders/[id]/invoice, /payment-result
+P1944 [TableParagraph] UC-08,09
+P1945 [TableParagraph] Xác minh tra cứu, hóa đơn khách và kết quả backend
+P1946 [TableParagraph] Điểm và hỗ trợ
+P1947 [TableParagraph] /points, /contact
+P1948 [TableParagraph] UC-18,19
+P1949 [TableParagraph] Số dư/lịch sử điểm, gửi và xem liên hệ
+P1950 [TableParagraph] Cổng admin
+P1951 [TableParagraph] /admin/login, /admin, /admin/profile
+P1952 [TableParagraph] UC-02,03,22
+P1953 [TableParagraph] Đăng nhập, dashboard/báo cáo và hồ sơ
+P1954 [TableParagraph] Catalog và tài khoản admin
+P1955 [TableParagraph] /admin/categories, /admin/products, /admin/users
+P1956 [TableParagraph] UC-14,21
+P1957 [TableParagraph] Quản lý danh mục/sản phẩm/ảnh và người dùng
+P1958 [TableParagraph] Đơn và giao nhận admin
+P1959 [TableParagraph] /admin/orders, /admin/orders/[id], /admin/delivery
+P1960 [TableParagraph] UC-10–13
+P1961 [TableParagraph] Vận hành đơn, hoàn tiền, phân công và vận đơn GHN
+P1962 [TableParagraph] Kho ưu đãi hỗ trợ admin
+P1963 [TableParagraph] /admin/inventory, /admin/coupons, /admin/contacts
+P1964 [TableParagraph] UC-15–17,19
+P1965 [TableParagraph] Lô/nhà cung cấp, coupon và liên hệ
+P1966 [TableParagraph] Portal staff
+P1967 [TableParagraph] /staff/login, /staff, /staff/inventory, /staff/contacts
+P1968 [TableParagraph] UC-02,11,12,16,19
+P1969 [TableParagraph] Xử lý đơn, phân công, kiểm kê và hỗ trợ
+P1970 [TableParagraph] Portal giao hàng
+P1971 [TableParagraph] /delivery/login, /delivery
+P1972 [TableParagraph] UC-02,12
+P1973 [TableParagraph] Đơn được giao, nhận và cập nhật kết quả
+P1974 [BodyText] Khung chatbot và menu thông báo có mặt trên các layout phù hợp, tương ứng UC-20 và UC-19; báo cáo nằm ở dashboard admin, quản lý nhà cung cấp nằm trong khu vực kho, không tạo thêm tuyến trang không có trong mã nguồn.
+P1975 [ListParagraph] 3.7.3 Bố cục các màn hình trọng tâm
+P1976 [BodyText] Trang catalog đặt tìm kiếm và bộ lọc cạnh danh sách sản phẩm; thẻ thể hiện ảnh, tên, giá, đơn vị và khả dụng. Chi tiết bổ sung nguồn gốc, chứng nhận, bảo quản, đánh giá và lựa chọn thêm giỏ. Nội dung phụ thuộc điều kiện được ẩn hoặc thông báo phù hợp khi chưa có dữ liệu.
+P1977 [normal]  [IMAGES:1]
+P1978 [BodyText] Hình 3.24. Thiết kế bố cục trang mua sắm và checkout
+P1979 [BodyText] Checkout chia vùng địa chỉ/phương thức với vùng tổng tiền. Tạm tính, giảm hàng, điểm, phí và giảm phí được tách để khách hiểu số thanh toán. Mọi thay đổi địa chỉ, coupon, điểm hoặc nhà vận chuyển phải gọi preview lại. Nút đặt hàng phản ánh trạng thái đang gửi; khóa checkout khách được giữ để khôi phục kết quả khi mất phản hồi.
+P1980 [BodyText] Portal quản trị dùng sidebar và vùng nội dung chính. Màn hình đơn hiển thị nhóm trạng thái, bộ lọc và thao tác theo điều kiện; chi tiết tập hợp dòng hàng, payment, vận chuyển, lịch sử và hoàn tiền. Màn kho ưu tiên tồn khả dụng, phần giữ, lô gần/hết hạn và lịch sử để tránh hiểu nhầm stock với số lượng vật lý.
+P1981 [normal]  [IMAGES:1]
+P1982 [BodyText] Hình 3.25. Thiết kế bố cục portal quản trị và màn kho
+P1983 [ListParagraph] 3.7.4 Thiết kế tương tác và phản hồi
+P1984 [BodyText] Bảng 3.49. Tương tác của các màn hình trọng tâm
+P1985 [TableParagraph] Màn hình hoặc thao tác
+P1986 [TableParagraph] Cách tương tác và xử lý lỗi
+P1987 [TableParagraph] Đăng nhập/khôi phục mật khẩu
+P1988 [TableParagraph] Hiển thị lỗi đúng trường; thông báo khóa/sai cổng; yêu cầu quên mật khẩu dùng thông điệp chung để không lộ email có tài khoản
+P1989 [TableParagraph] Catalog/giỏ
+P1990 [TableParagraph] Loading, không có kết quả, hết hàng; đọc lại giỏ từ server; khi đổi tài khoản làm mới dữ liệu liên quan
+P1991 [TableParagraph] Checkout
+P1992 [TableParagraph] Kiểm tra bắt buộc, preview lại giá, chặn gửi trùng tại UI; lỗi tồn/coupon/phí yêu cầu rà soát trước khi đặt lại
+P1993 [TableParagraph] Kết quả VNPAY
+P1994 [TableParagraph] Hiển thị theo dữ liệu backend; không coi query hoặc thông báo thành công ở trình duyệt là căn cứ thanh toán
+P1995 [TableParagraph] Tra cứu đơn guest
+P1996 [TableParagraph] Nhập mã đơn, email và mã xác minh; không đặt mã bí mật trong URL; thiết bị lưu tối đa các đơn theo cơ chế hiện tại
+P1997 [TableParagraph] Xử lý/giao đơn
+P1998 [TableParagraph] Chỉ hiện bước hợp lệ; phân công người đang hoạt động; yêu cầu nhận đơn và lý do giao thất bại
+P1999 [TableParagraph] Kho/coupon/hoàn tiền
+P2000 [TableParagraph] Hiển thị lý do bị từ chối từ backend; xác nhận thao tác ảnh hưởng nghiệp vụ; khóa gửi khi đang xử lý
+P2001 [TableParagraph] Thông báo/hỗ trợ
+P2002 [TableParagraph] Đếm chưa đọc, đánh dấu đọc, tải lại danh sách khi cần; khách theo dõi phản hồi liên hệ của mình
+P2003 [TableParagraph] Chatbot
+P2004 [TableParagraph] Trạng thái đang trả lời, gợi ý/thẻ sản phẩm; nội dung tư vấn không được thể hiện như xác nhận đơn hoặc thanh toán
+P2005 [BodyText] Các thiết kế trên là cơ sở triển khai và kiểm thử ở các chương sau. Phần nghiệm thu cần đối chiếu giao diện thực tế, dữ liệu vận hành và kết quả kiểm thử; không lấy sơ đồ thiết kế thay cho bằng chứng chạy thành công.
+P2009 [Title] CHƯƠNG 4 KẾT QUẢ TRIỂN KHAI HỆ THỐNG
+P2010 [BodyText] Chương này trình bày kết quả xây dựng website GreenFarm theo các chức năng đã phân tích ở Chương 3. Nội dung tập trung vào quá trình mua hàng, xử lý đơn, quản lý kho và các màn hình vận hành dành cho từng vai trò.
+P2011 [Heading2] 4.1 Môi trường triển khai
+P2012 [BodyText] GreenFarm được triển khai công khai tại https://green-farm-rosy.vercel.app. Giao diện được phục vụ trên Vercel; backend Spring Boot được đóng gói bằng Docker để triển khai trên Railway. Frontend gọi API để lấy dữ liệu và thực hiện nghiệp vụ; dữ liệu tài khoản, sản phẩm, đơn hàng và kho được lưu trong MySQL.
+P2013 [BodyText] Bảng 4.1. Các thành phần triển khai GreenFarm
+P2014 [BodyText] Thành phần
+P2015 [BodyText] Công nghệ và cách sử dụng
+P2016 [BodyText] Frontend
+P2017 [BodyText] Next.js 16, React 19 và TypeScript; triển khai trên Vercel, hỗ trợ giao diện máy tính và thiết bị di động.
+P2018 [BodyText] Backend
+P2019 [BodyText] Java 21, Spring Boot 4, Spring Security và JPA; Dockerfile đóng gói ứng dụng, Railway kiểm tra /api/health.
+P2020 [BodyText] Cơ sở dữ liệu
+P2021 [BodyText] MySQL; Flyway cập nhật cấu trúc dữ liệu theo phiên bản migration khi khởi động backend.
+P2022 [BodyText] Ảnh và email
+P2023 [BodyText] Ảnh hỗ trợ Cloudinary hoặc lưu local theo cấu hình. Hóa đơn hỗ trợ SMTP hoặc Resend qua HTTPS; khôi phục mật khẩu dùng SMTP.
+P2024 [BodyText] Dịch vụ tích hợp
+P2025 [BodyText] VNPAY hỗ trợ thanh toán trực tuyến; GHN hiện giới hạn staging. Chatbot dùng Gemini và có bộ trả lời dự phòng.
+P2026 [BodyText] Các khóa dịch vụ được đặt trong cấu hình phía máy chủ. Việc hiển thị lựa chọn VNPAY và GHN phụ thuộc trạng thái cấu hình mà backend cung cấp; riêng GHN còn kiểm tra điều kiện sản phẩm và địa chỉ trước khi báo phí.
+P2027 [Heading2] 4.2 Giao diện cửa hàng và thông tin sản phẩm
+P2028 [ListParagraph] 4.2.1 Trang chủ và danh sách sản phẩm
+P2029 [BodyText] Trang chủ giới thiệu GreenFarm, hiển thị nhóm danh mục, sản phẩm và liên kết đến khu vực mua sắm. Thanh điều hướng giúp truy cập sản phẩm, giỏ hàng, yêu thích, tài khoản và các chức năng hỗ trợ. Dữ liệu danh mục và sản phẩm được tải từ API thay vì cố định trong giao diện.
+P2030 [BodyText] Hình 4.1. Giao diện trang chủ GreenFarm [IMAGES:1]
+P2031 [BodyText] Trang sản phẩm cho phép tìm theo từ khóa, lọc theo danh mục, khoảng giá và tình trạng còn hàng; đồng thời hỗ trợ sắp xếp và phân trang. Mỗi thẻ sản phẩm thể hiện ảnh, tên, giá và đơn vị bán. Khi không có sản phẩm phù hợp hoặc không tải được dữ liệu, giao diện hiển thị thông báo tương ứng.
+P2032 [BodyText] Hình 4.2. Giao diện danh sách sản phẩm và bộ lọc [IMAGES:1]
+P2033 [ListParagraph] 4.2.2 Chi tiết sản phẩm
+P2034 [BodyText] Trang chi tiết hiển thị bộ ảnh, giá, số lượng khả dụng, mô tả và đánh giá của sản phẩm. Thông tin nguồn gốc, chứng nhận và hướng dẫn bảo quản chỉ xuất hiện khi đã được cập nhật. Khách chọn số lượng để thêm vào giỏ; backend tiếp tục kiểm tra trạng thái bán và số lượng trước khi chấp nhận.
+P2035 [BodyText] Hình 4.3. Giao diện chi tiết sản phẩm [IMAGES:1]
+P2036 [Heading2] 4.3 Tài khoản giỏ hàng và địa chỉ
+P2037 [ListParagraph] 4.3.1 Đăng ký đăng nhập và hồ sơ
+P2038 [BodyText] Khách hàng đăng ký bằng thông tin cá nhân, email và mật khẩu. Hệ thống có cổng đăng nhập riêng cho khách hàng, nhân viên, nhân viên giao hàng và quản trị viên; backend từ chối tài khoản đăng nhập sai cổng. Sau năm lần nhập sai liên tiếp, tài khoản bị khóa đăng nhập trong 15 phút. Giao diện cũng có chức năng yêu cầu khôi phục và đặt lại mật khẩu qua email khi dịch vụ gửi thư được cấu hình.
+P2039 [BodyText] Trong trang hồ sơ, người dùng xem và sửa thông tin được phép, cập nhật ảnh đại diện và đổi mật khẩu. Khi đổi mật khẩu, các phiên đăng nhập cũ được thu hồi để người dùng xác thực lại.
+P2040 [BodyText] Hình 4.4. Giao diện đăng nhập  [IMAGES:1]
+P2041 [ListParagraph] 4.3.2 Giỏ hàng và sản phẩm yêu thích
+P2042 [BodyText] Giỏ hàng hiển thị sản phẩm, đơn giá, số lượng và thành tiền; cho phép tăng giảm số lượng hoặc xóa sản phẩm. Khách chưa đăng nhập vẫn có thể sử dụng giỏ và đặt hàng theo phiên khách. Sau khi đăng nhập, giỏ khách được gộp vào giỏ tài khoản khi các dòng hàng thỏa điều kiện tồn kho. Danh sách yêu thích dành cho tài khoản khách hàng giúp lưu và xem lại sản phẩm quan tâm.
+P2043 [BodyText] Hình 4.5. Giao diện giỏ hàng và danh sách yêu thích [IMAGES:2]
+P2044 [ListParagraph] 4.3.3 Quản lý địa chỉ nhận hàng
+P2045 [BodyText] Khách hàng có thể thêm, sửa, xóa và chọn địa chỉ mặc định. Địa chỉ được sử dụng tại bước thanh toán để xác định nơi nhận và phương án giao hàng. Với GHN, người mua chọn tỉnh thành và phường xã theo danh mục mà dịch vụ cung cấp, kết hợp nhập địa chỉ chi tiết.
+P2046 [BodyText] Hình 4.6. Giao diện quản lý địa chỉ nhận hàng [IMAGES:1]
+P2047 [Heading2] 4.4 Đặt hàng thanh toán và theo dõi đơn
+P2048 [ListParagraph] 4.4.1 Checkout và áp dụng ưu đãi
+P2049 [BodyText] Checkout tập hợp địa chỉ, phương thức vận chuyển, phương thức thanh toán và bảng tổng tiền. Khách có thể áp dụng voucher giảm tiền hàng hoặc phí giao hàng; tài khoản khách hàng còn có thể sử dụng điểm thưởng. Backend tính lại tạm tính, giảm giá, phí giao hàng và tổng thanh toán mỗi khi thông tin liên quan thay đổi.
+P2050 [BodyText] Khi đặt đơn, hệ thống kiểm tra lại sản phẩm, lượng hàng khả dụng và điều kiện ưu đãi; sau đó giữ hàng theo lô trong cùng giao dịch lưu đơn. Checkout dành cho khách chưa đăng nhập yêu cầu thêm họ tên, email và số điện thoại; khóa chống tạo trùng giúp lấy lại kết quả nếu phản hồi đặt hàng bị gián đoạn.
+P2051 [BodyText] Hình 4.7. Giao diện checkout và tổng tiền sau ưu đãi [IMAGES:1]
+P2052 [ListParagraph] 4.4.2 Thanh toán và hóa đơn
+P2053 [BodyText] GreenFarm hỗ trợ COD và VNPAY. Với COD, đơn được tạo ở trạng thái chờ thanh toán; với VNPAY, khách được chuyển đến cổng thanh toán khi phương thức này sẵn sàng. Trang kết quả đọc trạng thái đã được backend xác minh, không dùng thông báo trên trình duyệt làm căn cứ xác nhận đã thu tiền.
+P2054 [BodyText] Trang hóa đơn hiển thị thông tin đơn, sản phẩm, các khoản giảm, phí giao hàng và số tiền cần thanh toán. Người mua có thể in hoặc lưu PDF bằng trình duyệt. Email hóa đơn được gửi theo trạng thái đơn và thanh toán khi dịch vụ email được bật; trạng thái gửi phản ánh việc dịch vụ tiếp nhận thư.
+P2055 [BodyText] Hình 4.8. Giao diện kết quả thanh toán và hóa đơn [IMAGES:1]
+P2056 [ListParagraph] 4.4.3 Lịch sử đơn hàng và tra cứu đơn khách
+P2057 [BodyText] Tài khoản khách hàng xem danh sách đơn, chi tiết sản phẩm, trạng thái thanh toán, giao nhận và lịch sử xử lý. Giao diện cung cấp thao tác hủy hoặc yêu cầu hoàn tiền khi đơn đáp ứng điều kiện. Đơn dùng GHN hiển thị mã vận đơn và thông tin theo dõi đã được đồng bộ.
+P2058 [BodyText] Khách đặt hàng không cần tài khoản tra cứu bằng mã đơn, email và mã xác minh. Backend chỉ trả thông tin khi các dữ liệu xác minh phù hợp. Sau khi xác minh, khách có thể mở hóa đơn của đơn đó; mã xác minh không được đưa lên đường dẫn trình duyệt.
+P2059 [BodyText] Hình 4.9. Giao diện chi tiết đơn hàng  [IMAGES:1]
+P2060 [Heading2] 4.5 Đánh giá điểm thưởng và hỗ trợ khách hàng
+P2061 [BodyText] Sau khi nhận hàng, khách có thể đánh giá sản phẩm ngay trong chi tiết đơn; mỗi tài khoản có một đánh giá cho mỗi sản phẩm và được sửa nội dung. Điểm thưởng phát sinh từ đơn giao thành công và đánh giá hợp lệ được lưu theo lịch sử. Trang GreenFarm Rewards cho biết số dư và quy tắc đổi điểm: một điểm giảm 100 đồng, mức giảm tối đa bằng 50% tiền hàng sau voucher, chưa cộng phí giao hàng.
+P2062 [BodyText] Hình 4.10. Giao diện đánh giá sản phẩm và điểm thưởng [IMAGES:2]
+P2063 [BodyText] Trang liên hệ tiếp nhận yêu cầu hỗ trợ; người đã đăng nhập có thể xem lịch sử yêu cầu và phản hồi. Menu thông báo giúp theo dõi sự kiện liên quan đến đơn hàng, giao nhận và liên hệ, đồng thời đánh dấu đã đọc.
+P2064 [BodyText] Khung chatbot tư vấn sản phẩm, giá, tình trạng còn hàng và chính sách công khai. Câu trả lời có thể kèm sản phẩm phù hợp để khách mở chi tiết. Chatbot không tra cứu đơn cá nhân, tài khoản hoặc dữ liệu quản trị; khi Gemini không khả dụng, hệ thống dùng bộ trả lời dự phòng từ dữ liệu công khai.
+P2065 [BodyText] Hình 4.11. Giao diện liên hệ thông báo và chatbot [IMAGES:2]
+P2066 [Heading2] 4.6 Giao diện quản trị
+P2067 [ListParagraph] 4.6.1 Tổng quan và báo cáo kinh doanh
+P2068 [BodyText] Dashboard quản trị tổng hợp doanh thu thực nhận, đơn đã thanh toán, giá trị đơn trung bình, doanh thu theo ngày và sản phẩm bán chạy. Quản trị viên chọn kỳ báo cáo và xuất CSV; màn hình còn thể hiện đơn theo trạng thái, khách hàng mới, tồn kho thấp và hiệu quả voucher. Doanh thu căn cứ vào giao dịch đã thanh toán, vì vậy không đồng nhất với tổng giá trị mọi đơn được tạo.
+P2069 [BodyText] Hình 4.12. Giao diện dashboard và báo cáo kinh doanh [IMAGES:1]
+P2070 [ListParagraph] 4.6.2 Quản lý tài khoản catalog và voucher
+P2071 [BodyText] Quản trị viên tìm kiếm người dùng, cập nhật vai trò và trạng thái tài khoản. Màn hình danh mục và sản phẩm hỗ trợ thêm, sửa, quản lý ảnh và trạng thái hiển thị; sản phẩm có thể bổ sung nguồn gốc, chứng nhận và cách bảo quản. Số tồn được quản lý qua nghiệp vụ kho, không sửa tùy ý trong biểu mẫu sản phẩm.
+P2072 [BodyText] Hình 4.13. Giao diện quản lý người dùng [IMAGES:1]
+P2075 [BodyText]  [IMAGES:1]
+P2076 [BodyText] Hình 4.14. Giao diện quản lý danh mục
+P2079 [BodyText]  [IMAGES:1]
+P2080 [BodyText] Hình 4.15. Giao diện quản lý sản phẩm 
+P2082 [BodyText] Màn hình voucher cho phép tạo ưu đãi theo phần trăm, số tiền hoặc giảm phí vận chuyển; thiết lập phạm vi toàn cửa hàng, danh mục hoặc sản phẩm, thời gian và giới hạn sử dụng. Voucher có lịch sử sử dụng bị hạn chế sửa các thuộc tính ảnh hưởng đến quyền lợi đã ghi nhận; quản trị viên có thể tạm dừng phát hành.
+P2083 [BodyText] Hình 4.16. Giao diện quản lý voucher [IMAGES:1]
+P2084 [ListParagraph] 4.6.3 Quản lý kho 
+P2085 [BodyText] Khu vực kho hiển thị tồn theo sản phẩm, các lô hàng, phần giữ cho đơn và lịch sử biến động. Quản trị viên quản lý nhà cung cấp, nhập lô mới kèm số lượng, giá nhập và hạn sử dụng; điều chỉnh phải có lý do. Màn hình phân biệt lượng hàng vật lý với lượng có thể bán, đồng thời cảnh báo hàng ít, lô gần hạn và lô hết hạn.
+P2086 [BodyText] Hàng được giữ theo nguyên tắc ưu tiên lô hết hạn trước (FEFO); lô đã hết hạn không được tính vào lượng khả dụng. Khi đơn được xác nhận xử lý, hệ thống xuất từ các lô đã phân bổ. Nếu đơn được hủy hợp lệ, lượng giữ hoặc lượng đã xuất được xử lý hoàn lại theo lịch sử phân bổ.
+P2087 [BodyText]  [IMAGES:1]
+P2088 [BodyText] Hình 4.17. Giao diện tồn kho lô hàng và nhà cung cấp
+P2090 [BodyText]  [IMAGES:1]
+P2091 [BodyText] Hình 4.18. Giao diện thêm nhà cung cấp
+P2093 [ListParagraph] 4.6.4 Quản lý đơn giao nhận và hoàn tiền
+P2094 [BodyText] Màn hình đơn có bộ lọc trạng thái và nhóm đơn đang xử lý hoặc lịch sử. Chi tiết đơn tập hợp hàng hóa, thanh toán, người giao, lịch sử và yêu cầu hoàn tiền. Quản trị viên chỉ chuyển sang trạng thái được phép, phân công nhân viên giao hàng đang hoạt động cho đơn nội bộ sẵn sàng giao và xử lý hoàn tiền theo phương thức thanh toán.
+P2095 [BodyText] Với đơn chọn GHN, chi tiết đơn có thao tác tạo vận đơn, đồng bộ, in phiếu và hủy theo điều kiện. Tích hợp GHN hiện dùng staging; chức năng này phục vụ thử nghiệm, chưa tương đương vận chuyển thương mại thực tế.
+P2096 [BodyText]  [IMAGES:1]
+P2097 [BodyText] Hình 4.19. Giao diện quản lý đơn và chi tiết vận chuyển
+P2099 [BodyText]  [IMAGES:1]
+P2100 [BodyText] Hình 4.20. Giao diện chi tiết vận chuyển
+P2102 [Heading2] 4.7 Giao diện nhân viên và nhân viên giao hàng
+P2103 [BodyText] Cổng nhân viên tập trung vào xác nhận hoặc từ chối đơn, chuẩn bị hàng, đưa đơn về trạng thái sẵn sàng giao và phân công giao nội bộ. Nhân viên còn có khu vực xem kho, ghi nhận kiểm kê, hư hỏng, hết hạn hoặc trả hàng và xử lý yêu cầu liên hệ theo quyền được cấp. Quản lý nhà cung cấp và nhập lô mới thuộc quản trị viên.
+P2105 [BodyText]  [IMAGES:1]
+P2106 [BodyText] Hình 4.21. Giao diện xử lý đơn và kho của nhân viên
+P2108 [BodyText] Cổng giao hàng chỉ hiển thị đơn được phân công cho tài khoản hiện tại. Người giao phải nhận đơn trước khi bắt đầu giao; sau đó cập nhật giao thành công hoặc thất bại kèm lý do theo yêu cầu. Những thay đổi này được ghi vào lịch sử đơn và tạo thông báo cho các bên liên quan. Đơn giao thất bại có thể được đưa về hàng chờ để phân công lại.
+P2109 [BodyText] Hình 4.22. Giao diện nhận đơn và cập nhật kết quả giao hàng [IMAGES:1]
+P2110 [Title] CHƯƠNG 5 KIỂM THỬ VÀ ĐÁNH GIÁ HỆ THỐNG
+P2111 [Heading2] 5.1 Mục tiêu phạm vi và môi trường kiểm thử
+P2112 [BodyText] Kiểm thử tập trung vào tính đúng đắn của giao dịch mua hàng và việc phân tách quyền giữa khách hàng, nhân viên, người giao hàng và quản trị viên. Các quy tắc cần xác minh gồm tính tiền tại backend, giữ và xuất kho theo lô, giới hạn ưu đãi, cập nhật thanh toán và ngăn xử lý trùng.
+P2113 [BodyText] Bộ kiểm thử tự động được chạy trên mã nguồn GreenFarm tại máy phát triển ngày 23/11/2026. Các test nghiệp vụ chủ yếu dùng dữ liệu giả lập và dependency mô phỏng, không tác động đến đơn hàng hoặc dữ liệu khách hàng trên website công khai.
+P2114 [BodyText] Bảng 5.1. Môi trường và công cụ kiểm thử
+P2115 [BodyText] Thành phần
+P2116 [BodyText] Cấu hình hoặc công cụ
+P2117 [BodyText] Backend
+P2118 [BodyText] Java 21, Spring Boot 4.1.0; Maven 3.9.16 và Surefire.
+P2119 [BodyText] Kiểm thử nghiệp vụ
+P2120 [BodyText] JUnit, Mockito, AssertJ và Spring Test; mô phỏng repository, thanh toán, giao hàng và dịch vụ ngoài.
+P2121 [BodyText] Tích hợp cơ sở dữ liệu
+P2122 [BodyText] Testcontainers với MySQL 8.0.44; chạy khi có Docker phù hợp.
+P2123 [BodyText] Frontend
+P2124 [BodyText] Next.js 16.3.3, React 19.2.4, TypeScript; kiểm tra ESLint và production build.
+P2125 [BodyText] Website công khai
+P2126 [BodyText] https://green-farm-rosy.vercel.app; truy cập đọc để kiểm tra khả năng phản hồi trang chủ.
+P2127 [Heading2] 5.2 Phương pháp kiểm thử
+P2128 [ListParagraph] 5.2.1 Kiểm thử tự động backend
+P2129 [BodyText] Các service test kiểm tra cả dữ liệu hợp lệ và trường hợp bị từ chối, chẳng hạn thêm giỏ vượt tồn, áp dụng voucher hết hạn, giao đơn chưa nhận hoặc cập nhật thanh toán sai số tiền. Mockito mô phỏng thành phần phụ thuộc để kiểm tra đầu ra, ngoại lệ và các lần ghi dữ liệu quan trọng. Nhóm JWT và CORS kiểm tra thêm cấu hình liên quan đến truy cập API.
+P2130 [ListParagraph] 5.2.2 Kiểm thử tích hợp và dịch vụ ngoài
+P2131 [BodyText] Hai lớp Testcontainers kiểm tra migration GHN và xử lý điểm đồng thời trên MySQL. Test tải ảnh Cloudinary thật được bật riêng bằng biến môi trường. Các test VNPAY, GHN, email và Gemini còn lại chủ yếu dùng mô phỏng; kết quả đạt ở mức này chưa xác nhận toàn bộ chuỗi callback, gửi thư hoặc giao nhận thật.
+P2132 [ListParagraph] 5.2.3 Kiểm tra frontend và tình huống hộp đen
+P2133 [BodyText] Lệnh npm run quality chạy ESLint rồi production build để phát hiện lỗi mã, kiểu dữ liệu và đóng gói. Dự án hiện chưa có script kiểm thử component hoặc E2E tự động trong package.json. Các tình huống ở mục 5.3 xác định thao tác và kết quả cần quan sát trên giao diện; trạng thái của từng luồng trên bản triển khai phải được đối chiếu riêng khi nghiệm thu.
+P2134 [Heading2] 5.3 Các ca kiểm thử chức năng
+P2135 [BodyText] Các bảng dưới đây mô tả tình huống kiểm thử trọng tâm và kết quả mong đợi. Đây là cơ sở thực hiện kiểm thử hộp đen, không phải bảng khẳng định mọi thao tác đã chạy đạt trên website công khai. Kết quả tự động có bằng chứng được tổng hợp riêng tại mục 5.5.
+P2136 [BodyText] Bảng 5.2. Ca kiểm thử tài khoản và mua hàng
+P2137 [BodyText] Mã
+P2138 [BodyText] Thao tác và điều kiện
+P2139 [BodyText] Kết quả mong đợi
+P2140 [BodyText] TC01
+P2141 [BodyText] Đăng ký email mới; sau đó thử dùng lại email đó.
+P2142 [BodyText] Tạo tài khoản customer ở lần hợp lệ; từ chối email trùng, không tạo thêm tài khoản.
+P2143 [BodyText] TC02
+P2144 [BodyText] Đăng nhập sai liên tiếp năm lần; thử đăng nhập sai cổng vai trò.
+P2145 [BodyText] Khóa đăng nhập 15 phút theo chính sách; sai cổng không được cấp phiên phù hợp cổng đó.
+P2146 [BodyText] TC03
+P2147 [BodyText] Tìm sản phẩm theo từ khóa, danh mục và khoảng giá; mở sản phẩm đã ẩn.
+P2148 [BodyText] Danh sách phù hợp bộ lọc; sản phẩm ẩn không xuất hiện trong API công khai.
+P2149 [BodyText] TC04
+P2150 [BodyText] Thêm sản phẩm còn hàng rồi tăng số lượng vượt lượng khả dụng.
+P2151 [BodyText] Lưu số lượng hợp lệ; từ chối yêu cầu vượt tồn và không làm sai giỏ.
+P2152 [BodyText] TC05
+P2153 [BodyText] Đăng nhập sau khi dùng giỏ khách; thử gửi gộp cùng phiên lần nữa.
+P2154 [BodyText] Gộp theo điều kiện tồn kho; không cộng hàng lần hai với phiên đã gộp.
+P2155 [BodyText] TC06
+P2156 [BodyText] Đổi địa chỉ, voucher hoặc điểm ở checkout.
+P2157 [BodyText] Backend tính lại tiền; từ chối voucher hết hạn, sai phạm vi hoặc điểm vượt số dư; mức đổi điểm không vượt giới hạn.
+P2158 [BodyText] TC07
+P2159 [BodyText] Tạo đơn khách rồi gửi lại cùng khóa checkout khi mất phản hồi.
+P2160 [BodyText] Trả lại đơn đã tạo; không giữ kho và lượt ưu đãi thêm lần nữa.
+P2161 [BodyText] TC08
+P2162 [BodyText] Tra cứu đơn khách với email hoặc mã xác minh sai; sau đó nhập đủ thông tin đúng.
+P2163 [BodyText] Không lộ chi tiết ở lần sai; lần đúng trả đơn tương ứng và cho phép xem hóa đơn.
+P2164 [BodyText] TC09
+P2165 [BodyText] Gửi callback VNPAY sai chữ ký hoặc sai số tiền; gửi lặp callback hợp lệ.
+P2166 [BodyText] Không xác nhận thanh toán sai; callback lặp không ghi nhận thu tiền hay lợi ích trùng.
+P2167 [BodyText] Bảng 5.3. Ca kiểm thử kho và vận hành đơn
+P2168 [BodyText] Mã
+P2169 [BodyText] Thao tác và điều kiện
+P2170 [BodyText] Kết quả mong đợi
+P2171 [BodyText] TC10
+P2172 [BodyText] Nhập hai lô cùng sản phẩm có hạn khác nhau; đặt đơn cần cả hai lô.
+P2173 [BodyText] Giữ lô gần hạn trước theo FEFO; tổng lượng giữ đúng số đặt.
+P2174 [BodyText] TC11
+P2175 [BodyText] Xác nhận xử lý rồi hủy một đơn đủ điều kiện.
+P2176 [BodyText] Xuất đúng lô đã phân bổ; hủy giải phóng hoặc hoàn hàng theo trạng thái và chỉ xử lý một lần.
+P2177 [BodyText] TC12
+P2178 [BodyText] Nhập lô mới quá hạn; điều chỉnh giảm quá phần có thể sử dụng.
+P2179 [BodyText] Từ chối dữ liệu sai; không để lượng vật lý âm hoặc xâm phạm lượng đang giữ.
+P2180 [BodyText] TC13
+P2181 [BodyText] Staff nhập lô mới hoặc quản lý nhà cung cấp; admin thực hiện cùng nghiệp vụ.
+P2182 [BodyText] Staff bị từ chối; admin hợp lệ được xử lý và ghi nhận lịch sử.
+P2183 [BodyText] TC14
+P2184 [BodyText] Phân công đơn chưa sẵn sàng; người giao thử cập nhật khi chưa nhận đơn.
+P2185 [BodyText] Từ chối bước không hợp lệ; người được phân công phải nhận trước khi giao.
+P2186 [BodyText] TC15
+P2187 [BodyText] Người giao cập nhật thành công hoặc thất bại; nhân viên cho giao lại.
+P2188 [BodyText] Lưu trạng thái và lý do theo điều kiện; giao lại xóa thông tin nhận cũ để phân công mới.
+P2189 [BodyText] TC16
+P2190 [BodyText] Chọn GHN với sản phẩm chưa đủ điều kiện hoặc gói vượt giới hạn.
+P2191 [BodyText] Không báo phí hoặc tạo vận đơn; hiển thị lý do để người mua chọn phương án khác.
+P2192 [BodyText] TC17
+P2193 [BodyText] Yêu cầu tạo vận đơn GHN lần nữa khi đơn đã có mã vận đơn.
+P2194 [BodyText] Khôi phục hoặc trả vận đơn hiện có, không tạo thêm vận đơn trùng.
+P2195 [BodyText] TC18
+P2196 [BodyText] Gửi webhook GHN thiếu secret, lặp hoặc có thời điểm cũ.
+P2197 [BodyText] Từ chối yêu cầu không xác thực; sự kiện lặp hoặc cũ không làm lùi trạng thái mới.
+P2198 [BodyText] Bảng 5.4. Ca kiểm thử tương tác và báo cáo
+P2199 [BodyText] Mã
+P2200 [BodyText] Thao tác và điều kiện
+P2201 [BodyText] Kết quả mong đợi
+P2202 [BodyText] TC19
+P2203 [BodyText] Đánh giá khi chưa nhận hàng; đánh giá hợp lệ rồi sửa nội dung.
+P2204 [BodyText] Chặn đánh giá chưa đủ điều kiện; không cộng điểm thưởng lại khi sửa.
+P2205 [BodyText] TC20
+P2206 [BodyText] Gửi liên hệ rồi phản hồi bằng tài khoản có quyền.
+P2207 [BodyText] Lưu yêu cầu, phản hồi và thông báo; khách đăng nhập chỉ xem yêu cầu của mình.
+P2208 [BodyText] TC21
+P2209 [BodyText] Hỏi chatbot về sản phẩm rồi hỏi dữ liệu đơn hoặc doanh thu nội bộ.
+P2210 [BodyText] Tư vấn từ dữ liệu công khai; từ chối truy vấn riêng tư, không tiết lộ dữ liệu quản trị.
+P2211 [BodyText] TC22
+P2212 [BodyText] Chọn kỳ báo cáo, xuất CSV; thử khoảng ngày ngược.
+P2213 [BodyText] Dữ liệu theo kỳ và quy tắc thanh toán; từ chối khoảng ngày không hợp lệ.
+P2214 [BodyText] TC23
+P2215 [BodyText] Dịch vụ email hóa đơn báo lỗi hoặc timeout.
+P2216 [BodyText] Giữ kết quả đơn và thanh toán; lưu lỗi để thử lại, không báo gửi thành công trước khi dịch vụ tiếp nhận.
+P2217 [Heading2] 5.4 Kiểm thử bảo mật và xử lý lỗi
+P2218 [BodyText] Những điểm cần kiểm tra gồm JWT hết hạn, tài khoản sai vai trò, truy cập dữ liệu của người khác và quyền thao tác của từng portal. Việc chỉ ẩn nút trên giao diện không thay thế kiểm tra backend. Giỏ hàng, địa chỉ, đơn và thông báo phải được giới hạn theo tài khoản; đơn khách yêu cầu thông tin xác minh riêng.
+P2219 [BodyText] Các giá trị giá bán, giảm giá, điểm và tổng tiền phải được tính hoặc kiểm tra lại ở máy chủ. Dữ liệu số lượng âm, vượt tồn, mã không hợp lệ, trạng thái đơn bị bỏ bước và callback giả mạo cần bị từ chối trước khi cập nhật nghiệp vụ. Các test hiện có đã bao phủ một số quy tắc này ở mức service, nhưng chưa thay thế kiểm thử toàn bộ chuỗi HTTP và Spring Security.
+P2220 [BodyText] Khả năng phục hồi được kiểm tra qua yêu cầu đặt đơn khách lặp, callback thanh toán lặp, nhận đơn lặp, webhook GHN cũ và lỗi dịch vụ ngoài. Riêng chatbot có lọc thông tin liên hệ nhạy cảm trước khi lưu hoặc gửi AI và có trả lời dự phòng. Cần tiếp tục kiểm tra trực tiếp trên trình duyệt đối với mất mạng, tải lại checkout và chuyển đổi tài khoản.
+P2221 [Heading2] 5.5 Kết quả kiểm thử tự động
+P2222 [BodyText] Lần chạy Maven ngày 23/11/2026 ghi nhận 161 ca, trong đó 158 ca đạt, không có thất bại hoặc lỗi và ba ca được bỏ qua theo điều kiện môi trường. Hai ca tích hợp MySQL không chạy do không có môi trường Docker khả dụng cho Testcontainers; một ca Cloudinary thật không được bật. Các ca bị bỏ qua không được tính là đã đạt.
+P2223 [BodyText] Bảng 5.5. Kết quả kiểm thử backend ngày 23 tháng 11 năm 2026
+P2224 [BodyText] Nhóm kiểm thử
+P2225 [BodyText] Số ca
+P2226 [BodyText] Đạt
+P2227 [BodyText] Bỏ qua
+P2228 [BodyText] Tài khoản JWT và CORS
+P2229 [BodyText] 9
+P2230 [BodyText] 9
+P2231 [BodyText] 0
+P2232 [BodyText] Catalog giỏ và khách vãng lai
+P2233 [BodyText] 30
+P2234 [BodyText] 30
+P2235 [BodyText] 0
+P2236 [BodyText] Đơn hàng và thanh toán
+P2237 [BodyText] 30
+P2238 [BodyText] 30
+P2239 [BodyText] 0
+P2240 [BodyText] Voucher và điểm
+P2241 [BodyText] 22
+P2242 [BodyText] 22
+P2243 [BodyText] 0
+P2244 [BodyText] Kho
+P2245 [BodyText] 9
+P2246 [BodyText] 9
+P2247 [BodyText] 0
+P2248 [BodyText] Tích hợp GHN với mô phỏng
+P2249 [BodyText] 28
+P2250 [BodyText] 28
+P2251 [BodyText] 0
+P2252 [BodyText] Đánh giá hỗ trợ và chatbot
+P2253 [BodyText] 13
+P2254 [BodyText] 13
+P2255 [BodyText] 0
+P2256 [BodyText] Email ảnh và báo cáo
+P2257 [BodyText] 17
+P2258 [BodyText] 17
+P2259 [BodyText] 0
+P2260 [BodyText] Tích hợp có điều kiện
+P2261 [BodyText] 3
+P2262 [BodyText] 0
+P2263 [BodyText] 3
+P2264 [BodyText] Tổng
+P2265 [BodyText] 161
+P2266 [BodyText] 158
+P2267 [BodyText] 3
+P2268 [BodyText] Lệnh npm run quality của frontend hoàn tất với mã thoát 0: ESLint và production build đều thành công. Đây là kết quả kiểm tra mã và đóng gói ứng dụng; chưa phải kết quả kiểm thử thao tác người dùng trên trình duyệt.
+P2269 [BodyText] Kiểm tra truy cập đọc trang chủ công khai trả về HTTP 200 và tiêu đề GreenFarm. Kết quả này xác nhận trang chủ có phản hồi tại thời điểm kiểm tra, chưa chứng minh toàn bộ quy trình mua hàng, giao nhận hoặc tích hợp bên ngoài đã được nghiệm thu.
+P2270 [Heading2] 5.6 Đánh giá kết quả kiểm thử
+P2271 [BodyText] Kết quả tự động cho thấy các quy tắc nghiệp vụ đã có test vẫn hoạt động đúng trong phạm vi dữ liệu và dependency mô phỏng. Những nhóm quan trọng gồm giữ và hoàn kho, ưu đãi, điểm thưởng, xử lý trạng thái đơn, xác minh thanh toán và chống xử lý trùng.
+P2272 [BodyText] Bằng chứng hiện có còn thiếu kiểm thử E2E qua trình duyệt, ba ca tích hợp bị bỏ qua và kiểm tra các dịch vụ thật trên môi trường công khai. Chưa có kết quả đo tải hoặc báo cáo độ bao phủ, vì vậy chưa đưa ra kết luận về số người dùng đồng thời, tốc độ xử lý hay tỷ lệ bao phủ mã. Bước nghiệm thu tiếp theo cần ưu tiên luồng mua hàng hoàn chỉnh và kiểm tra quyền truy cập bằng nhiều tài khoản.
+P2273 [Title] CHƯƠNG 6 KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+P2274 [Heading2] 6.1 Kết quả đạt được
+P2275 [BodyText] Đồ án đã xây dựng website thương mại điện tử nông sản GreenFarm với giao diện Next.js, backend Spring Boot và cơ sở dữ liệu MySQL. Website có địa chỉ truy cập công khai, tổ chức riêng khu vực mua sắm và các cổng vận hành theo vai trò.
+P2276 [BodyText] Đối với người mua, hệ thống hỗ trợ tìm và lọc sản phẩm, xem thông tin nguồn gốc khi có, quản lý giỏ, đặt hàng có hoặc không có tài khoản, áp dụng ưu đãi, lựa chọn thanh toán và theo dõi đơn. Tài khoản khách hàng có thêm địa chỉ, yêu thích, đánh giá và điểm thưởng. Liên hệ, thông báo và chatbot bổ sung kênh hỗ trợ trong quá trình sử dụng.
+P2277 [BodyText] Đối với cửa hàng, hệ thống cung cấp quản lý tài khoản, catalog, voucher, nhà cung cấp và tồn kho theo lô. Quy trình xử lý đơn gắn với giữ hàng, xuất kho, phân công người giao và ghi lịch sử trạng thái. Dashboard hỗ trợ theo dõi doanh thu, sản phẩm bán chạy và xuất dữ liệu báo cáo.
+P2278 [BodyText] Các quyết định về giá, ưu đãi, tồn kho và quyền truy cập được kiểm tra tại backend. Bộ kiểm thử tự động có 158 ca chạy đạt trong lần đánh giá hiện tại, tạo cơ sở kiểm tra hồi quy khi tiếp tục phát triển.
+P2279 [Heading2] 6.2 Hạn chế của hệ thống
+P2280 [BodyText] Thứ nhất, mức kiểm chứng trên môi trường công khai còn hạn chế. Bộ test hiện tại tập trung vào service và mô phỏng dịch vụ; chưa có E2E tự động, đo tải và tỷ lệ bao phủ. Ba ca kiểm thử có điều kiện chưa chạy trong lần đánh giá này, nên vẫn cần kiểm tra tích hợp MySQL và lưu ảnh thật.
+P2281 [BodyText] Thứ hai, GHN mới được tích hợp ở staging và mô hình đóng gói hiện ước tính một kiện, chưa hỗ trợ chia nhiều kiện. Báo phí, tạo vận đơn và webhook thật cần được nghiệm thu cùng điều kiện sản phẩm, địa chỉ và kết nối công khai. Thanh toán và hoàn tiền VNPAY cũng cần đối soát trên môi trường dịch vụ được cấu hình trước khi vận hành thương mại.
+P2282 [BodyText] Thứ ba, gửi email phụ thuộc cấu hình dịch vụ. Hóa đơn hỗ trợ Resend qua HTTPS, trong khi khôi phục mật khẩu vẫn dùng SMTP; vì vậy hai chức năng có thể có mức sẵn sàng khác nhau trên Railway. Trạng thái email đã được dịch vụ tiếp nhận không bảo đảm thư đã đến hộp thư người nhận.
+P2283 [BodyText] Thứ tư, khách vãng lai cần giữ mã xác minh để tra cứu đơn; hệ thống chưa có quy trình tự cấp lại mã qua email hoặc OTP. Chatbot chỉ khai thác dữ liệu công khai và câu trả lời sinh từ AI vẫn cần được đối chiếu với thông tin sản phẩm. Nội dung nguồn gốc, chứng nhận và bảo quản phụ thuộc dữ liệu cửa hàng cập nhật, chưa có cơ chế xác minh độc lập.
+P2284 [Heading2] 6.3 Hướng phát triển
+P2285 [BodyText] Ưu tiên trước mắt là hoàn thiện kiểm thử E2E cho các luồng từ chọn hàng đến nhận hàng, hủy và hoàn tiền; bổ sung kiểm tra quyền qua HTTP và chạy đầy đủ test tích hợp MySQL. Sau đó thiết lập kiểm tra tự động trong quy trình build, đo độ bao phủ và đo tải bằng dữ liệu đại diện để phát hiện điểm nghẽn trước khi mở rộng sử dụng.
+P2286 [BodyText] Đối với vận hành, cần nghiệm thu VNPAY và GHN xuyên suốt với callback thực, đối soát thanh toán và tình huống timeout. Việc mở GHN production chỉ thực hiện sau khi điều chỉnh giới hạn môi trường, xác nhận điều kiện hàng được nhận vận chuyển và kiểm tra quy trình xử lý phí. Có thể tiếp tục bổ sung đóng gói nhiều kiện và quản lý hàng trả theo lô.
+P2287 [BodyText] Đối với trải nghiệm người dùng, cần thống nhất dịch vụ email phù hợp cho cả hóa đơn và khôi phục mật khẩu, bổ sung cấp lại mã tra cứu đơn khách sau xác minh và hoàn thiện giao diện trên thiết bị di động. Việc bổ sung nội dung nguồn gốc, chứng nhận và bảo quản sẽ giúp thông tin sản phẩm rõ ràng hơn.
+P2288 [BodyText] Báo cáo quản trị có thể bổ sung tổn thất do hết hạn và cảnh báo nhập hàng từ lịch sử kho. Chatbot cần dẫn nguồn sản phẩm, chính sách và chuyển yêu cầu vượt phạm vi sang nhân viên hỗ trợ.

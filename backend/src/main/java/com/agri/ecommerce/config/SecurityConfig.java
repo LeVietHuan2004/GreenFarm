@@ -48,6 +48,8 @@ public class SecurityConfig {
                 .requestMatchers(
                     "/api/health",
                     "/api/auth/register",
+                    "/api/auth/verify-email",
+                    "/api/auth/resend-verification",
                     "/api/auth/login",
                     "/api/auth/refresh",
                     "/api/auth/logout",

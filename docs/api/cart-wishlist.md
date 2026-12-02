@@ -43,7 +43,7 @@ Giỏ hàng trả `items`, `totalItems` (tổng số lượng), `subtotal`. Mỗ
 - `/wishlist`: các sản phẩm đã lưu, bỏ yêu thích và thêm vào giỏ.
 - Nút trái tim và thêm giỏ trên thẻ sản phẩm; chi tiết có thêm ô chọn số lượng.
 - Header hiển thị số lượng giỏ/yêu thích và liên kết đến hai trang.
-- Khách chưa đăng nhập dùng giỏ guest lưu trên backend. Khi đăng nhập/đăng ký,
+- Khách chưa đăng nhập dùng giỏ guest lưu trên backend. Sau khi xác minh email và đăng nhập,
   giỏ guest được gộp một lần vào giỏ tài khoản; xem `guest-commerce.md`.
 - Provider tự lấy giỏ/yêu thích sau đăng nhập, tải lại khi quay lại cửa sổ.
   Khi đổi tài khoản hoặc đăng xuất, dữ liệu hiển thị được reset; response từ

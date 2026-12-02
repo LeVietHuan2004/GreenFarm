@@ -18,12 +18,16 @@ export const authService = {
     return response.data.data;
   },
 
-  async register(input: RegisterInput): Promise<AuthSession> {
-    const response = await apiClient.post<ApiResponse<AuthSession>>(
-      "/auth/register",
-      input
-    );
-    return response.data.data;
+  async register(input: RegisterInput): Promise<void> {
+    await apiClient.post("/auth/register", input);
+  },
+
+  async verifyEmail(token: string): Promise<void> {
+    await apiClient.post("/auth/verify-email", { token });
+  },
+
+  async resendVerification(email: string): Promise<void> {
+    await apiClient.post("/auth/resend-verification", { email });
   },
 
   async getProfile(): Promise<User> {

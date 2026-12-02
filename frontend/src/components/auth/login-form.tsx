@@ -1,5 +1,6 @@
 "use client";
 
+import axios from "axios";
 import { Eye, EyeOff, LogIn } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -23,6 +24,7 @@ export function LoginForm({ portal }: { portal: LoginPortal }) {
   const setSession = useAuthStore((state) => state.setSession);
   const [showPassword, setShowPassword] = useState(false);
   const [serverError, setServerError] = useState<string | null>(null);
+  const [pendingVerification, setPendingVerification] = useState(false);
   const {
     register,
     handleSubmit,
@@ -31,6 +33,7 @@ export function LoginForm({ portal }: { portal: LoginPortal }) {
 
   const onSubmit = handleSubmit(async (values) => {
     setServerError(null);
+    setPendingVerification(false);
     try {
       const session = await authService.login({
         email: values.email.trim(),
@@ -50,6 +53,7 @@ export function LoginForm({ portal }: { portal: LoginPortal }) {
       router.replace(portal.destination);
     } catch (error) {
       setServerError(getApiErrorMessage(error));
+      setPendingVerification(portal.role === "customer" && axios.isAxiosError(error) && error.response?.data?.code === "ACCOUNT_PENDING");
     }
   });
 
@@ -104,6 +108,7 @@ export function LoginForm({ portal }: { portal: LoginPortal }) {
       </div>
 
       {serverError && <p className="form-message error" role="alert">{serverError}</p>}
+      {pendingVerification && <Link href="/verify-email">Gửi lại email xác minh</Link>}
 
       <Link href="/forgot-password">Quên mật khẩu?</Link>
 

@@ -1,0 +1,250 @@
+[
+  {
+    "type": "caption",
+    "old": "Hình 4.1. Giao diện trang chủ GreenFarm",
+    "new": "Hình 4.1. Giao diện trang chủ GreenFarm"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.2. Giao diện danh sách sản phẩm và bộ lọc",
+    "new": "Hình 4.2. Giao diện danh sách sản phẩm và bộ lọc"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.3. Giao diện chi tiết sản phẩm",
+    "new": "Hình 4.3. Giao diện chi tiết sản phẩm"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.4. Giao diện đăng nhập ",
+    "new": "Hình 4.4. Giao diện đăng nhập khách hàng"
+  },
+  {
+    "type": "restore_image_aspect_ratio_and_fit_width",
+    "figure": 5,
+    "old_size": [
+      6032310,
+      4320337
+    ],
+    "new_size": [
+      5943600,
+      4321368
+    ]
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.5. Giao diện giỏ hàng ",
+    "new": "Hình 4.5. Giao diện giỏ hàng"
+  },
+  {
+    "type": "restore_image_aspect_ratio_and_fit_width",
+    "figure": 6,
+    "old_size": [
+      6127845,
+      4276084
+    ],
+    "new_size": [
+      5943600,
+      3594480
+    ]
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.6. Giao diện danh sách yêu thích",
+    "new": "Hình 4.6. Giao diện danh sách sản phẩm yêu thích"
+  },
+  {
+    "type": "restore_image_aspect_ratio_and_fit_width",
+    "figure": 7,
+    "old_size": [
+      6168347,
+      3493827
+    ],
+    "new_size": [
+      5943600,
+      2787821
+    ]
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.7. Giao diện quản lý địa chỉ nhận hàng",
+    "new": "Hình 4.7. Giao diện quản lý địa chỉ nhận hàng"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.7. Giao diện checkout và tổng tiền sau ưu đãi",
+    "new": "Hình 4.8. Giao diện checkout và tổng tiền sau ưu đãi"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.8. Giao diện kết quả thanh toán và hóa đơn",
+    "new": "Hình 4.9. Giao diện hóa đơn mua hàng"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.9. Giao diện chi tiết đơn hàng ",
+    "new": "Hình 4.10. Giao diện chi tiết đơn hàng của khách hàng"
+  },
+  {
+    "type": "restore_image_aspect_ratio_and_fit_width",
+    "figure": 11,
+    "old_size": [
+      5841242,
+      3599963
+    ],
+    "new_size": [
+      5841242,
+      2239454
+    ]
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.10. Giao diện đánh giá sản phẩm và điểm thưởng",
+    "new": "Hình 4.11. Giao diện đánh giá sản phẩm trong chi tiết đơn hàng"
+  },
+  {
+    "type": "restore_image_aspect_ratio_and_fit_width",
+    "figure": 12,
+    "old_size": [
+      5322570,
+      3098042
+    ],
+    "new_size": [
+      5322570,
+      5282800
+    ]
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.11. Giao diện đánh giá sản phẩm và điểm thưởng",
+    "new": "Hình 4.12. Giao diện điểm tích lũy và lịch sử điểm thưởng"
+  },
+  {
+    "type": "restore_image_aspect_ratio_and_fit_width",
+    "figure": 13,
+    "old_size": [
+      6318914,
+      4528820
+    ],
+    "new_size": [
+      5943600,
+      3943531
+    ]
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.12. Giao diện liên hệ ",
+    "new": "Hình 4.13. Giao diện liên hệ và gửi yêu cầu hỗ trợ"
+  },
+  {
+    "type": "restore_image_aspect_ratio_and_fit_width",
+    "figure": 14,
+    "old_size": [
+      3398292,
+      4551680
+    ],
+    "new_size": [
+      3398292,
+      4878029
+    ]
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.13. Giao diện chatbot",
+    "new": "Hình 4.14. Giao diện trợ lý tư vấn GreenFarm"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.14. Giao diện dashboard và báo cáo kinh doanh",
+    "new": "Hình 4.15. Giao diện tổng quan và báo cáo kinh doanh"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.15. Giao diện quản lý người dùng",
+    "new": "Hình 4.16. Giao diện quản lý người dùng"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.16. Giao diện quản lý danh mục",
+    "new": "Hình 4.17. Giao diện quản lý danh mục"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.17. Giao diện quản lý sản phẩm ",
+    "new": "Hình 4.18. Giao diện quản lý sản phẩm"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.18. Giao diện quản lý voucher",
+    "new": "Hình 4.19. Giao diện quản lý voucher"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.19. Giao diện tồn kho lô hàng và nhà cung cấp",
+    "new": "Hình 4.20. Giao diện tổng quan kho và cảnh báo tồn kho, hạn sử dụng"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.20. Giao diện thêm nhà cung cấp",
+    "new": "Hình 4.21. Giao diện thêm nhà cung cấp"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.21. Giao diện quản lý đơn và chi tiết vận chuyển",
+    "new": "Hình 4.22. Giao diện danh sách và bộ lọc đơn hàng của quản trị viên"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.22. Giao diện chi tiết vận chuyển",
+    "new": "Hình 4.23. Giao diện quản lý vận đơn và lịch sử vận chuyển GHN"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.23. Giao diện xử lý đơn nhân viên",
+    "new": "Hình 4.24. Giao diện xử lý đơn hàng của nhân viên"
+  },
+  {
+    "type": "caption",
+    "old": "Hình 4.22. Giao diện nhận đơn và cập nhật kết quả giao hàng",
+    "new": "Hình 4.25. Giao diện đơn được phân công và thao tác giao hàng"
+  },
+  {
+    "type": "citation",
+    "old": "Frontend sử dụng thư mục gốc frontend, cài đặt theo package-lock.json và build Next.js. NEXT_PUBLIC_API_BASE_URL trỏ tới URL backend kèm /api. Biến có tiền tố NEXT_PUBLIC_ có thể xuất hiện trong mã gửi xuống trình duyệt, vì vậy chỉ chứa địa chỉ công khai. Việc thay biến build của frontend được áp dụng qua bản triển khai mới theo cơ chế Vercel [1].",
+    "new": "Frontend sử dụng thư mục gốc frontend, cài đặt theo package-lock.json và build Next.js. NEXT_PUBLIC_API_BASE_URL trỏ tới URL backend kèm /api. Biến có tiền tố NEXT_PUBLIC_ có thể xuất hiện trong mã gửi xuống trình duyệt, vì vậy chỉ chứa địa chỉ công khai. Việc thay biến build của frontend được áp dụng qua bản triển khai mới theo cơ chế Vercel [10]."
+  },
+  {
+    "type": "citation",
+    "old": "Backend được build từ Dockerfile tại gốc repository; server.port đọc PORT do nền tảng cung cấp. railway.json khai báo healthcheck /api/health, thời gian chờ 300 giây và khởi động lại khi lỗi tối đa 10 lần. Healthcheck hỗ trợ quyết định đưa bản triển khai vào phục vụ, không thay thế giám sát liên tục hoặc kiểm tra toàn bộ nghiệp vụ [2].",
+    "new": "Backend được build từ Dockerfile tại gốc repository; server.port đọc PORT do nền tảng cung cấp. railway.json khai báo healthcheck /api/health, thời gian chờ 300 giây và khởi động lại khi lỗi tối đa 10 lần. Healthcheck hỗ trợ quyết định đưa bản triển khai vào phục vụ, không thay thế giám sát liên tục hoặc kiểm tra toàn bộ nghiệp vụ [11]."
+  },
+  {
+    "type": "citation",
+    "old": "GreenFarm dùng migration SQL có phiên bản do Flyway quản lý. Database mới khởi tạo từ schema nền rồi áp dụng thay đổi theo thứ tự. Database tồn tại có thể baseline phù hợp để không tạo lại bảng cũ. Migration đã chạy cần giữ ổn định; thay đổi tiếp theo được viết thành phiên bản mới.",
+    "new": "GreenFarm dùng migration SQL có phiên bản do Flyway quản lý. Database mới khởi tạo từ schema nền rồi áp dụng thay đổi theo thứ tự. Database tồn tại có thể baseline phù hợp để không tạo lại bảng cũ. Migration đã chạy cần giữ ổn định; thay đổi tiếp theo được viết thành phiên bản mới [12]."
+  },
+  {
+    "type": "citation",
+    "old": "Ảnh được lưu trên Cloudinary khi có cấu hình hoặc trong thư mục upload local; database giữ đường dẫn. Docker Compose có volume cho MySQL và upload để dữ liệu tồn tại khi tạo lại container. Volume vẫn cần sao lưu độc lập.",
+    "new": "Ảnh được lưu trên Cloudinary khi có cấu hình hoặc trong thư mục upload local; database giữ đường dẫn [15]. Docker Compose có volume cho MySQL và upload để dữ liệu tồn tại khi tạo lại container. Volume vẫn cần sao lưu độc lập."
+  },
+  {
+    "type": "citation",
+    "old": "VNPAY hỗ trợ thanh toán trực tuyến, backend xác minh chữ ký callback; sandbox phục vụ kiểm thử. GHN hỗ trợ giao nhận bên ngoài, tách với luồng phân công nhân viên giao nội bộ.",
+    "new": "VNPAY hỗ trợ thanh toán trực tuyến, backend xác minh chữ ký callback; sandbox phục vụ kiểm thử [13]. GHN hỗ trợ giao nhận bên ngoài, tách với luồng phân công nhân viên giao nội bộ [14]."
+  },
+  {
+    "type": "citation",
+    "old": "Spring Boot Test và Testcontainers hỗ trợ kiểm thử backend, gồm những tình huống cần MySQL thật. Frontend dùng ESLint và build Next.js để kiểm tra mã và cấu hình; các bước này không thay thế kiểm thử chức năng đầu cuối.",
+    "new": "Spring Boot Test và Testcontainers hỗ trợ kiểm thử backend, gồm những tình huống cần MySQL thật [17]. Frontend dùng ESLint và build Next.js để kiểm tra mã và cấu hình; các bước này không thay thế kiểm thử chức năng đầu cuối."
+  },
+  {
+    "type": "citation",
+    "old": "Thứ ba, gửi email phụ thuộc cấu hình dịch vụ. Hóa đơn hỗ trợ Resend qua HTTPS, trong khi khôi phục mật khẩu vẫn dùng SMTP; vì vậy hai chức năng có thể có mức sẵn sàng khác nhau trên Railway. Trạng thái email đã được dịch vụ tiếp nhận không bảo đảm thư đã đến hộp thư người nhận.",
+    "new": "Thứ ba, gửi email phụ thuộc cấu hình dịch vụ. Hóa đơn hỗ trợ Resend qua HTTPS [16], trong khi khôi phục mật khẩu vẫn dùng SMTP; vì vậy hai chức năng có thể có mức sẵn sàng khác nhau trên Railway. Trạng thái email đã được dịch vụ tiếp nhận không bảo đảm thư đã đến hộp thư người nhận."
+  },
+  {
+    "type": "append_references",
+    "entries": 17
+  }
+]

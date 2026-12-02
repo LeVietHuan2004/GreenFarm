@@ -28,6 +28,7 @@ public class AuthService {
     private final JwtService jwtService;
     private final LoginAttemptService loginAttemptService;
     private final RefreshTokenService refreshTokens;
+    private final EmailVerificationService emailVerification;
 
     public AuthService(
         UserRepository userRepository,
@@ -35,7 +36,8 @@ public class AuthService {
         PasswordEncoder passwordEncoder,
         JwtService jwtService,
         LoginAttemptService loginAttemptService,
-        RefreshTokenService refreshTokens
+        RefreshTokenService refreshTokens,
+        EmailVerificationService emailVerification
     ) {
         this.userRepository = userRepository;
         this.roleRepository = roleRepository;
@@ -43,10 +45,12 @@ public class AuthService {
         this.jwtService = jwtService;
         this.loginAttemptService = loginAttemptService;
         this.refreshTokens = refreshTokens;
+        this.emailVerification = emailVerification;
     }
 
     @Transactional
-    public AuthResponse register(RegisterRequest request) {
+    public void register(RegisterRequest request) {
+        emailVerification.requireConfigured();
         String email = normalizeEmail(request.email());
         if (userRepository.existsByEmailIgnoreCase(email)) {
             throw new ApplicationException(
@@ -68,12 +72,11 @@ public class AuthService {
         user.setEmail(email);
         user.setPassword(passwordEncoder.encode(request.password()));
         user.setPhoneNumber(trimToNull(request.phoneNumber()));
-        user.setStatus(UserStatus.ACTIVE);
+        user.setStatus(UserStatus.PENDING);
         user.setRole(customerRole);
-        user.setLastLoginAt(LocalDateTime.now());
 
         User savedUser = userRepository.save(user);
-        return createAuthResponse(savedUser);
+        emailVerification.sendRegistration(savedUser);
     }
 
     public AuthResponse login(LoginRequest request) {
@@ -134,7 +137,7 @@ public class AuthService {
             case PENDING -> throw new ApplicationException(
                 HttpStatus.FORBIDDEN,
                 "ACCOUNT_PENDING",
-                "Tai khoan chua duoc kich hoat"
+                "Tài khoản cần xác minh email trước khi đăng nhập. Hãy mở liên kết trong email hoặc yêu cầu gửi lại."
             );
             case BANNED -> throw new ApplicationException(
                 HttpStatus.FORBIDDEN,

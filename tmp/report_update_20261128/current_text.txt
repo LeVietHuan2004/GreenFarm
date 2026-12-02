@@ -1,0 +1,2302 @@
+0000 
+0001 
+0002 LÊ VIẾT HUẤNCÔNG NGHỆ THÔNG TIN
+0003 
+0004 BỘ GIÁO DỤC VÀ ĐÀO TẠO ĐẠI HỌC PHENIKAA
+0005 
+0006  [IMAGE]
+0007 
+0008 
+0009  [IMAGE]
+0010 ĐỒ ÁN TỐT NGHIỆP
+0011 
+0012 
+0013 XÂY DỰNG HỆ THỐNG THƯƠNG MẠI ĐIỆN TỬ NÔNG SẢN TRỰC TUYẾN GREENFARM
+0014 
+0015 Sinh viên: Lê Viết Huấn
+0016 Mã số sinh viên: 22010143Khóa: Khóa 16 Ngành: Công nghệ thông tin Hệ: Chính quy Giảng viên hướng dẫn: TS. Nguyễn Thế Anh
+0017 
+0018 
+0019 
+0020 
+0021 
+0022 Hà Nội – Năm 2026
+0023  [IMAGE]
+0024 
+0025 BỘ GIÁO DỤC VÀ ĐÀO TẠO
+0026 ĐẠI HỌC PHENIKAA
+0027 
+0028 
+0029 
+0030 
+0031 
+0032 
+0033 
+0034 
+0035 ĐỒ ÁN TỐT NGHIỆP
+0036 
+0037 XÂY DỰNG HỆ THỐNG THƯƠNG MẠI ĐIỆN TỬ NÔNG SẢN TRỰC TUYẾN GREENFARM
+0038 
+0039 
+0040 Sinh viên: Lê Viết Huấn
+0041 Mã số sinh viên: 22010143Khoá: K16 
+0042 Ngành: Công nghệ thông tinHệ: Chính quy 
+0043 Giảng viên hướng dẫn: TS. Nguyễn Thế Anh
+0044 
+0045 
+0046 
+0047 
+0048 
+0049 Hà Nội – Năm 2026
+0050 
+0051 TÓM TẮT ĐỒ ÁN TỐT NGHIỆP
+0052 Đồ án “Xây dựng hệ thống thương mại điện tử nông sản trực tuyến GreenFarm” xây dựng một nền tảng web hỗ trợ mua bán nông sản và vận hành cửa hàng. Hệ thống cho phép khách hàng tìm kiếm sản phẩm, quản lý giỏ hàng, đặt hàng và theo dõi đơn; đồng thời cung cấp các khu vực dành cho quản trị viên, nhân viên và nhân viên giao hàng.
+0053 GreenFarm được xây dựng theo mô hình client–server. Frontend sử dụng Next.js, React và TypeScript; backend sử dụng Java Spring Boot; dữ liệu nghiệp vụ được lưu trữ bằng MySQL. Hệ thống sử dụng JWT và Spring Security để xác thực, phân quyền theo vai trò, quyền hạn và phạm vi sở hữu dữ liệu; Flyway quản lý các thay đổi cấu trúc cơ sở dữ liệu.
+0054 Các chức năng chính bao gồm quản lý tài khoản, catalog, giỏ hàng, địa chỉ, đơn hàng, coupon và điểm thưởng; quản lý nhà cung cấp, tồn kho theo lô và hạn sử dụng; xử lý đơn và giao nhận. Backend kiểm tra giá, ưu đãi và số lượng khả dụng, đồng thời lưu đơn và phân bổ hàng trong giao dịch để bảo đảm tính nhất quán. Hệ thống hỗ trợ COD, tích hợp VNPAY, GHN, email hóa đơn và Cloudinary theo cấu hình. Trợ lý tư vấn tích hợp Gemini sử dụng dữ liệu sản phẩm và chính sách công khai, có cơ chế trả lời dự phòng.
+0055 Hệ thống được xây dựng và vận hành trong môi trường local với giao diện responsive, phân tách chức năng theo từng nhóm người dùng. Kết quả tạo nền tảng cho việc kiểm thử, đánh giá và tiếp tục hoàn thiện khả năng triển khai thực tế.
+0056 
+0057 
+0058 
+0059 
+0060 
+0061 
+0062 
+0063 
+0064 
+0065  
+0066 BỘ GIÁO DỤC VÀ ĐÀO TẠO         CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+0067        ĐẠI HỌC PHENIKAA             Độc lập – Tự do – Hạnh phúc
+0068 
+0069 LỜI CAM ĐOAN
+0070 Họ và tên: Lê Viết Huấn
+0071 Mã sinh viên: 22010143Lớp: CNTT_3 Ngành: Công nghệ thông tin
+0072 Tôi đã thực hiện đồ án/khóa luận tốt nghiệp với đề tài: Xây dựng hệ thống thương mại điện tử nông sản trực tuyến GreenFarm.
+0073 Tôi xin cam đoan đây là đề tài nghiên cứu của riêng tôi và được sự hướng dẫn của TS. Nguyễn Thế Anh.
+0074 
+0075 Các nội dung nghiên cứu, kết quả trong đề tài này là trung thực và chưa được các tác giả khác công bố dưới bất kỳ hình thức nào. Nếu phát hiện có bất kỳ hình thức gian lận nào tôi xin hoàn toàn chịu trách nhiệm trước pháp luật.
+0076 
+0077 
+0078 
+0079 Hà Nội, ngày……tháng ….năm 20……
+0080 
+0081   GIẢNG VIÊN HƯỚNG DẪNSINH VIÊN
+0082 (Ký, ghi rõ họ tên)       (Ký, ghi rõ họ tên)
+0083 
+0084 
+0085 
+0086 
+0087 LỜI CẢM ƠN
+0088 
+0089 Đồ án tốt nghiệp là cột mốc quan trọng, đánh dấu hành trình bốn năm học tập, rèn luyện và tích lũy tri thức của em tại Đại học Phenikaa. Để hoàn thành được công trình nghiên cứu này, bên cạnh nỗ lực của bản thân, em đã may mắn nhận được sự chỉ dẫn tận tình và tâm huyết từ quý thầy cô.
+0090 Trước hết, em xin bày tỏ lòng biết ơn chân thành đến Ban giám hiệu cùng tập thể sư phạm Trường Công nghệ Thông tin - Đại học Phenikaa đã trang bị cho em nền tảng kiến thức vững chắc, đồng thời tạo mọi điều kiện thuận lợi nhất để em thực hiện đồ án này.
+0091 Đặc biệt, em xin gửi lời cảm ơn sâu sắc nhất tới TS. Nguyễn Thế Anh. Thầy đã dành nhiều thời gian, tâm huyết và truyền đạt những tri thức quý báu để định hướng, hướng dẫn em trong suốt quá trình nghiên cứu. Sự chỉ bảo ân cần của thầy chính là nguồn động lực to lớn giúp em vượt qua những bỡ ngỡ và khó khăn ban đầu.
+0092 Mặc dù đã nghiêm túc học tập và nỗ lực hoàn thiện đề tài, song do hạn chế về mặt kiến thức và kinh nghiệm thực tiễn, đồ án chắc chắn không tránh khỏi những thiếu sót. Em rất mong nhận được những ý kiến đóng góp quý báu từ quý thầy cô trong hội đồng và các bạn để công trình này được hoàn thiện hơn.
+0093 Cuối cùng, em xin kính chúc quý thầy cô cùng toàn thể cán bộ nhà trường luôn dồi dào sức khỏe, hạnh phúc. Chúc cho sự nghiệp trồng người của quý thầy cô ngày càng phát triển và gặt hái được nhiều thành công rực rỡ.
+0094 
+0095 
+0096 
+0097 CHƯƠNG 1 TỔNG QUAN ĐỀ TÀI
+0098 1.1 Lý do chọn đề tài
+0099 Trong những năm gần đây, thương mại điện tử tạo điều kiện để người tiêu dùng tìm kiếm và đặt mua hàng hóa qua các nền tảng trực tuyến. Với nông sản, việc cung cấp thông tin sản phẩm rõ ràng, cập nhật tình trạng còn hàng và hỗ trợ quy trình đặt hàng thuận tiện có thể giúp kết nối người bán với khách hàng hiệu quả hơn. Tuy nhiên, hoạt động kinh doanh nông sản vẫn có những đặc thù như sản phẩm đa dạng, số lượng tồn kho thay đổi và yêu cầu giao nhận phù hợp.
+0100 Khi quy trình bán hàng được xử lý qua nhiều kênh riêng lẻ, thông tin về sản phẩm, khách hàng, giỏ hàng và đơn hàng có thể bị phân tán. Việc cập nhật dữ liệu thủ công cũng gây khó khăn cho người quản lý trong việc theo dõi danh mục, giá bán và tồn kho. Về phía khách hàng, quá trình tìm kiếm sản phẩm, lưu lựa chọn, cung cấp địa chỉ giao hàng và theo dõi đơn hàng cần được tổ chức liền mạch trên cùng một nền tảng.
+0101 Từ những nhu cầu đó, đề tài GreenFarm được thực hiện nhằm xây dựng một hệ thống web hỗ trợ kinh doanh nông sản trực tuyến. Hệ thống kết hợp tìm kiếm sản phẩm, giỏ hàng, đặt hàng, thanh toán và theo dõi đơn; đồng thời hỗ trợ cửa hàng quản lý tài khoản, hàng hóa, kho theo lô và quá trình giao nhận. Các chức năng đánh giá, tích điểm, liên hệ và trợ lý tư vấn bổ sung cho trải nghiệm mua hàng.
+0102 Đề tài cũng là cơ hội vận dụng kiến thức về phân tích và thiết kế hệ thống, phát triển ứng dụng web, cơ sở dữ liệu, xác thực, phân quyền và xử lý giao dịch trong một sản phẩm có quy trình nghiệp vụ thực tế.
+0103 1.2 Tổng quan về thương mại điện tử nông sản và thực trạng quản lý
+0104 Thương mại điện tử cho phép người bán giới thiệu sản phẩm và tiếp nhận đơn đặt hàng thông qua môi trường trực tuyến. Đối với nông sản, một nền tảng bán hàng cần trình bày các thông tin cơ bản như tên, danh mục, mô tả, giá, đơn vị tính, hình ảnh và tình trạng tồn kho để khách hàng có cơ sở lựa chọn.
+0105 Một quy trình mua hàng trực tuyến thường gồm các bước: tìm kiếm sản phẩm, xem chi tiết, thêm sản phẩm vào giỏ, cung cấp địa chỉ nhận hàng, xác nhận thông tin và theo dõi đơn hàng. Mỗi bước cần sử dụng dữ liệu nhất quán. Chẳng hạn, giá và số lượng hàng phải được kiểm tra lại khi khách hàng đặt hàng, thay vì chỉ dựa trên thông tin đã hiển thị trước đó.
+0106 Trong hoạt động kinh doanh, nếu dữ liệu sản phẩm và đơn hàng được quản lý bằng các công cụ tách rời, người bán có thể gặp khó khăn khi cập nhật thông tin, kiểm soát tồn kho hoặc tra cứu lịch sử giao dịch. Khách hàng cũng có thể phải liên hệ nhiều lần để xác nhận tình trạng sản phẩm và đơn hàng. Những hạn chế này cho thấy nhu cầu về một hệ thống tập trung có khả năng hỗ trợ cả hoạt động mua hàng và quản lý.
+0107 GreenFarm hướng tới giải quyết những nhu cầu trên bằng một nền tảng web có khu vực dành cho khách hàng, quản trị viên, nhân viên và nhân viên giao hàng. Hệ thống tập trung các nghiệp vụ thương mại và kiểm tra dữ liệu quan trọng ở phía máy chủ, đặc biệt khi đặt hàng, cập nhật kho và ghi nhận thanh toán.
+0108 1.3 Bài toán đặt ra và giải pháp đề xuất
+0109 Bài toán của đề tài là xây dựng một hệ thống web hỗ trợ quy trình kinh doanh nông sản trực tuyến, trong đó dữ liệu sản phẩm, tài khoản, giỏ hàng, địa chỉ và đơn hàng được quản lý tập trung. Hệ thống cần bảo đảm người dùng chỉ truy cập các chức năng phù hợp với vai trò và các thao tác ảnh hưởng đến tồn kho, giá trị đơn hàng được xử lý nhất quán.
+0110 Các nhóm người dùng chính gồm:
+0111 Khách hàng: tìm kiếm sản phẩm, quản lý giỏ và yêu thích, đặt hàng, theo dõi đơn, đánh giá và sử dụng điểm thưởng. Khách chưa đăng nhập có thể mua qua phiên khách và tra cứu đơn bằng thông tin xác minh.
+0112 Quản trị viên: quản lý tài khoản, danh mục, sản phẩm, nhà cung cấp, nhập kho, ưu đãi, đơn hàng và các hoạt động vận hành.
+0113 Nhân viên: xử lý đơn, liên hệ hỗ trợ và thao tác kho theo quyền được cấp.
+0114 Nhân viên giao hàng: nhận và cập nhật trạng thái các đơn giao nội bộ được phân công.
+0115 GreenFarm được đề xuất như một ứng dụng web gồm frontend, backend và cơ sở dữ liệu. Frontend cung cấp giao diện cho các nhóm người dùng; backend xử lý nghiệp vụ, xác thực, phân quyền và truy cập dữ liệu; cơ sở dữ liệu lưu trữ thông tin hệ thống.
+0116 Các nhóm chức năng được xây dựng trong phiên bản local gồm:
+0117 Tài khoản: đăng ký, đăng nhập, hồ sơ, đổi và khôi phục mật khẩu, làm mới phiên; JWT, phân quyền và giới hạn đăng nhập sai.
+0118 Catalog: danh mục, sản phẩm, ảnh, tìm kiếm, lọc và phân trang; quản trị thông tin và trạng thái bán.
+0119 Mua hàng: giỏ và yêu thích theo tài khoản, giỏ khách vãng lai, địa chỉ, xem trước chi phí, tạo và tra cứu đơn.
+0120 Thanh toán và ưu đãi: COD, tích hợp VNPAY, coupon, tích và đổi điểm, hóa đơn cùng yêu cầu hoàn tiền theo điều kiện.
+0121 Kho: nhà cung cấp, nhập lô, hạn sử dụng, giữ hàng, xuất theo FEFO và điều chỉnh kho.
+0122 Vận hành đơn: xử lý trạng thái, phân công giao nội bộ, nhân viên nhận giao, tích hợp GHN và lưu lịch sử.
+0123 Chăm sóc khách hàng: đánh giá, liên hệ hỗ trợ, thông báo và trợ lý tư vấn từ catalog công khai.
+0124 Khi tạo đơn, backend kiểm tra sản phẩm, số lượng khả dụng, thông tin nhận hàng và ưu đãi; tính lại tiền rồi ghi đơn, phân bổ hàng và cập nhật giỏ trong giao dịch. Thông tin sản phẩm, giá và người nhận được lưu tại thời điểm mua để bảo toàn lịch sử. Các tác động ở dịch vụ ngoài được xử lý theo cơ chế tích hợp riêng.
+0125 1.4 Mục tiêu nghiên cứu
+0126 Mục tiêu tổng quát là xây dựng GreenFarm hỗ trợ quy trình kinh doanh nông sản trực tuyến, từ giới thiệu sản phẩm, đặt hàng và thanh toán đến vận hành kho, giao nhận và chăm sóc sau mua.
+0127 Các mục tiêu cụ thể gồm:
+0128 Xây dựng giao diện mua hàng và khu vực vận hành phù hợp từng vai trò.
+0129 Quản lý tài khoản, xác thực, phiên và quyền sở hữu dữ liệu.
+0130 Cung cấp catalog, giỏ hàng, địa chỉ, đặt hàng và tra cứu cho khách có tài khoản hoặc khách vãng lai.
+0131 Tính lại giá, phí, ưu đãi và số lượng khả dụng tại backend; bảo toàn thông tin đơn hàng.
+0132 Quản lý kho theo lô và hạn sử dụng, ưu tiên phân bổ theo FEFO.
+0133 Hỗ trợ thanh toán, xử lý đơn, giao nhận, hóa đơn và chăm sóc sau mua theo cấu hình hệ thống.
+0134 Tích hợp trợ lý tư vấn chỉ sử dụng dữ liệu công khai.
+0135 Tổ chức kiến trúc, dữ liệu và kiểm thử để thuận tiện bảo trì, mở rộng.
+0136 1.5 Đối tượng và phạm vi nghiên cứu
+0137 Đối tượng nghiên cứu là quy trình kinh doanh nông sản trực tuyến và cách tổ chức phần mềm để quản lý sản phẩm, khách hàng, đặt hàng, thanh toán, tồn kho và giao nhận nhất quán.
+0138 Đối tượng sử dụng gồm khách vãng lai, khách hàng có tài khoản, nhân viên, nhân viên giao hàng và quản trị viên. GreenFarm được tổ chức theo mô hình một cửa hàng bán trực tiếp cho người tiêu dùng.
+0139 Phạm vi chức năng tập trung vào:
+0140 Cửa hàng công khai với catalog, tìm kiếm, lọc và thông tin sản phẩm.
+0141 Tài khoản, hồ sơ, giỏ, yêu thích, địa chỉ và mua hàng khách vãng lai.
+0142 Checkout, ưu đãi, đơn hàng, thanh toán, hóa đơn và theo dõi trạng thái.
+0143 Quản trị tài khoản, hàng hóa, nhà cung cấp, kho, coupon và báo cáo.
+0144 Xử lý đơn, phân công giao nội bộ và tích hợp giao nhận bên ngoài.
+0145 Đánh giá, điểm thưởng, liên hệ, thông báo và trợ lý tư vấn.
+0146 Phạm vi công nghệ:
+0147 Frontend sử dụng Next.js, React và TypeScript.
+0148 Backend cung cấp REST API, được xây dựng bằng Spring Boot và Java.
+0149 Cơ sở dữ liệu sử dụng MySQL; Flyway được dùng để quản lý các thay đổi schema.
+0150 Xác thực và bảo vệ API sử dụng JWT cùng Spring Security.
+0151 Docker Compose hỗ trợ khởi chạy môi trường phát triển cục bộ.
+0152 Phạm vi báo cáo dựa trên phiên bản GreenFarm local hiện tại. Các dịch vụ VNPAY, GHN, SMTP, Cloudinary và Gemini được sử dụng theo cấu hình thực tế; có mã tích hợp không đồng nghĩa đã được xác nhận vận hành thương mại hoặc kiểm thử đầy đủ với nhà cung cấp. VNPAY mặc định dùng sandbox. Hệ thống không thay thế phần mềm kế toán, kiểm định chất lượng thực phẩm hoặc quản lý chuỗi cung ứng chuyên dụng.
+0153 1.6 Phương pháp nghiên cứu
+0154 Đề tài sử dụng các phương pháp chính sau:
+0155 Nghiên cứu tài liệu: tìm hiểu kiến thức về thương mại điện tử, phát triển ứng dụng web, cơ sở dữ liệu, xác thực và bảo mật.
+0156 Phân tích yêu cầu: xác định vai trò người dùng, chức năng và các quy tắc nghiệp vụ của quy trình mua hàng.
+0157 Phân tích và thiết kế hệ thống: tổ chức các thành phần frontend, backend và cơ sở dữ liệu; thiết kế API và luồng xử lý.
+0158 Phát triển phần mềm: triển khai theo nhóm tài khoản, catalog, đặt hàng, thanh toán, kho, vận hành đơn và chăm sóc khách hàng.
+0159 Kiểm thử và đánh giá: kiểm tra các chức năng và quy tắc nghiệp vụ, đặc biệt là phân quyền, kiểm tra tồn kho và tính toán đơn hàng.
+0160 1.7 Ý nghĩa và đóng góp của đề tài
+0161 GreenFarm cung cấp nền tảng tập trung cho mua bán nông sản và vận hành cửa hàng. Các đóng góp được xem xét trên chức năng đã xây dựng; hiệu quả sử dụng và kết quả kiểm thử cần được đánh giá bằng các trường hợp cụ thể.
+0162 Các đóng góp chính của đề tài gồm:
+0163 Tổ chức các chức năng xem sản phẩm, giỏ hàng, địa chỉ và đơn hàng trong một quy trình thống nhất.
+0164 Cung cấp công cụ quản trị tài khoản, catalog, nguồn cung và kho theo lô.
+0165 Kết nối xử lý đơn, thanh toán và giao nhận theo quyền; hỗ trợ chăm sóc sau mua và tư vấn thông tin công khai.
+0166 Kiểm tra lại tồn kho và tính toán giá trị đơn hàng ở phía máy chủ khi đặt hàng.
+0167 Lưu lịch sử đơn hàng cùng thông tin sản phẩm và người nhận tại thời điểm giao dịch.
+0168 Áp dụng xác thực JWT, phân quyền và các ràng buộc dữ liệu trong các thao tác nghiệp vụ.
+0169 Vận dụng kiến thức về kỹ thuật phần mềm, phát triển web, cơ sở dữ liệu và bảo mật vào một hệ thống có tính ứng dụng thực tế.
+0170 1.8 Bố cục báo cáo
+0171 Báo cáo được tổ chức thành sáu chương. Chương 1 trình bày bối cảnh, bài toán, mục tiêu và phạm vi; các chương tiếp theo gồm:
+0172 Chương 2 – Cơ sở lý thuyết và công nghệ: trình bày kiến thức nền tảng và các công nghệ được sử dụng để xây dựng GreenFarm.
+0173 Chương 3 – Phân tích và thiết kế hệ thống: trình bày yêu cầu, tác nhân, use case, kiến trúc, thiết kế cơ sở dữ liệu, API và giao diện.
+0174 Chương 4 – Triển khai hệ thống: mô tả môi trường phát triển và các chức năng chính đã xây dựng.
+0175 Chương 5 – Kiểm thử và đánh giá: trình bày cách kiểm tra hệ thống, kết quả và đánh giá mức độ đáp ứng yêu cầu.
+0176 Chương 6 – Kết luận và hướng phát triển: tổng kết kết quả, nêu hạn chế và đề xuất các hướng mở rộng.
+0177 Từ bài toán và phạm vi trên, chương 2 trình bày các nền tảng về thương mại điện tử nông sản, kiến trúc web, giao dịch, bảo mật và AI. Những cơ sở này giải thích các lựa chọn công nghệ và làm tiền đề cho thiết kế hệ thống ở chương 3.
+0178 
+0179 CHƯƠNG 2 CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ
+0180 
+0181 Trên cơ sở bài toán và phạm vi đã xác định ở chương 1, chương này trình bày nền tảng về thương mại điện tử nông sản, kiến trúc phần mềm, dữ liệu, bảo mật và trí tuệ nhân tạo. Các công nghệ được lựa chọn cho GreenFarm được giới thiệu gắn với nghiệp vụ và cấu hình local của hệ thống.
+0182 2.1 Cơ sở lý thuyết về thương mại điện tử nông sản
+0183 2.1.1 Hệ thống thương mại điện tử
+0184 Hệ thống thương mại điện tử là hệ thống thông tin hỗ trợ giới thiệu sản phẩm, tiếp nhận yêu cầu mua hàng và tổ chức các hoạt động liên quan thông qua môi trường mạng. Trong website bán hàng, giao diện sản phẩm là điểm tiếp xúc ban đầu; phía sau còn có nghiệp vụ quản lý khách hàng, giỏ hàng, đơn hàng, thanh toán, giao nhận và chăm sóc sau mua.
+0185 Trong GreenFarm, khách tìm sản phẩm, chọn số lượng, đặt hàng và theo dõi đơn. Cửa hàng quản lý catalog, nguồn cung, tồn kho, ưu đãi và yêu cầu hỗ trợ. Dữ liệu giữa các khâu cần thống nhất để tránh bán hàng hết tồn hoặc ghi nhận sai thanh toán.
+0186 GreenFarm là mô hình cửa hàng bán trực tiếp cho người tiêu dùng. Nhà cung cấp phục vụ quản lý nhập hàng; hệ thống không tổ chức gian hàng và chia doanh thu cho nhiều nhà bán.
+0187 2.1.2 Đặc điểm của nông sản trong kinh doanh trực tuyến
+0188 Nông sản có những đặc điểm ảnh hưởng trực tiếp đến thiết kế phần mềm. Sản phẩm có thể được bán theo kilôgam, túi hoặc hộp; thời gian bảo quản và chất lượng phụ thuộc từng loại hàng. Với các lô có hạn sử dụng, số lượng còn trong kho chưa chắc đã là số lượng có thể tiếp tục bán.
+0189 Thông tin sản phẩm gồm tên, đơn vị, giá, ảnh, nguồn gốc, chứng nhận và cách bảo quản khi có dữ liệu. Các trường này hỗ trợ người mua lựa chọn; phần mềm không thay thế việc kiểm định chất lượng và xác minh chứng nhận.
+0190 Bảng 2.1 Đặc điểm nghiệp vụ nông sản và yêu cầu đối với hệ thống
+0191 Đặc điểm
+0192 Yêu cầu đối với hệ thống
+0193 Vận dụng trong GreenFarm
+0194 Có nhiều đơn vị bán
+0195 Gắn giá và số lượng với đơn vị
+0196 Hiển thị đơn vị trên catalog và đơn
+0197 Hàng có hạn sử dụng
+0198 Phân biệt tồn vật lý và hàng còn bán được
+0199 Theo dõi hạn dùng, trạng thái lô
+0200 Nhiều lần nhập cùng sản phẩm
+0201 Ghi nhận riêng từng đợt nhập
+0202 Quản lý lô và nhà cung cấp
+0203 Giá, mô tả có thể thay đổi
+0204 Bảo toàn thông tin lúc mua
+0205 Lưu bản chụp trong đơn
+0206 Nhiều khách cùng đặt
+0207 Kiểm soát số lượng đồng thời
+0208 Khóa dữ liệu trong giao dịch
+0209 Mua hàng từ xa
+0210 Cung cấp thông tin và phản hồi
+0211 Nguồn gốc, đánh giá, liên hệ
+0212 2.1.3 Giỏ hàng và quy trình đặt hàng
+0213 Giỏ hàng biểu diễn nhu cầu mua tạm thời. Mỗi dòng giỏ tham chiếu một sản phẩm và số lượng mong muốn. Giỏ chưa phải đơn hàng đã được cửa hàng chấp nhận; giá, trạng thái bán và số lượng khả dụng có thể thay đổi từ khi thêm giỏ đến lúc thanh toán.
+0214 Checkout kiểm tra lại giá, số lượng, địa chỉ, giao nhận và ưu đãi tại máy chủ. Dù đã có bản xem trước trên giao diện, yêu cầu tạo đơn vẫn phải được xác minh để tránh sử dụng dữ liệu cũ.
+0215 GreenFarm hỗ trợ khách có tài khoản và khách vãng lai. Phiên khách quản lý giỏ và hỗ trợ gộp giỏ khi đăng nhập. Tra cứu đơn khách cần thông tin xác minh riêng, không chỉ dựa vào mã đơn.
+0216 Tổng thanh toán bằng tiền hàng cộng phí vận chuyển, trừ giảm giá hợp lệ và điểm sử dụng. Backend kiểm tra giới hạn và tính lại toàn bộ số tiền, không lấy tổng do trình duyệt gửi làm kết quả quyết định.
+0217  [IMAGE]
+0218 Hình 2.1 Chu trình nghiệp vụ bán hàng trực tuyến ở mức khái quát
+0219 Hình 2.1 thể hiện quan hệ giữa mua hàng và vận hành cửa hàng. Thanh toán, trạng thái đơn và giao nhận có liên quan nhưng cần được theo dõi riêng; xác nhận thu tiền không tự động có nghĩa đã giao hàng.
+0220 2.1.4 Quản lý tồn kho theo lô và nguyên tắc FEFO
+0221 Quản lý theo lô ghi nhận riêng từng nhóm hàng nhập có chung thông tin như thời điểm nhập, nhà cung cấp, giá nhập và hạn sử dụng. Một sản phẩm có thể có nhiều lô với thời hạn bảo quản khác nhau.
+0222 FEFO (First Expired First Out) ưu tiên xuất lô hết hạn sớm nhất để hạn chế hao hụt hàng dễ hỏng. Tiêu chí này khác FIFO, vốn ưu tiên thứ tự nhập hàng; lô nhập trước không nhất thiết hết hạn trước.
+0223 GreenFarm theo dõi lượng vật lý còn lại và lượng đã giữ cho đơn. Với lô còn hạn, lượng khả dụng bằng lượng còn lại trừ lượng đã giữ. Khi xử lý đơn, hàng giữ chuyển thành hàng xuất; khi hủy, hệ thống giải phóng hoặc hoàn hàng theo trạng thái thực tế.
+0224 2.1.5 Vòng đời đơn hàng và thanh toán
+0225 Vòng đời đơn hàng mô tả trạng thái từ khi tiếp nhận đến khi hoàn tất hoặc hủy. Kiểm soát chuyển trạng thái ngăn những thao tác không phù hợp, chẳng hạn đánh dấu giao thành công khi chưa giao hoặc phân công người giao cho đơn chưa sẵn sàng.
+0226 GreenFarm quản lý các bước tiếp nhận, xử lý, sẵn sàng giao, đang giao, giao thành công và hoàn tất; đồng thời ghi nhận hủy hoặc giao thất bại. Lịch sử trạng thái cho phép tra cứu diễn biến. Các thay đổi tồn kho, coupon và thanh toán phải được thực hiện theo điều kiện của từng bước.
+0227 COD thu tiền khi giao hàng. Thanh toán trực tuyến chuyển người mua tới cổng và nhận callback; backend kiểm tra chữ ký, mã giao dịch và số tiền trước khi ghi nhận. GreenFarm tích hợp VNPAY với cấu hình mặc định sandbox để kiểm thử.
+0228 2.1.6 Chăm sóc khách hàng và chương trình tích điểm
+0229 Chăm sóc khách hàng bao gồm cung cấp thông tin trước mua, hỗ trợ theo dõi đơn, tiếp nhận phản hồi và xử lý yêu cầu sau mua. Đánh giá sản phẩm cần gắn với trải nghiệm mua hợp lệ để hạn chế phản hồi không phản ánh giao dịch thực tế.
+0230 Điểm thưởng có thể đổi thành giảm giá nên cần lịch sử cộng, trừ, hoàn và điều kiện áp dụng. GreenFarm kiểm soát xử lý lặp để một sự kiện xác nhận đơn hoặc đánh giá không cấp điểm nhiều lần.
+0231 2.2 Cơ sở lý thuyết về kiến trúc phần mềm
+0232 2.2.1 Mô hình client server
+0233 Mô hình client server phân chia ứng dụng thành bên cung cấp giao diện và bên xử lý yêu cầu. Trình duyệt đảm nhiệm tương tác; máy chủ kiểm tra dữ liệu, thực hiện nghiệp vụ và đọc ghi dữ liệu. Sự phân chia giúp giao diện và phần xử lý có thể phát triển, triển khai riêng [1].
+0234 GreenFarm sử dụng Next.js và React ở frontend, Spring Boot ở backend. Hai thành phần trao đổi qua API. MySQL được backend truy cập, không công khai trực tiếp để trình duyệt truy vấn. Các dịch vụ thanh toán, lưu ảnh và AI được kết nối theo trách nhiệm của từng thành phần.
+0235 Khi frontend và backend ở hai tên miền khác nhau, backend cần cho phép nguồn frontend thích hợp qua CORS. CORS là cơ chế kiểm soát truy cập của trình duyệt; không thay thế xác thực và phân quyền tại API.
+0236  [IMAGE]
+0237 Hình 2.2 Mô hình giao tiếp giữa các thành phần GreenFarm
+0238 2.2.2 Kết xuất giao diện và tương tác trong ứng dụng web
+0239 Ứng dụng web hiện đại có thể kết hợp nội dung kết xuất phía máy chủ với tương tác phía trình duyệt. Trong Next.js App Router, Server Components và Client Components có vai trò khác nhau; thành phần cần trạng thái tương tác, sự kiện hoặc API của trình duyệt được đặt ở phía client phù hợp [2].
+0240 GreenFarm kết hợp các cơ chế kết xuất của Next.js với component tương tác, thay vì chỉ có SPA thuần phía trình duyệt. Các thao tác liên quan tiền, quyền và kho luôn được kiểm tra tại backend.
+0241 2.2.3 Kiến trúc REST và giao tiếp HTTP
+0242 REST là phong cách kiến trúc cho hệ thống phân tán được Roy Fielding trình bày. Phân tách client server, yêu cầu tự chứa thông tin cần để xử lý và giao diện thống nhất là những nền tảng để tổ chức trao đổi tài nguyên trên Web [1].
+0243 Trong API theo hướng REST, tài nguyên được định danh bằng URI và phương thức HTTP diễn đạt thao tác. GreenFarm có các nhóm sản phẩm, giỏ, đơn và tài khoản. Dữ liệu chủ yếu ở dạng JSON; phản hồi kèm mã HTTP giúp giao diện phân biệt thành công, lỗi đầu vào, thiếu xác thực hoặc không đủ quyền.
+0244 Bảng 2.2 Phương thức HTTP và ví dụ trong GreenFarm
+0245 Phương thức
+0246 Ý nghĩa thường dùng
+0247 Ví dụ trong dự án
+0248 GET
+0249 Đọc tài nguyên
+0250 /api/orders
+0251 POST
+0252 Tạo tài nguyên hoặc thực hiện nghiệp vụ
+0253 /api/orders
+0254 PUT
+0255 Cập nhật theo hợp đồng API
+0256 /api/shipping-addresses/{id}
+0257 PATCH
+0258 Cập nhật một phần hoặc trạng thái
+0259 /api/admin/orders/{id}/status
+0260 DELETE
+0261 Xóa tài nguyên được phép xóa
+0262 /api/shipping-addresses/{id}
+0263 Kiểm tra JSON và kiểm tra nghiệp vụ là hai bước riêng. Yêu cầu đúng định dạng vẫn bị từ chối nếu sai quyền sở hữu hoặc thiếu hàng. Tạo đơn bằng POST cần cơ chế chống lặp theo nghiệp vụ.
+0264 2.2.4 Kiến trúc phân lớp
+0265 Backend GreenFarm tổ chức Controller tiếp nhận HTTP và chuyển dữ liệu tới Service; Service xử lý điều kiện nghiệp vụ và điều phối giao dịch; Repository đọc ghi qua JPA. Entity ánh xạ đối tượng tới bảng, còn DTO mô tả dữ liệu đầu vào và đầu ra API.
+0266 Khi tạo đơn, Controller nhận lựa chọn; Service kiểm tra địa chỉ, hàng, kho và ưu đãi rồi phối hợp Repository lưu dữ liệu. Quy tắc chung được tập trung ở service để hạn chế sai lệch giữa các luồng mua hàng.
+0267 2.2.5 Quản lý trạng thái phía client
+0268 Trạng thái client gồm giao diện, biểu mẫu, phiên và dữ liệu máy chủ. Trạng thái giao diện có tab hoặc hộp thoại đang mở; biểu mẫu có giá trị đang nhập. Sản phẩm, giỏ và đơn thuộc trạng thái máy chủ vì có thể được thay đổi bởi người khác hoặc tiến trình backend.
+0269 TanStack Query hỗ trợ lấy, lưu đệm và đồng bộ dữ liệu máy chủ. Sau một thay đổi thành công, ứng dụng có thể làm mất hiệu lực truy vấn liên quan để lấy lại dữ liệu [3]. GreenFarm kết hợp thư viện này với Zustand cho trạng thái dùng chung, React Hook Form và Zod cho biểu mẫu.
+0270 2.3 Cơ sở lý thuyết về dữ liệu và bảo mật
+0271 2.3.1 Cơ sở dữ liệu quan hệ
+0272 Cơ sở dữ liệu quan hệ tổ chức dữ liệu thành bảng, mỗi dòng là một bản ghi và mỗi cột mô tả thuộc tính. Khóa chính xác định bản ghi, khóa ngoại liên kết bảng, còn ràng buộc duy nhất ngăn trùng lặp ở những trường cần bảo đảm tính duy nhất.
+0273 GreenFarm có nhiều quan hệ rõ ràng: một người dùng có nhiều địa chỉ và đơn; một đơn có nhiều dòng sản phẩm; một sản phẩm có nhiều ảnh và lô nhập; một vai trò có nhiều quyền. Mô hình quan hệ phù hợp để biểu diễn liên kết và truy vấn tổng hợp phục vụ quản trị.
+0274 MySQL lưu dữ liệu nghiệp vụ. Với bảng InnoDB, giao dịch và khóa hỗ trợ xử lý đồng thời [4]. Chỉ mục được xây dựng theo nhu cầu tra cứu như lọc trạng thái hoặc tìm đơn theo người dùng; việc thêm chỉ mục cũng phát sinh chi phí ghi và dung lượng.
+0275 2.3.2 Giao dịch và tính nhất quán
+0276 Giao dịch là tập hợp thao tác dữ liệu được xử lý như một đơn vị công việc. ACID gồm tính nguyên tử, nhất quán, cô lập và bền vững. Tính nguyên tử yêu cầu các bước liên quan cùng xác nhận hoặc hủy khi có lỗi; tính cô lập hỗ trợ kiểm soát tác động giữa các thao tác đồng thời [4].
+0277 Khi tạo đơn, hệ thống phải ghi đơn hàng, các dòng sản phẩm, phân bổ kho, thông tin thanh toán và lượt dùng ưu đãi. Nếu lưu được đơn nhưng không giữ được hàng, dữ liệu không phản ánh đúng cam kết bán. Spring cung cấp quản lý giao dịch khai báo để nhóm các thao tác theo ranh giới nghiệp vụ [5].
+0278 Khóa dữ liệu điều phối truy cập đồng thời. Hai khách cùng mua số hàng cuối không thể chỉ đọc tồn độc lập rồi cùng ghi giảm. GreenFarm kiểm tra và điều phối tồn trong giao dịch để hạn chế bán vượt số lượng khả dụng. Tính đúng đắn còn phụ thuộc cách đặt ranh giới giao dịch và truy cập dữ liệu.
+0279 Giao dịch database không tự bao phủ dịch vụ ngoài. Email thất bại cần gửi lại riêng; rollback MySQL không tự hủy tác động đã phát sinh tại cổng thanh toán.
+0280 2.3.3 Bản chụp dữ liệu và xử lý lặp
+0281 Bản chụp dữ liệu, thường gọi là snapshot, lưu giá trị tại thời điểm phát sinh nghiệp vụ. Với đơn hàng, tên sản phẩm, đơn vị, đơn giá và thông tin người nhận cần được bảo toàn để thay đổi catalog hoặc địa chỉ sau này không làm đổi nội dung đơn cũ.
+0282 Idempotency bảo đảm xử lý lặp không tạo tác động nghiệp vụ bổ sung. GreenFarm dùng khóa checkout cho khách vãng lai và kiểm soát callback để hạn chế tạo đơn, trừ kho hoặc ghi nhận thanh toán hai lần.
+0283 2.3.4 Xác thực bằng JWT và quản lý phiên
+0284 Xác thực xác định danh tính người gửi yêu cầu. JWT biểu diễn tập claim theo RFC 7519; dạng có chữ ký thường gồm header, payload và signature. Chữ ký hỗ trợ phát hiện sửa đổi; payload được mã hóa biểu diễn không có nghĩa đã được mã hóa bảo mật [6].
+0285 Backend kiểm tra mật khẩu, trạng thái tài khoản và cổng đăng nhập, rồi cấp access token cùng refresh token. Các yêu cầu được bảo vệ gửi access token trong header Authorization dạng Bearer để backend xác minh.
+0286 Access token có thời hạn; refresh token phục vụ làm mới phiên. GreenFarm xoay refresh token và thu hồi phiên khi đăng xuất hoặc đổi mật khẩu, kết hợp kiểm tra trạng thái tài khoản.
+0287  [IMAGE]
+0288 Hình 2.3 Luồng xác thực và kiểm tra quyền ở mức khái quát
+0289 2.3.5 Phân quyền theo vai trò và quyền sở hữu
+0290 Phân quyền theo vai trò, hay RBAC, gắn nhóm trách nhiệm với tập quyền. GreenFarm có customer, staff, delivery_staff và admin. Khách chưa đăng nhập dùng các chức năng công khai trong phạm vi phiên khách, không được coi là có quyền của tài khoản khách hàng.
+0291 Bảng 2.3 Vai trò và phạm vi trách nhiệm khái quát
+0292 Vai trò
+0293 Trách nhiệm
+0294 Giới hạn cần kiểm tra
+0295 Khách vãng lai
+0296 Xem hàng, dùng giỏ khách, đặt và tra cứu đơn khách
+0297 Phiên khách và thông tin xác minh
+0298 customer
+0299 Mua hàng, quản lý hồ sơ, địa chỉ, đơn, đánh giá, điểm
+0300 Dữ liệu thuộc tài khoản
+0301 staff
+0302 Xử lý đơn, liên hệ, thao tác kho được cấp
+0303 Quyền và điều kiện nghiệp vụ
+0304 delivery_staff
+0305 Nhận và cập nhật giao nội bộ
+0306 Đơn được phân công
+0307 admin
+0308 Quản lý người dùng, hàng hóa, kho, vận hành
+0309 Quyền từng API và lịch sử thay đổi
+0310 Quyền sở hữu bổ sung cho vai trò. Hai khách hàng cùng vai trò không được xem đơn của nhau. Người giao chỉ được nhận và cập nhật đơn phân công cho mình. Phân quyền phải kết hợp danh tính, nhóm quyền và quan hệ giữa tài khoản với dữ liệu.
+0311 2.3.6 Bảo vệ dữ liệu và thông tin nhạy cảm
+0312 Dữ liệu nhạy cảm gồm mật khẩu, token, thông tin nhận hàng, khóa dịch vụ và giao dịch. Mật khẩu cần lưu dạng băm một chiều thích hợp để đối chiếu, thay vì lưu nguyên văn hoặc thiết kế chức năng giải mã. Spring Security cung cấp PasswordEncoder; GreenFarm cấu hình BCrypt cho mục đích này [7].
+0313 Khóa JWT, thông tin MySQL, bí mật thanh toán và khóa Gemini được tách khỏi mã nguồn bằng biến môi trường. Cấu hình đưa vào JavaScript phía trình duyệt phải được xem là công khai; chỉ các giá trị như địa chỉ API mới phù hợp để công bố ở frontend.
+0314 Bảo vệ dữ liệu còn gồm giới hạn đăng nhập sai, kiểm tra đầu vào, quyền sở hữu, kiểm soát tệp tải và không trả dấu vết lỗi nội bộ. Khi triển khai Internet cần HTTPS. Lưu token trong trình duyệt cũng đặt ra yêu cầu hạn chế XSS; có token không tự làm ứng dụng an toàn.
+0315 2.3.7 Quản lý phiên bản cấu trúc dữ liệu
+0316 GreenFarm dùng migration SQL có phiên bản do Flyway quản lý. Database mới khởi tạo từ schema nền rồi áp dụng thay đổi theo thứ tự. Database tồn tại có thể baseline phù hợp để không tạo lại bảng cũ. Migration đã chạy cần giữ ổn định; thay đổi tiếp theo được viết thành phiên bản mới.
+0317 2.4 Cơ sở lý thuyết về trí tuệ nhân tạo trong tư vấn mua hàng
+0318 2.4.1 Trí tuệ nhân tạo tạo sinh và mô hình ngôn ngữ
+0319 Trí tuệ nhân tạo tạo sinh tạo nội dung từ đầu vào. Với trợ lý văn bản, mô hình ngôn ngữ tiếp nhận câu hỏi cùng ngữ cảnh và sinh phản hồi theo yêu cầu. Gemini API cung cấp khả năng sinh văn bản, được GreenFarm sử dụng cho hội thoại tư vấn [8].
+0320 Diễn đạt tự nhiên phù hợp với hỏi loại rau, giá hoặc chính sách mua hàng. Tuy nhiên, đầu ra mô hình không tự có quyền xác nhận giao dịch hay thay đổi dữ liệu. AI trong GreenFarm hỗ trợ tư vấn; đặt hàng, tính tiền và kiểm tra quyền vẫn do mã chương trình xử lý.
+0321 Đề tài tích hợp mô hình có sẵn qua API, tập trung vào điều phối câu hỏi, lựa chọn ngữ cảnh và kiểm soát phản hồi; không tự huấn luyện mô hình ngôn ngữ.
+0322 2.4.2 Prompt và ngữ cảnh nghiệp vụ
+0323 Prompt là hướng dẫn gửi tới mô hình để xác định nhiệm vụ và cách trả lời. Với trợ lý mua sắm, prompt cần xác định vai trò, phạm vi tư vấn, dữ liệu được dùng và cách phản hồi khi thiếu thông tin.
+0324 Ngữ cảnh phải được tạo từ dữ liệu đáng tin cậy. Nếu chỉ gửi câu hỏi mà không có catalog, mô hình có thể trả thông tin không khớp hàng hóa. GreenFarm tạo ngữ cảnh ở backend từ sản phẩm công khai và chính sách; frontend không tự khai báo giá hay tồn kho làm căn cứ tư vấn.
+0325 2.4.3 Tư vấn dựa trên dữ liệu công khai
+0326 Phạm vi dữ liệu đưa vào mô hình được giới hạn ở thông tin được phép hiển thị công khai. Với GreenFarm, đó là sản phẩm đang hiển thị, giá, tồn kho và chính sách. Tài khoản, đơn riêng, doanh thu, nhân sự và cấu hình nội bộ không thuộc phạm vi tư vấn.
+0327 Lịch sử hội thoại giúp hiểu câu hỏi tiếp nối nhưng cần giới hạn và tách theo chủ thể. GreenFarm phân biệt lịch sử tài khoản với phiên khách. Backend lưu giá trị băm token phiên chat khách để hạn chế lưu token thô trong database.
+0328  [IMAGE]
+0329 Hình 2.4 Luồng cung cấp ngữ cảnh và phản hồi của trợ lý GreenFarm
+0330 2.4.4 Bảo vệ dữ liệu khi tích hợp AI
+0331 Câu hỏi có thể chứa email, số điện thoại hoặc thông tin thanh toán. Trước khi lưu và gửi AI, hệ thống cần giảm dữ liệu không cần thiết. GreenFarm che một số mẫu thông tin cá nhân trong hội thoại và lọc lại lịch sử khi tạo ngữ cảnh.
+0332 Yêu cầu tiết lộ cấu hình hoặc dữ liệu cá nhân phải bị từ chối. Lọc nội dung và hướng dẫn mô hình giúp giảm rủi ro prompt injection nhưng không bảo đảm loại bỏ mọi cách khai thác.
+0333 Khóa AI chỉ đặt ở backend. Phản hồi được kiểm soát khi hiển thị; thẻ sản phẩm được đối chiếu catalog, không mặc nhiên tin mọi nội dung mô hình tạo ra.
+0334 2.4.5 Hạn chế và cơ chế dự phòng
+0335 Chất lượng phản hồi có thể thay đổi theo cách hỏi, ngữ cảnh và phiên bản mô hình. Mô hình có thể suy diễn sai hoặc tạo thông tin thiếu căn cứ. API ngoài có thể lỗi, chậm hoặc không sẵn sàng, ảnh hưởng trải nghiệm tư vấn.
+0336 GreenFarm trả lời dự phòng bằng catalog và chính sách khi chưa có khóa Gemini hoặc dịch vụ lỗi. Cách này duy trì hỗ trợ cơ bản, nhưng không bảo đảm linh hoạt tương đương mô hình ngôn ngữ.
+0337 AI chỉ hỗ trợ tư vấn, không quyết định tiền, quyền hay trạng thái giao dịch. Độ chính xác cần được đánh giá bằng bộ câu hỏi và tiêu chí cụ thể.
+0338 2.5 Các công nghệ sử dụng
+0339 2.5.1 Tổng quan công nghệ
+0340 Các công nghệ theo cấu hình GreenFarm local được tổng hợp trong Bảng 2.4. Phiên bản là khai báo trong dự án; những phụ thuộc theo dải được quản lý thêm bằng tệp lock.
+0341 Bảng 2.4 Các công nghệ chính sử dụng trong GreenFarm
+0342 Nhóm
+0343 Công nghệ và phiên bản khai báo
+0344 Vai trò
+0345 Giao diện
+0346 Next.js 16.3.3, React 19.2.4
+0347 Trang, điều hướng, component
+0348 Ngôn ngữ frontend
+0349 TypeScript 5.9.3
+0350 Kiểm tra kiểu dữ liệu
+0351 Định dạng giao diện
+0352 Tailwind CSS 4.3.3
+0353 Giao diện responsive
+0354 Dữ liệu frontend
+0355 TanStack Query 5.102.3, Axios 1.19.0
+0356 Truy cập và đồng bộ API
+0357 Trạng thái, biểu mẫu
+0358 Zustand 5.0.15, React Hook Form 7.86.0, Zod 4.4.3
+0359 Trạng thái và kiểm tra đầu vào
+0360 Backend
+0361 Java 21, Spring Boot 4.1.0
+0362 API và nghiệp vụ
+0363 Bảo mật
+0364 Spring Security, JJWT 0.12.6, BCrypt
+0365 Xác thực, kiểm tra quyền
+0366 Dữ liệu
+0367 MySQL 8.0.44 trong Compose, Spring Data JPA
+0368 Lưu trữ và truy cập dữ liệu
+0369 Migration
+0370 Flyway, SQL có phiên bản
+0371 Quản lý thay đổi schema
+0372 Hình ảnh
+0373 Cloudinary SDK 2.4.0 hoặc thư mục upload
+0374 Ảnh sản phẩm, danh mục, avatar
+0375 Dịch vụ nghiệp vụ
+0376 VNPAY, GHN, SMTP
+0377 Thanh toán, giao nhận, email
+0378 Trợ lý tư vấn
+0379 Gemini API
+0380 Phản hồi theo dữ liệu công khai
+0381 Kiểm thử, hợp đồng
+0382 Spring Boot Test, Testcontainers 1.20.6, OpenAPI
+0383 Kiểm thử và mô tả API
+0384 Môi trường local
+0385 Docker, Docker Compose, Node.js
+0386 Chạy backend, MySQL và frontend local
+0387 2.5.2 Công nghệ frontend
+0388 Next.js tổ chức trang, layout và điều hướng trên nền React. GreenFarm dùng App Router, chia các khu vực khách hàng, quản trị, nhân viên và giao hàng theo tuyến đường. React hỗ trợ component tái sử dụng; TypeScript kiểm tra kiểu dữ liệu.
+0389 Tailwind CSS định dạng giao diện responsive; Axios và TanStack Query truy cập, đồng bộ API; Zustand quản lý trạng thái chung. React Hook Form và Zod hỗ trợ biểu mẫu. Kiểm tra phía client cải thiện trải nghiệm, không thay thế xác minh tại backend.
+0390 2.5.3 Công nghệ backend
+0391 Java 21 và Spring Boot 4.1.0 xây dựng backend với Web MVC, validation, JPA, bảo mật và email. Controller, Service, Repository tách trách nhiệm; nghiệp vụ tạo đơn và phân bổ kho được điều phối tại service.
+0392 Spring Security kết hợp bộ lọc JWT với kiểm tra quyền. Spring Data JPA ánh xạ và truy cập dữ liệu; springdoc cung cấp hợp đồng OpenAPI cùng Swagger. Lombok giảm mã lặp trong lớp Java.
+0393 2.5.4 Công nghệ dữ liệu và lưu trữ
+0394 MySQL lưu dữ liệu nghiệp vụ; Flyway quản lý migration và JPA hỗ trợ truy cập. Ràng buộc SQL bảo vệ toàn vẹn dữ liệu.
+0395 Ảnh được lưu trên Cloudinary khi có cấu hình hoặc trong thư mục upload local; database giữ đường dẫn. Docker Compose có volume cho MySQL và upload để dữ liệu tồn tại khi tạo lại container. Volume vẫn cần sao lưu độc lập.
+0396 2.5.5 Công nghệ tích hợp dịch vụ ngoài
+0397 VNPAY hỗ trợ thanh toán trực tuyến, backend xác minh chữ ký callback; sandbox phục vụ kiểm thử. GHN hỗ trợ giao nhận bên ngoài, tách với luồng phân công nhân viên giao nội bộ.
+0398 SMTP gửi hóa đơn và hỗ trợ retry; Gemini phục vụ tư vấn, Cloudinary lưu ảnh. Thông tin xác thực đặt tại backend, các chức năng hoạt động theo cấu hình dịch vụ thực tế.
+0399 2.5.6 Công nghệ kiểm thử và công cụ phát triển
+0400 Spring Boot Test và Testcontainers hỗ trợ kiểm thử backend, gồm những tình huống cần MySQL thật. Frontend dùng ESLint và build Next.js để kiểm tra mã và cấu hình; các bước này không thay thế kiểm thử chức năng đầu cuối.
+0401 Git quản lý mã nguồn, npm quản lý frontend và Maven build backend. Các ca kiểm thử và kết quả thực tế được trình bày tại chương 5.
+0402 2.5.7 Công nghệ đóng gói và môi trường local
+0403 Docker đóng gói ứng dụng cùng môi trường chạy trong image và thực thi bằng container [9]. Dockerfile GreenFarm có nhiều giai đoạn: Maven xây dựng ứng dụng, JRE chạy JAR. Compose tổ chức backend, MySQL và volume cho local.
+0404 Trong môi trường local, frontend chạy bằng Node.js tại cổng mặc định 3000; backend cung cấp API tại cổng 8080. MySQL trong mạng Docker dùng cổng 3306 và được ánh xạ ra cổng 3307 của máy host theo cấu hình mặc định. Địa chỉ và cổng có thể được thay đổi qua cấu hình dự án.
+0405 Frontend mặc định gọi http://localhost:8080/api để lấy dữ liệu backend và MySQL local. VNPAY, GHN, SMTP, Cloudinary và Gemini hoạt động theo cấu hình dịch vụ thực tế.
+0406 Những cơ sở trong chương xác lập cách xử lý giao dịch, tổ chức dữ liệu, phân quyền và tích hợp dịch vụ. Chương tiếp theo cụ thể hóa thành yêu cầu, tác nhân, use case, thiết kế dữ liệu, API và giao diện.
+0407 
+0408 
+0409 
+0410 
+0411 
+0412 
+0413 
+0414 
+0415 
+0416 
+0417 
+0418 
+0419 
+0420 
+0421 
+0422 
+0423 CHƯƠNG 3 PHÂN TÍCH THIẾT KẾ HỆ THỐNG
+0424 Chương này xác định yêu cầu và thiết kế hệ thống kinh doanh nông sản trực tuyến GreenFarm. Nội dung được tổ chức từ phạm vi, tác nhân và quy tắc nghiệp vụ đến use case, kiến trúc, cơ sở dữ liệu, API và giao diện. Thiết kế tập trung vào tính nhất quán giữa đơn hàng, thanh toán và tồn kho; đồng thời hỗ trợ khách vãng lai, khách hàng có tài khoản và các bộ phận vận hành.
+0425 3.1 Phạm vi và tác nhân của hệ thống
+0426 3.1.1 Phạm vi hệ thống
+0427 GreenFarm phục vụ hoạt động bán hàng của một đơn vị kinh doanh nông sản. Khách có thể tìm sản phẩm, đặt hàng và theo dõi đơn; bộ phận vận hành quản lý hàng hóa, kho, giao nhận và chăm sóc khách hàng. Hệ thống không tổ chức gian hàng cho nhiều nhà bán độc lập.
+0428 Bảng 3.1. Phạm vi của hệ thống GreenFarm
+0429 Khía cạnh
+0430 Nội dung trong phạm vi
+0431 Giới hạn
+0432 Mua sắm
+0433 Danh mục, tìm kiếm, bộ lọc, chi tiết, nguồn gốc, chứng nhận và bảo quản; giỏ hàng, yêu thích
+0434 Không có sàn nhiều nhà bán hoặc đấu giá
+0435 Tài khoản
+0436 Đăng ký, đăng nhập theo vai trò, hồ sơ, avatar, đổi và khôi phục mật khẩu
+0437 Chưa có đăng nhập Google hoặc quy trình xác minh email
+0438 Đơn hàng
+0439 Địa chỉ, xem trước tiền, đặt hàng tài khoản/khách, hóa đơn, lịch sử, hủy và yêu cầu hoàn tiền
+0440 Khách vãng lai không có đầy đủ quyền lợi tài khoản
+0441 Thanh toán
+0442 COD, VNPAY, xác minh callback, hết hạn và hoàn tiền
+0443 VNPAY sử dụng cấu hình sandbox của đề tài
+0444 Kho và nguồn cung
+0445 Nhà cung cấp, nhập lô, hạn dùng, giữ hàng, xuất FEFO, điều chỉnh và lịch sử
+0446 Không có quản lý nhiều kho hoặc kế toán giá vốn đầy đủ
+0447 Giao nhận
+0448 Phân công giao nội bộ; báo phí, vận đơn, sự kiện và đối soát COD GHN
+0449 GHN staging; một kiện ước tính và chỉ hàng đủ điều kiện
+0450 Khuyến mại
+0451 Coupon đơn/sản phẩm/danh mục, miễn phí vận chuyển, điểm thưởng
+0452 Không có ví tiền hoặc quy đổi điểm thành tiền mặt
+0453 Hỗ trợ và quản trị
+0454 Đánh giá, liên hệ, thông báo SSE, báo cáo/CSV và chatbot Gemini
+0455 Chatbot chỉ tư vấn dữ liệu công khai, không thao tác giao dịch
+0456 Triển khai
+0457 Frontend trên Vercel; backend và MySQL trên Railway; ảnh trên Cloudinary
+0458 Mô hình triển khai đích của báo cáo; không đặt ra số liệu SLA chưa đo
+0459 3.1.2 Các tác nhân của hệ thống
+0460 Các tác nhân nghiệp vụ gồm năm nhóm người dùng. Dịch vụ ngoài đóng vai trò tác nhân hỗ trợ; MySQL là thành phần lưu trữ bên trong kiến trúc, không phải người dùng của use case.
+0461 Bảng 3.2. Các tác nhân của hệ thống
+0462 Mã
+0463 Tác nhân
+0464 Vai trò và phạm vi truy cập
+0465 ACT-01
+0466 Khách vãng lai
+0467 Xem nội dung công khai, giỏ theo phiên, đặt COD/VNPAY, tra cứu đơn bằng thông tin xác minh, gửi liên hệ và chat
+0468 ACT-02
+0469 Khách hàng
+0470 Vai trò customer; sử dụng mua sắm, quản lý dữ liệu cá nhân, đánh giá, điểm và yêu cầu hoàn tiền
+0471 ACT-03
+0472 Nhân viên
+0473 Vai trò staff; xử lý đơn, phân công giao nội bộ, sản phẩm theo quyền, liên hệ và điều chỉnh kho được phép
+0474 ACT-04
+0475 Nhân viên giao hàng
+0476 Vai trò delivery_staff; chỉ nhận và cập nhật đơn nội bộ được phân công
+0477 ACT-05
+0478 Quản trị viên
+0479 Vai trò admin; quản lý tài khoản, catalog, coupon, nguồn cung, kho, đơn, vận đơn, hoàn tiền và báo cáo
+0480 ACT-06
+0481 VNPAY
+0482 Tiếp nhận thanh toán, gửi Return/IPN và xử lý yêu cầu hoàn tiền có chữ ký
+0483 ACT-07
+0484 GHN
+0485 Báo phí, tạo/tra cứu/hủy/in vận đơn; gửi sự kiện giao hàng và chuyển tiền COD
+0486 ACT-08
+0487 Dịch vụ hỗ trợ
+0488 SMTP gửi email; Cloudinary lưu ảnh; Gemini cung cấp phản hồi tư vấn
+0489 3.1.3 Sơ đồ ngữ cảnh
+0490 Hình ngữ cảnh thể hiện GreenFarm là đầu mối xử lý nghiệp vụ. Trình duyệt gọi API của hệ thống; khóa VNPAY, GHN, SMTP, Cloudinary và Gemini được sử dụng tại backend.
+0491  [IMAGE]
+0492 Hình 3.1. Sơ đồ ngữ cảnh hệ thống GreenFarm
+0493 3.2 Phân tích yêu cầu hệ thống
+0494 3.2.1 Yêu cầu chức năng
+0495 Các yêu cầu được nhóm theo mục tiêu sử dụng. Mức ưu tiên Cao dành cho chức năng hình thành giao dịch và bảo vệ dữ liệu; mức Trung bình dành cho chức năng hỗ trợ trải nghiệm và quản trị.
+0496 Bảng 3.3. Yêu cầu chức năng của GreenFarm
+0497 Mã
+0498 Yêu cầu
+0499 Tác nhân
+0500 Xử lý và kết quả chính
+0501 Ưu tiên
+0502 FR-01
+0503 Tài khoản và phiên
+0504 Khách, mọi vai trò
+0505 Đăng ký customer; đăng nhập đúng cổng; refresh xoay vòng; đăng xuất thu hồi phiên
+0506 Cao
+0507 FR-02
+0508 Hồ sơ và mật khẩu
+0509 Người đã đăng nhập
+0510 Cập nhật hồ sơ/ảnh; đổi mật khẩu; khôi phục qua email bằng token dùng một lần
+0511 Cao
+0512 FR-03
+0513 Catalog
+0514 Mọi khách
+0515 Tìm/lọc/phân trang; xem danh mục, ảnh, giá, đơn vị, nguồn gốc, chứng nhận và bảo quản
+0516 Cao
+0517 FR-04
+0518 Giỏ và yêu thích
+0519 Khách, khách hàng
+0520 Giỏ tài khoản hoặc phiên khách; kiểm tra số lượng/tồn; yêu thích dành cho customer
+0521 Cao
+0522 FR-05
+0523 Gộp giỏ khách
+0524 Khách hàng
+0525 Gộp sau đăng nhập; khóa và kiểm tra cả giỏ; không cộng lặp cùng phiên
+0526 Cao
+0527 FR-06
+0528 Địa chỉ và báo phí
+0529 Khách, khách hàng
+0530 Địa chỉ mặc định; chọn giao nội bộ/GHN; kiểm tra tuyến và điều kiện vận chuyển
+0531 Cao
+0532 FR-07
+0533 Checkout và đặt hàng
+0534 Khách, khách hàng
+0535 Tính tiền tại server; giữ kho/coupon; lưu đơn, dòng hàng, thanh toán và lịch sử
+0536 Cao
+0537 FR-08
+0538 Thanh toán
+0539 Khách, khách hàng, VNPAY
+0540 COD hoặc URL VNPAY; xác minh chữ ký/mã/số tiền; xử lý lặp và hết hạn
+0541 Cao
+0542 FR-09
+0543 Theo dõi và hóa đơn
+0544 Khách, khách hàng
+0545 Xem đơn đã xác thực; trạng thái, lịch sử, vận đơn; xem/in hóa đơn và gửi email
+0546 Cao
+0547 FR-10
+0548 Hủy và hoàn tiền
+0549 Khách hàng, admin
+0550 Hủy đơn chờ chưa trả tiền; gửi/duyệt yêu cầu; hoàn COD hoặc qua VNPAY
+0551 Cao
+0552 FR-11
+0553 Vận hành đơn
+0554 Staff, admin
+0555 Xác nhận, chuẩn bị, sẵn sàng giao, giao lại; kiểm tra chuyển trạng thái
+0556 Cao
+0557 FR-12
+0558 Giao hàng nội bộ
+0559 Staff, admin, giao hàng
+0560 Phân công người đang hoạt động; nhận đơn; giao thành công/thất bại và ghi lý do
+0561 Cao
+0562 FR-13
+0563 Vận đơn GHN
+0564 Admin, GHN
+0565 Tạo, đồng bộ, hủy, in; nhận webhook; đối soát COD; chặn sự kiện cũ/lặp
+0566 Cao
+0567 FR-14
+0568 Catalog quản trị
+0569 Admin, staff theo quyền
+0570 Quản lý danh mục/sản phẩm/ảnh; trạng thái bán, xuất xứ và thông số gói hàng
+0571 Cao
+0572 FR-15
+0573 Nguồn cung và nhập kho
+0574 Admin
+0575 Quản lý nhà cung cấp; nhập lô có hạn dùng, giá nhập và người thực hiện
+0576 Cao
+0577 FR-16
+0578 Vận hành kho
+0579 Admin, staff
+0580 Xem tồn/lô; FEFO; điều chỉnh, hư hỏng, hết hạn, trả hàng và lịch sử
+0581 Cao
+0582 FR-17
+0583 Coupon và miễn phí giao
+0584 Admin, người mua
+0585 Thời hạn, phạm vi, lượt dùng, mức tối thiểu/tối đa; giữ/dùng/trả lượt theo đơn
+0586 Cao
+0587 FR-18
+0588 Điểm GreenFarm Rewards
+0589 Khách hàng
+0590 Xem số dư/lịch sử; nhận điểm đơn/đánh giá; dùng điểm và hoàn/điều chỉnh theo giao dịch
+0591 Trung bình
+0592 FR-19
+0593 Đánh giá sản phẩm
+0594 Khách hàng
+0595 Chỉ sản phẩm đã nhận; 1–5 sao; một đánh giá mỗi tài khoản/sản phẩm, có thể sửa
+0596 Trung bình
+0597 FR-20
+0598 Liên hệ và thông báo
+0599 Mọi khách, vận hành
+0600 Gửi/phản hồi/đóng liên hệ; thông báo riêng, số chưa đọc và SSE
+0601 Trung bình
+0602 FR-21
+0603 Tư vấn AI
+0604 Mọi khách, Gemini
+0605 Hội thoại theo tài khoản/phiên; catalog công khai; che dữ liệu; có trả lời dự phòng
+0606 Trung bình
+0607 FR-22
+0608 Quản trị người dùng
+0609 Admin
+0610 Tìm/lọc, đổi vai trò/trạng thái; xem quyền; bảo vệ tài khoản admin đang thao tác
+0611 Cao
+0612 FR-23
+0613 Báo cáo kinh doanh
+0614 Admin
+0615 Doanh thu, đơn, khách mới, hàng bán chạy, tồn thấp, coupon; lọc ngày và xuất CSV
+0616 Trung bình
+0617 3.2.2 Yêu cầu phi chức năng
+0618 Các tiêu chí dưới đây là yêu cầu thiết kế và kiểm chứng, không được dùng thay cho kết quả đo hiệu năng hoặc nghiệm thu triển khai.
+0619 Bảng 3.4. Yêu cầu phi chức năng
+0620 Mã
+0621 Nhóm
+0622 Yêu cầu và tiêu chí kiểm chứng
+0623 Ưu tiên
+0624 NFR-01
+0625 Xác thực
+0626 JWT hợp lệ, trạng thái tài khoản và phiên bản thông tin xác thực được kiểm tra; thiếu/sai token trả 401
+0627 Cao
+0628 NFR-02
+0629 Phân quyền
+0630 Kiểm tra role/permission tại backend; kiểm tra chủ sở hữu đơn, địa chỉ, giỏ và thông báo; trái quyền bị từ chối
+0631 Cao
+0632 NFR-03
+0633 Bảo vệ bí mật
+0634 BCrypt cho mật khẩu; hash token nhạy cảm; khóa dịch vụ chỉ ở backend; không trả bí mật trong lỗi
+0635 Cao
+0636 NFR-04
+0637 Toàn vẹn giao dịch
+0638 Đặt/hủy đơn đồng bộ kho, coupon, điểm và payment bằng transaction; lỗi giữa chừng phải rollback
+0639 Cao
+0640 NFR-05
+0641 Đồng thời và chống lặp
+0642 Khóa tài nguyên quan trọng, unique nghiệp vụ, khóa checkout khách và callback idempotent
+0643 Cao
+0644 NFR-06
+0645 Tính đúng tiền
+0646 Tính bằng BigDecimal tại backend; kiểm tra tiền VNPAY; không dùng tổng tiền client làm nguồn quyết định
+0647 Cao
+0648 NFR-07
+0649 Khả năng phục hồi
+0650 Email có retry; AI có fallback; thông báo được lưu để tải lại khi SSE gián đoạn
+0651 Trung bình
+0652 NFR-08
+0653 Hiệu năng
+0654 Phân trang danh sách, chỉ mục tìm kiếm/quan hệ, cache dữ liệu frontend; đo tải trước khi kết luận tốc độ
+0655 Trung bình
+0656 NFR-09
+0657 Giao diện
+0658 Responsive; có loading, rỗng, lỗi và phản hồi thao tác; không khóa luồng khi thiếu cấu hình dịch vụ tùy chọn
+0659 Trung bình
+0660 NFR-10
+0661 Bảo trì
+0662 Controller–Service–Repository, DTO/validation, lỗi chuẩn hóa và Flyway cho thay đổi schema
+0663 Trung bình
+0664 NFR-11
+0665 Vận hành
+0666 HTTPS, biến môi trường, log và health endpoint; dữ liệu MySQL dùng lưu trữ bền vững; quy trình sao lưu/khôi phục
+0667 Cao
+0668 NFR-12
+0669 Giới hạn AI
+0670 Không truy xuất dữ liệu cá nhân hoặc thực hiện đặt hàng/thanh toán; phản hồi sản phẩm đối chiếu catalog
+0671 Cao
+0672 3.2.3 Quy tắc nghiệp vụ
+0673 Bảng 3.5. Các quy tắc nghiệp vụ trọng tâm
+0674 Mã
+0675 Quy tắc
+0676 BR-01
+0677 Tài khoản đăng ký nhận role customer. Sai mật khẩu 5 lần liên tiếp khóa tạm 15 phút theo mặc định; đăng nhập khác cổng vai trò bị từ chối.
+0678 BR-02
+0679 Refresh token mặc định 30 ngày và xoay vòng. Token khôi phục mật khẩu hết hạn sau 30 phút, dùng một lần; đổi/đặt lại mật khẩu làm mất hiệu lực thông tin xác thực cũ.
+0680 BR-03
+0681 Giá và trạng thái bán được đọc lại khi checkout. Sản phẩm ẩn không được phục vụ qua catalog công khai; không sửa trực tiếp tồn bằng API sản phẩm.
+0682 BR-04
+0683 Tồn khả dụng của một sản phẩm bằng tổng remaining_quantity − reserved_quantity của lô chưa hết hạn. Ngày hết hạn bằng ngày hiện tại vẫn hợp lệ; lô cũ chưa biết hạn được xử lý riêng.
+0684 BR-05
+0685 Đặt hàng giữ lô theo FEFO; chuyển processing mới xuất kho. Nếu lô giữ đã hết hạn thì phân bổ lại; hủy giải phóng/hoàn đúng lô một lần.
+0686 BR-06
+0687 Tồn thấp là 1–10 đơn vị khả dụng. Cảnh báo gần hạn mặc định 3 ngày; tác vụ định kỳ đồng bộ tồn khi lô hết hạn. Điều chỉnh không được làm âm tồn hoặc xâm phạm phần đang giữ.
+0688 BR-07
+0689 Mỗi đơn dùng tối đa một coupon ORDER_DISCOUNT và một FREESHIP, có thể kết hợp điểm. Phạm vi ALL/CATEGORY/PRODUCT và hạn mức được kiểm tra lại khi tạo đơn.
+0690 BR-08
+0691 Tiền thanh toán = tạm tính − giảm hàng − giảm điểm + phí giao − giảm phí giao. Các khoản giảm được giới hạn theo điều kiện để không tạo tổng tiền âm.
+0692 BR-09
+0693 Mỗi 10.000 đồng giá trị đơn hợp lệ nhận 1 điểm; 1 điểm đổi 100 đồng. Mức đổi tối đa 50% tạm tính sau coupon hàng hóa, chưa cộng phí giao; điểm đánh giá không được cộng lặp.
+0694 BR-10
+0695 VNPAY chờ thanh toán tối đa 15 phút; chỉ chấp nhận kết quả khớp chữ ký, mã tham chiếu và số tiền. Đơn trực tuyến chưa thanh toán không được xác nhận xử lý.
+0696 BR-11
+0697 Giao nội bộ chỉ dành cho nhân viên đang hoạt động được phân công; phải nhận đơn trước khi đi giao. Giao thất bại cần lý do và có thể chuẩn bị giao lại.
+0698 BR-12
+0699 GHN chỉ áp dụng khi toàn bộ giỏ đủ điều kiện; không tự gán khả năng vận chuyển cho hàng tươi/sống/đông lạnh. Mã khách hàng GF-<orderId> dùng để tránh tạo vận đơn trùng.
+0700 BR-13
+0701 Giao thành công nội bộ xác nhận COD; GHN delivered chưa đồng nghĩa đã chuyển tiền COD. Chỉ ghi thanh toán GHN khi thông tin chuyển tiền và số tiền phù hợp.
+0702 BR-14
+0703 Khách hàng chỉ tự hủy đơn pending chưa thanh toán. Đơn đã thanh toán cần quy trình hoàn tiền; yêu cầu hoàn tiền đang xử lý không được tạo lặp.
+0704 BR-15
+0705 Chỉ khách đã nhận sản phẩm được đánh giá; mỗi cặp tài khoản–sản phẩm có một đánh giá. Khách vãng lai không nhận điểm, không đánh giá hoặc tự gửi yêu cầu hoàn tiền theo API tài khoản.
+0706 BR-16
+0707 Doanh thu báo cáo dựa vào payment completed và paid_at trong kỳ; đơn hoàn tiền toàn phần không còn tính doanh thu. Doanh số sản phẩm là giá dòng hàng trước phân bổ ưu đãi, không đồng nhất với doanh thu thuần.
+0708 BR-17
+0709 Giao nội bộ tiêu chuẩn thu 30.000 đồng, miễn phí khi tạm tính từ 500.000 đồng. Luồng khách có thêm express 50.000 đồng; miễn phí theo ngưỡng áp dụng cho standard. Phí GHN lấy từ báo giá, không dùng biểu phí nội bộ.
+0710 BR-18
+0711 GHN ước tính một kiện, tối đa 50 kg và 200 cm mỗi chiều; tiền VND nguyên, COD tối đa 50 triệu đồng. Chưa hỗ trợ chia kiện hoặc thay tiền COD sau đặt.
+0712 3.3 Phân tích use case
+0713 3.3.1 Sơ đồ use case tổng quát
+0714 Use case mô tả mục tiêu của từng tác nhân; xác thực và quyền sở hữu là tiền điều kiện của chức năng bảo vệ. Sơ đồ không gắn quan hệ include vào mọi use case để tránh che khuất các mục tiêu nghiệp vụ. Các bước tính tiền, giữ kho và xác minh thanh toán được thể hiện chi tiết trong đặc tả và biểu đồ tuần tự.
+0715  [IMAGE]
+0716 Hình 3.2. Sơ đồ use case tổng quát của GreenFarm
+0717 3.3.2 Use case mua sắm và vận hành
+0718 Khách vãng lai có thể hoàn thành giao dịch bằng phiên khách; khách hàng có thêm dữ liệu cá nhân, điểm và quyền hậu mãi. Staff xử lý đơn và kho trong phạm vi cho phép, còn quản trị viên quản lý cấu hình nghiệp vụ và quyết định hoàn tiền. Nhân viên giao hàng chỉ thao tác trên các đơn nội bộ được giao cho mình.
+0719  [IMAGE]
+0720 Hình 3.3. Sơ đồ use case của khách vãng lai và khách hàng
+0721  [IMAGE]
+0722 Hình 3.4. Sơ đồ use case của quản trị và nhân viên vận hành
+0723 3.3.3 Danh sách use case
+0724 Bảng 3.6. Danh sách use case và yêu cầu liên quan
+0725 Mã
+0726 Tên use case
+0727 Yêu cầu
+0728 UC-01
+0729 Đăng ký tài khoản
+0730 FR-01
+0731 UC-02
+0732 Đăng nhập đăng xuất và làm mới phiên
+0733 FR-01
+0734 UC-03
+0735 Quản lý hồ sơ và khôi phục mật khẩu
+0736 FR-02
+0737 UC-04
+0738 Tra cứu catalog và chi tiết sản phẩm
+0739 FR-03
+0740 UC-05
+0741 Quản lý giỏ hàng và yêu thích
+0742 FR-04
+0743 UC-06
+0744 Gộp giỏ khách vào tài khoản
+0745 FR-05
+0746 UC-07
+0747 Quản lý địa chỉ và đặt hàng tài khoản
+0748 FR-06, FR-07, FR-17, FR-18
+0749 UC-08
+0750 Đặt và tra cứu đơn không cần tài khoản
+0751 FR-06, FR-07, FR-09
+0752 UC-09
+0753 Thanh toán và nhận hóa đơn
+0754 FR-08, FR-09
+0755 UC-10
+0756 Hủy đơn và xử lý hoàn tiền
+0757 FR-10
+0758 UC-11
+0759 Tiếp nhận và chuẩn bị đơn hàng
+0760 FR-11
+0761 UC-12
+0762 Phân công nhận và cập nhật giao nội bộ
+0763 FR-12
+0764 UC-13
+0765 Quản lý vận đơn và sự kiện GHN
+0766 FR-13
+0767 UC-14
+0768 Quản lý danh mục sản phẩm và ảnh
+0769 FR-14
+0770 UC-15
+0771 Quản lý nhà cung cấp và nhập lô
+0772 FR-15
+0773 UC-16
+0774 Theo dõi điều chỉnh và phân bổ kho
+0775 FR-16
+0776 UC-17
+0777 Quản lý và sử dụng coupon
+0778 FR-17
+0779 UC-18
+0780 Đánh giá sản phẩm và điểm thưởng
+0781 FR-18, FR-19
+0782 UC-19
+0783 Liên hệ hỗ trợ và nhận thông báo
+0784 FR-20
+0785 UC-20
+0786 Tư vấn mua sắm bằng chatbot
+0787 FR-21
+0788 UC-21
+0789 Quản lý tài khoản vai trò và trạng thái
+0790 FR-22
+0791 UC-22
+0792 Xem báo cáo và xuất dữ liệu kinh doanh
+0793 FR-23
+0794 3.3.4 Đặc tả các use case
+0795 3.3.4.1 UC-01 Đăng ký tài khoản
+0796 Bảng 3.7. Đặc tả use case UC-01
+0797 Thuộc tính
+0798 Nội dung
+0799 Mã và tên
+0800 UC-01 — Đăng ký tài khoản
+0801 Tác nhân và ưu tiên
+0802 Khách vãng lai; ưu tiên cao. FR-01.
+0803 Kích hoạt và tiền điều kiện
+0804 Khách chọn Đăng ký; họ tên, email và mật khẩu hợp lệ; email chưa được sử dụng.
+0805 Điều kiện sau
+0806 Tài khoản customer hoạt động và phiên đăng nhập được tạo.
+0807 Luồng chính
+0808 1. Nhập thông tin. 2. Frontend gửi đăng ký. 3. Backend validate và kiểm tra email. 4. Băm BCrypt, lưu user với role customer. 5. Cấp token và trả hồ sơ.
+0809 Luồng thay thế
+0810 Khách đã có tài khoản chuyển sang đăng nhập.
+0811 Ngoại lệ
+0812 Email trùng hoặc dữ liệu sai: trả lỗi, không tạo tài khoản trùng.
+0813 3.3.4.2 UC-02 Đăng nhập đăng xuất và làm mới phiên
+0814 Bảng 3.8. Đặc tả use case UC-02
+0815 Thuộc tính
+0816 Nội dung
+0817 Mã và tên
+0818 UC-02 — Đăng nhập đăng xuất và làm mới phiên
+0819 Tác nhân và ưu tiên
+0820 Mọi vai trò; ưu tiên cao. FR-01.
+0821 Kích hoạt và tiền điều kiện
+0822 Người dùng mở cổng tương ứng; tài khoản tồn tại, hoạt động và không bị khóa tạm.
+0823 Điều kiện sau
+0824 Có phiên hợp lệ; refresh được xoay vòng hoặc thu hồi khi đăng xuất.
+0825 Luồng chính
+0826 1. Gửi email, mật khẩu, vai trò cổng. 2. Kiểm tra mật khẩu/khóa/role. 3. Cấp JWT và refresh, lưu hash refresh. 4. Client dùng Bearer token. 5. Khi cần, đổi refresh lấy cặp mới.
+0827 Luồng thay thế
+0828 Đăng xuất thu hồi refresh của phiên. Phát hiện dùng lại refresh đã thay thế thì thu hồi các phiên tài khoản.
+0829 Ngoại lệ
+0830 Sai mật khẩu tăng bộ đếm; mặc định sai 5 lần khóa 15 phút. Sai cổng, tài khoản khóa hoặc refresh không hợp lệ bị từ chối.
+0831  [IMAGE]
+0832 Hình 3.5. Biểu đồ tuần tự xác thực và làm mới phiên
+0833 3.3.4.3 UC-03 Quản lý hồ sơ và khôi phục mật khẩu
+0834 Bảng 3.9. Đặc tả use case UC-03
+0835 Thuộc tính
+0836 Nội dung
+0837 Mã và tên
+0838 UC-03 — Quản lý hồ sơ và khôi phục mật khẩu
+0839 Tác nhân và ưu tiên
+0840 Người dùng; SMTP; ưu tiên cao. FR-02.
+0841 Kích hoạt và tiền điều kiện
+0842 Người dùng mở hồ sơ hoặc chọn Quên mật khẩu; sửa hồ sơ yêu cầu xác thực.
+0843 Điều kiện sau
+0844 Hồ sơ/ảnh được cập nhật hoặc mật khẩu mới được lưu; phiên cũ mất hiệu lực khi đổi mật khẩu.
+0845 Luồng chính
+0846 1. Tải hồ sơ của principal. 2. Sửa trường được phép hoặc tải ảnh. 3. Backend validate và lưu. 4. Với quên mật khẩu, tạo token hash và gửi liên kết email. 5. Xác minh token rồi băm/lưu mật khẩu mới.
+0847 Luồng thay thế
+0848 Đổi mật khẩu trong tài khoản phải xác minh mật khẩu hiện tại. Reset dùng token một lần, hạn 30 phút.
+0849 Ngoại lệ
+0850 Ảnh sai loại/quá 5 MB, token hết hạn/đã dùng, dữ liệu sai: từ chối. Yêu cầu quên mật khẩu không tiết lộ email có tài khoản.
+0851 3.3.4.4 UC-04 Tra cứu catalog và chi tiết sản phẩm
+0852 Bảng 3.10. Đặc tả use case UC-04
+0853 Thuộc tính
+0854 Nội dung
+0855 Mã và tên
+0856 UC-04 — Tra cứu catalog và chi tiết sản phẩm
+0857 Tác nhân và ưu tiên
+0858 Khách; khách hàng; ưu tiên cao. FR-03.
+0859 Kích hoạt và tiền điều kiện
+0860 Người dùng truy cập cửa hàng, nhập từ khóa hoặc chọn danh mục/bộ lọc.
+0861 Điều kiện sau
+0862 Nhận danh sách phân trang hoặc chi tiết sản phẩm công khai.
+0863 Luồng chính
+0864 1. Nhập tìm kiếm, danh mục, giá hoặc tình trạng hàng. 2. Backend lọc dữ liệu được công khai. 3. Trả ảnh, giá và tồn. 4. Mở chi tiết theo slug để xem mô tả, nguồn gốc, chứng nhận, bảo quản và đánh giá.
+0865 Luồng thay thế
+0866 Không có kết quả hiển thị trạng thái rỗng và cho thay bộ lọc.
+0867 Ngoại lệ
+0868 Slug không tồn tại hoặc sản phẩm bị ẩn: không trả chi tiết công khai; lỗi tải dữ liệu cho phép thử lại.
+0869 3.3.4.5 UC-05 Quản lý giỏ hàng và yêu thích
+0870 Bảng 3.11. Đặc tả use case UC-05
+0871 Thuộc tính
+0872 Nội dung
+0873 Mã và tên
+0874 UC-05 — Quản lý giỏ hàng và yêu thích
+0875 Tác nhân và ưu tiên
+0876 Khách; khách hàng; ưu tiên cao. FR-04.
+0877 Kích hoạt và tiền điều kiện
+0878 Khách có phiên guest hợp lệ hoặc customer đã đăng nhập; sản phẩm còn được bán.
+0879 Điều kiện sau
+0880 Giỏ lưu tại server; yêu thích lưu theo tài khoản.
+0881 Luồng chính
+0882 1. Thêm sản phẩm/số lượng. 2. Xác định chủ giỏ từ JWT hoặc guest token. 3. Kiểm tra sản phẩm, số lượng và tồn. 4. Lưu/cập nhật dòng. 5. Trả giỏ với giá hiện tại.
+0883 Luồng thay thế
+0884 Sửa số lượng, xóa một dòng hoặc xóa giỏ. Customer thêm/xóa sản phẩm yêu thích.
+0885 Ngoại lệ
+0886 Vượt tồn, sản phẩm ẩn/ngừng bán, phiên hết hạn hoặc dòng khác chủ: từ chối; giỏ không đồng nghĩa hàng đã được giữ.
+0887 3.3.4.6 UC-06 Gộp giỏ khách vào tài khoản
+0888 Bảng 3.12. Đặc tả use case UC-06
+0889 Thuộc tính
+0890 Nội dung
+0891 Mã và tên
+0892 UC-06 — Gộp giỏ khách vào tài khoản
+0893 Tác nhân và ưu tiên
+0894 Khách hàng; ưu tiên cao. FR-05.
+0895 Kích hoạt và tiền điều kiện
+0896 Đăng nhập/đăng ký xong; có guest token và giỏ khách còn hợp lệ.
+0897 Điều kiện sau
+0898 Giỏ tài khoản chứa lượng hợp lệ đã gộp; phiên guest không được gộp lần hai.
+0899 Luồng chính
+0900 1. Client gửi token khách với JWT. 2. Backend khóa user/guest session. 3. Tổng hợp giỏ hai phía. 4. Kiểm tra toàn bộ sản phẩm và tổng số lượng. 5. Lưu giỏ, đánh dấu phiên đã gộp trong một transaction.
+0901 Luồng thay thế
+0902 Gửi lại phiên đã gộp không cộng số lượng lần nữa.
+0903 Ngoại lệ
+0904 Bất kỳ dòng vượt tồn hoặc không bán: rollback toàn bộ; người dùng chỉnh giỏ trước khi thử lại.
+0905 3.3.4.7 UC-07 Quản lý địa chỉ và đặt hàng tài khoản
+0906 Bảng 3.13. Đặc tả use case UC-07
+0907 Thuộc tính
+0908 Nội dung
+0909 Mã và tên
+0910 UC-07 — Quản lý địa chỉ và đặt hàng tài khoản
+0911 Tác nhân và ưu tiên
+0912 Khách hàng; ưu tiên cao. FR-06, FR-07, FR-17, FR-18.
+0913 Kích hoạt và tiền điều kiện
+0914 Customer có giỏ hợp lệ và địa chỉ của mình; chọn phương thức thanh toán/giao nhận khả dụng.
+0915 Điều kiện sau
+0916 Đơn, dòng snapshot, payment và lịch sử được lưu; kho/coupon được giữ, điểm được ghi nhận sử dụng.
+0917 Luồng chính
+0918 1. Chọn/tạo địa chỉ, coupon và điểm. 2. Gọi preview để đọc lại giá/phí. 3. Xác nhận đặt. 4. Backend khóa tài nguyên và kiểm tra lại. 5. Giữ lô FEFO, coupon, trừ điểm, lưu đơn/payment. 6. Trả kết quả COD hoặc URL VNPAY.
+0919 Luồng thay thế
+0920 Địa chỉ có thể đặt mặc định. GHN chỉ chọn khi sản phẩm/địa chỉ và báo phí hợp lệ.
+0921 Ngoại lệ
+0922 Giá/tổng thay đổi, thiếu tồn/điểm, coupon sai hoặc báo phí lỗi: trả lỗi; không lưu giao dịch dở dang.
+0923  [IMAGE]
+0924 Hình 3.6. Biểu đồ tuần tự đặt hàng và giữ tồn kho
+0925 3.3.4.8 UC-08 Đặt và tra cứu đơn không cần tài khoản
+0926 Bảng 3.14. Đặc tả use case UC-08
+0927 Thuộc tính
+0928 Nội dung
+0929 Mã và tên
+0930 UC-08 — Đặt và tra cứu đơn không cần tài khoản
+0931 Tác nhân và ưu tiên
+0932 Khách vãng lai; ưu tiên cao. FR-06, FR-07, FR-09.
+0933 Kích hoạt và tiền điều kiện
+0934 Có guest session/giỏ hợp lệ; nhập liên hệ, địa chỉ và idempotencyKey.
+0935 Điều kiện sau
+0936 Tạo đơn guest không tạo user; có lookupToken để xem đơn và hóa đơn.
+0937 Luồng chính
+0938 1. Nhập thông tin và preview. 2. Gửi đặt với token/khóa checkout. 3. Backend kiểm tra, giữ lô/coupon và lưu đơn. 4. Trả order, lookupToken, paymentUrl và replayed. 5. Tra cứu bằng mã đơn, email và lookupToken.
+0939 Luồng thay thế
+0940 Gửi lại cùng token/khóa trả đơn cũ; recovery lấy kết quả đã commit. Sau thành công giỏ/phiên checkout được vô hiệu hóa.
+0941 Ngoại lệ
+0942 Sai token/khóa hoặc thông tin tra cứu: không trả đơn. Mất mã xác minh cần liên hệ hỗ trợ; không tự cấp lại qua OTP.
+0943  [IMAGE]
+0944 Hình 3.7. Biểu đồ tuần tự đặt hàng khách và khôi phục kết quả
+0945 3.3.4.9 UC-09 Thanh toán và nhận hóa đơn
+0946 Bảng 3.15. Đặc tả use case UC-09
+0947 Thuộc tính
+0948 Nội dung
+0949 Mã và tên
+0950 UC-09 — Thanh toán và nhận hóa đơn
+0951 Tác nhân và ưu tiên
+0952 Người mua; VNPAY; SMTP; ưu tiên cao. FR-08, FR-09.
+0953 Kích hoạt và tiền điều kiện
+0954 Đơn đã được tạo; VNPAY có cấu hình hợp lệ nếu chọn trực tuyến.
+0955 Điều kiện sau
+0956 Payment phản ánh kết quả xác minh; hóa đơn xem/in được; email được gửi hoặc chờ retry.
+0957 Luồng chính
+0958 1. COD tạo payment pending; VNPAY tạo URL ký. 2. Khách thanh toán. 3. Backend nhận Return/IPN, kiểm tra HMAC, tham chiếu và số tiền. 4. Cập nhật kết quả một lần. 5. Hiển thị hóa đơn và gửi email theo điều kiện.
+0959 Luồng thay thế
+0960 COD gửi hóa đơn sau tạo đơn; VNPAY sau xác nhận thành công. SMTP lỗi được lưu để retry, không rollback đơn đã xác nhận.
+0961 Ngoại lệ
+0962 Chữ ký/số tiền sai không ghi nhận thành công. VNPAY hết 15 phút hoặc thất bại kích hoạt hủy, trả kho/coupon/điểm theo nghiệp vụ.
+0963  [IMAGE]
+0964 Hình 3.8. Biểu đồ tuần tự xác minh thanh toán VNPAY
+0965 3.3.4.10 UC-10 Hủy đơn và xử lý hoàn tiền
+0966 Bảng 3.16. Đặc tả use case UC-10
+0967 Thuộc tính
+0968 Nội dung
+0969 Mã và tên
+0970 UC-10 — Hủy đơn và xử lý hoàn tiền
+0971 Tác nhân và ưu tiên
+0972 Khách hàng; quản trị viên; VNPAY; ưu tiên cao. FR-10.
+0973 Kích hoạt và tiền điều kiện
+0974 Khách là chủ đơn. Tự hủy chỉ khi pending chưa trả tiền; yêu cầu hoàn tiền cần payment completed và đơn chưa hủy.
+0975 Điều kiện sau
+0976 Đơn được hủy hợp lệ hoặc yêu cầu hoàn có quyết định; thay đổi tiền/kho/điểm có lịch sử.
+0977 Luồng chính
+0978 1. Khách hủy hoặc gửi lý do hoàn tiền. 2. Backend kiểm tra/khóa đơn. 3. Admin xét yêu cầu. 4. Nếu duyệt, hoàn COD nội bộ hoặc gọi refund VNPAY. 5. Chỉ khi đủ điều kiện mới xác nhận hoàn và hủy; thông báo khách.
+0979 Luồng thay thế
+0980 Admin có API hoàn một phần VNPAY; yêu cầu khách mặc định xử lý hoàn toàn phần. Hoàn một phần không tự hủy toàn bộ đơn.
+0981 Ngoại lệ
+0982 Không tạo hai yêu cầu đang chờ. Gateway còn processing không được báo hoàn tất; lỗi chữ ký/kết quả không xác nhận thì giữ trạng thái phù hợp.
+0983  [IMAGE]
+0984 Hình 3.9. Biểu đồ tuần tự yêu cầu và xác nhận hoàn tiền
+0985 3.3.4.11 UC-11 Tiếp nhận và chuẩn bị đơn hàng
+0986 Bảng 3.17. Đặc tả use case UC-11
+0987 Thuộc tính
+0988 Nội dung
+0989 Mã và tên
+0990 UC-11 — Tiếp nhận và chuẩn bị đơn hàng
+0991 Tác nhân và ưu tiên
+0992 Nhân viên; quản trị viên; ưu tiên cao. FR-11.
+0993 Kích hoạt và tiền điều kiện
+0994 Có quyền xử lý đơn; đơn ở trạng thái cho phép; VNPAY phải thanh toán thành công.
+0995 Điều kiện sau
+0996 Đơn chuyển trạng thái hợp lệ; processing xuất đúng lô; có lịch sử/thông báo.
+0997 Luồng chính
+0998 1. Mở danh sách theo trạng thái. 2. Kiểm tra chi tiết/thanh toán. 3. Xác nhận processing. 4. Backend xuất lô đã giữ, kiểm tra lại hạn dùng. 5. Chuẩn bị và chuyển ready_for_delivery.
+0999 Luồng thay thế
+1000 Từ chối/hủy khi nghiệp vụ cho phép. Đơn giao nội bộ thất bại có thể đưa về hàng chờ để giao lại.
+1001 Ngoại lệ
+1002 Không bỏ bước trạng thái; đơn đã trả tiền phải hoàn trước khi hủy. Thiếu lô hợp lệ khi xuất thì dừng xử lý và trả lỗi.
+1003 3.3.4.12 UC-12 Phân công nhận và cập nhật giao nội bộ
+1004 Bảng 3.18. Đặc tả use case UC-12
+1005 Thuộc tính
+1006 Nội dung
+1007 Mã và tên
+1008 UC-12 — Phân công nhận và cập nhật giao nội bộ
+1009 Tác nhân và ưu tiên
+1010 Staff; admin; nhân viên giao hàng; ưu tiên cao. FR-12.
+1011 Kích hoạt và tiền điều kiện
+1012 Đơn internal ở ready_for_delivery; người được giao có role delivery_staff và đang hoạt động.
+1013 Điều kiện sau
+1014 Lưu người phân công, thời điểm nhận/giao và kết quả; COD nội bộ hoàn tất khi giao thành công.
+1015 Luồng chính
+1016 1. Staff/admin phân công. 2. Người được phân công xem và nhận đơn. 3. Chuyển out_for_delivery. 4. Giao thành công hoặc ghi thất bại và lý do. 5. Backend cập nhật lịch sử, payment COD, điểm và thông báo theo kết quả.
+1017 Luồng thay thế
+1018 Nhận lại cùng đơn không ghi trùng. Giao lại xóa thông tin nhận/phân công cũ trước lần phân công mới.
+1019 Ngoại lệ
+1020 Người khác, đơn chưa được nhận hoặc đơn GHN không được cập nhật bằng luồng giao nội bộ.
+1021  [IMAGE]
+1022 Hình 3.10. Biểu đồ tuần tự vận hành và giao hàng nội bộ
+1023 Các trạng thái dưới đây là trạng thái đơn GreenFarm; trạng thái vận đơn GHN được ánh xạ riêng. Nhánh hoàn tiền là nghiệp vụ có điều kiện, không phải đường hủy tự do từ mọi trạng thái.
+1024  [IMAGE]
+1025 Hình 3.11. Sơ đồ trạng thái vòng đời đơn hàng
+1026 3.3.4.13 UC-13 Quản lý vận đơn và sự kiện GHN
+1027 Bảng 3.19. Đặc tả use case UC-13
+1028 Thuộc tính
+1029 Nội dung
+1030 Mã và tên
+1031 UC-13 — Quản lý vận đơn và sự kiện GHN
+1032 Tác nhân và ưu tiên
+1033 Quản trị viên; GHN; ưu tiên cao. FR-13.
+1034 Kích hoạt và tiền điều kiện
+1035 GHN staging được bật; sản phẩm đủ điều kiện; đơn ready_for_delivery; VNPAY đã trả nếu áp dụng.
+1036 Điều kiện sau
+1037 Có vận đơn và lịch sử sự kiện; trạng thái/COD chỉ cập nhật sau xác minh phù hợp.
+1038 Luồng chính
+1039 1. Admin yêu cầu tạo. 2. Tra theo GF-<orderId> và kiểm tra lại phí. 3. Tạo hoặc khôi phục vận đơn. 4. Nhận webhook/đồng bộ. 5. Xác minh secret, shop, mã đơn, chống lặp/cũ. 6. Cập nhật giao nhận và đối soát COD.
+1040 Luồng thay thế
+1041 Admin lấy phiếu in, sync thủ công hoặc hủy khi GHN cho phép. Timeout tạo phải tra cứu lại trước tạo mới.
+1042 Ngoại lệ
+1043 Phí đổi, hàng không đủ điều kiện, webhook sai hoặc COD chưa khớp: không xác nhận tương ứng. Phải hủy vận đơn GHN trước khi hủy đơn có vận đơn còn hiệu lực.
+1044  [IMAGE]
+1045 Hình 3.12. Biểu đồ tuần tự tạo vận đơn và nhận sự kiện GHN
+1046 3.3.4.14 UC-14 Quản lý danh mục sản phẩm và ảnh
+1047 Bảng 3.20. Đặc tả use case UC-14
+1048 Thuộc tính
+1049 Nội dung
+1050 Mã và tên
+1051 UC-14 — Quản lý danh mục sản phẩm và ảnh
+1052 Tác nhân và ưu tiên
+1053 Admin; staff theo quyền; ưu tiên cao. FR-14.
+1054 Kích hoạt và tiền điều kiện
+1055 Đã xác thực và có manage_categories hoặc manage_products theo tài nguyên.
+1056 Điều kiện sau
+1057 Catalog lưu dữ liệu hợp lệ; ảnh có URL; thay đổi không làm sửa snapshot đơn cũ.
+1058 Luồng chính
+1059 1. Xem danh sách/tìm sản phẩm. 2. Nhập tên, giá, đơn vị, danh mục, mô tả và nguồn gốc. 3. Tải ảnh hoặc khai báo URL. 4. Kiểm tra slug/quan hệ. 5. Lưu và chọn trạng thái bán.
+1060 Luồng thay thế
+1061 Admin cấu hình khả năng GHN và kích thước/khối lượng khi đã xác minh hàng được vận chuyển. Có thể ẩn sản phẩm.
+1062 Ngoại lệ
+1063 Dữ liệu sai, slug trùng, ảnh sai loại/kích thước hoặc danh mục có ràng buộc: trả lỗi. Không cập nhật stock trực tiếp.
+1064 3.3.4.15 UC-15 Quản lý nhà cung cấp và nhập lô
+1065 Bảng 3.21. Đặc tả use case UC-15
+1066 Thuộc tính
+1067 Nội dung
+1068 Mã và tên
+1069 UC-15 — Quản lý nhà cung cấp và nhập lô
+1070 Tác nhân và ưu tiên
+1071 Quản trị viên; ưu tiên cao. FR-15.
+1072 Kích hoạt và tiền điều kiện
+1073 Role admin; sản phẩm tồn tại; lượng/giá nhập hợp lệ và lô mới có hạn dùng.
+1074 Điều kiện sau
+1075 Nhà cung cấp/lô được lưu; tồn khả dụng và lịch sử nhập cập nhật.
+1076 Luồng chính
+1077 1. Thêm/chọn nhà cung cấp. 2. Nhập sản phẩm, số lượng, giá, ngày và ghi chú. 3. Backend kiểm tra ngày và nhà cung cấp. 4. Tạo mã lô duy nhất. 5. Ghi lịch sử/người nhập và đồng bộ stock.
+1078 Luồng thay thế
+1079 Có thể nhập không gắn nhà cung cấp. Nhà cung cấp đã có liên kết được ngừng sử dụng theo điều kiện nghiệp vụ.
+1080 Ngoại lệ
+1081 Nhập lô quá hạn, lượng không dương hoặc dữ liệu tham chiếu sai bị từ chối. Staff không được gọi API nhập lô admin.
+1082 3.3.4.16 UC-16 Theo dõi điều chỉnh và phân bổ kho
+1083 Bảng 3.22. Đặc tả use case UC-16
+1084 Thuộc tính
+1085 Nội dung
+1086 Mã và tên
+1087 UC-16 — Theo dõi điều chỉnh và phân bổ kho
+1088 Tác nhân và ưu tiên
+1089 Admin; staff; ưu tiên cao. FR-16.
+1090 Kích hoạt và tiền điều kiện
+1091 Dùng endpoint đúng vai trò; lô tồn tại; điều chỉnh có loại và lý do.
+1092 Điều kiện sau
+1093 Tồn/giữ và lịch sử thống nhất; không xuất hàng quá hạn hoặc hoàn lặp.
+1094 Luồng chính
+1095 1. Xem sản phẩm, lô, hạn dùng và lịch sử. 2. Chọn lô để kiểm kê/hư hỏng/hết hạn/trả hàng. 3. Khóa dữ liệu và kiểm tra số khả dụng. 4. Ghi trước/sau và người thực hiện. 5. Đồng bộ stock.
+1096 Luồng thay thế
+1097 Tạo đơn tự giữ lô FEFO; processing tự xuất; hủy tự giải phóng/hoàn. Scheduler cập nhật khả dụng khi lô hết hạn.
+1098 Ngoại lệ
+1099 Không cho số còn âm hoặc thấp hơn phần giữ. DAMAGED/EXPIRED chỉ giảm, RETURN chỉ tăng; lô quá hạn không tham gia bán mới.
+1100  [IMAGE]
+1101 Hình 3.13. Biểu đồ tuần tự giữ xuất và hoàn kho theo lô
+1102 3.3.4.17 UC-17 Quản lý và sử dụng coupon
+1103 Bảng 3.23. Đặc tả use case UC-17
+1104 Thuộc tính
+1105 Nội dung
+1106 Mã và tên
+1107 UC-17 — Quản lý và sử dụng coupon
+1108 Tác nhân và ưu tiên
+1109 Admin; người mua; ưu tiên cao. FR-17.
+1110 Kích hoạt và tiền điều kiện
+1111 Admin có manage_coupons; người mua có giỏ và coupon thỏa điều kiện.
+1112 Điều kiện sau
+1113 Ưu đãi áp dụng đúng phạm vi; lượt dùng có vòng đời và không vượt hạn mức.
+1114 Luồng chính
+1115 1. Admin tạo mã, loại, mức giảm, phạm vi/thời hạn/giới hạn. 2. Người mua chọn mã và preview. 3. Khi đặt, backend khóa coupon, kiểm tra lại và giữ lượt RESERVED. 4. Thanh toán/xử lý đánh USED; hủy đủ điều kiện RELEASED.
+1116 Luồng thay thế
+1117 Kết hợp một giảm hàng và một miễn phí vận chuyển; dùng cùng điểm. Admin tạm dừng mã hoặc xem lịch sử.
+1118 Ngoại lệ
+1119 Mã hết hạn/hết lượt/sai phạm vi bị từ chối. Sau có lịch sử không sửa điều kiện làm thay đổi quyền lợi đã ghi nhận; hoàn sau hoàn tất không tự phát lại mã.
+1120 3.3.4.18 UC-18 Đánh giá sản phẩm và điểm thưởng
+1121 Bảng 3.24. Đặc tả use case UC-18
+1122 Thuộc tính
+1123 Nội dung
+1124 Mã và tên
+1125 UC-18 — Đánh giá sản phẩm và điểm thưởng
+1126 Tác nhân và ưu tiên
+1127 Khách hàng; ưu tiên trung bình. FR-18, FR-19.
+1128 Kích hoạt và tiền điều kiện
+1129 Customer đã nhận sản phẩm; dùng điểm cần số dư đủ và checkout hợp lệ.
+1130 Điều kiện sau
+1131 Lưu đánh giá duy nhất; số dư và lịch sử điểm có căn cứ, không cộng/trừ lặp.
+1132 Luồng chính
+1133 1. Xem đơn đã giao và chọn sản phẩm. 2. Gửi 1–5 sao/nội dung. 3. Backend kiểm tra đã mua và chủ đánh giá. 4. Lưu/tính thưởng hợp lệ. 5. Khách xem điểm và chọn số dùng khi checkout.
+1134 Luồng thay thế
+1135 Sửa đánh giá không nhận thưởng lần nữa. Đơn giao thành công thưởng theo quy tắc; hủy/hoàn điều chỉnh theo lịch sử điểm.
+1136 Ngoại lệ
+1137 Chưa mua/chưa nhận, sửa đánh giá người khác hoặc vượt số dư bị từ chối. Mức đổi được chặn ở 50% tạm tính sau coupon hàng.
+1138 3.3.4.19 UC-19 Liên hệ hỗ trợ và nhận thông báo
+1139 Bảng 3.25. Đặc tả use case UC-19
+1140 Thuộc tính
+1141 Nội dung
+1142 Mã và tên
+1143 UC-19 — Liên hệ hỗ trợ và nhận thông báo
+1144 Tác nhân và ưu tiên
+1145 Khách; người dùng; staff; admin; ưu tiên trung bình. FR-20.
+1146 Kích hoạt và tiền điều kiện
+1147 Gửi liên hệ công khai; xem lịch sử/thông báo cần tài khoản; xử lý hỗ trợ cần manage_contacts.
+1148 Điều kiện sau
+1149 Yêu cầu có trạng thái open/replied/resolved; thông báo lưu đúng người nhận.
+1150 Luồng chính
+1151 1. Khách gửi họ tên, email, điện thoại và nội dung. 2. Lưu và báo bộ phận vận hành. 3. Staff/admin phản hồi hoặc đóng. 4. Khách có tài khoản xem lịch sử. 5. Sự kiện được phát SSE và hiển thị số chưa đọc.
+1152 Luồng thay thế
+1153 Người dùng đánh dấu một/tất cả đã đọc; khi mất kết nối tải lại từ dữ liệu lưu.
+1154 Ngoại lệ
+1155 Liên hệ khách không gắn tài khoản không có trang lịch sử riêng. Không được đọc/đánh dấu thông báo người khác; nội dung sai validation bị từ chối.
+1156 3.3.4.20 UC-20 Tư vấn mua sắm bằng chatbot
+1157 Bảng 3.26. Đặc tả use case UC-20
+1158 Thuộc tính
+1159 Nội dung
+1160 Mã và tên
+1161 UC-20 — Tư vấn mua sắm bằng chatbot
+1162 Tác nhân và ưu tiên
+1163 Khách; khách hàng; Gemini; ưu tiên trung bình. FR-21.
+1164 Kích hoạt và tiền điều kiện
+1165 Người dùng gửi câu hỏi; phiên chat tách theo tài khoản hoặc token khách.
+1166 Điều kiện sau
+1167 Trả tư vấn trong phạm vi công khai; lưu hội thoại đã lọc, không thay đổi giao dịch.
+1168 Luồng chính
+1169 1. Nhận câu hỏi/phiên. 2. Che mẫu dữ liệu nhạy cảm, kiểm tra phạm vi. 3. Đọc catalog/chính sách và lịch sử giới hạn. 4. Gọi Gemini với prompt backend. 5. Kiểm tra phản hồi/sản phẩm và trả client.
+1170 Luồng thay thế
+1171 Thiếu khóa hoặc API lỗi dùng bộ trả lời dự phòng. Câu hỏi tiếp nối dùng lịch sử cùng chủ thể.
+1172 Ngoại lệ
+1173 Yêu cầu hồ sơ riêng, đơn cá nhân, doanh thu, bí mật hoặc thao tác thanh toán bị từ chối; không tin giá/tồn do client đưa vào prompt.
+1174  [IMAGE]
+1175 Hình 3.14. Biểu đồ tuần tự tư vấn bằng chatbot
+1176 3.3.4.21 UC-21 Quản lý tài khoản vai trò và trạng thái
+1177 Bảng 3.27. Đặc tả use case UC-21
+1178 Thuộc tính
+1179 Nội dung
+1180 Mã và tên
+1181 UC-21 — Quản lý tài khoản vai trò và trạng thái
+1182 Tác nhân và ưu tiên
+1183 Quản trị viên; ưu tiên cao. FR-22.
+1184 Kích hoạt và tiền điều kiện
+1185 Tài khoản có manage_users và truy cập khu vực quản trị.
+1186 Điều kiện sau
+1187 Lưu role/trạng thái hợp lệ; người dùng bị kiểm soát theo cấu hình mới.
+1188 Luồng chính
+1189 1. Tìm/lọc người dùng. 2. Xem role/permission hiện có. 3. Chọn vai trò hoặc trạng thái. 4. Backend kiểm tra tự bảo vệ và dữ liệu. 5. Lưu, tải lại danh sách.
+1190 Luồng thay thế
+1191 Không tạo mô hình role/permission tùy ý ngoài chức năng hiện có; sử dụng các role được seed.
+1192 Ngoại lệ
+1193 Admin không tự đổi role/trạng thái của chính mình qua API này. Thiếu quyền hoặc role không hợp lệ bị từ chối.
+1194 3.3.4.22 UC-22 Xem báo cáo và xuất dữ liệu kinh doanh
+1195 Bảng 3.28. Đặc tả use case UC-22
+1196 Thuộc tính
+1197 Nội dung
+1198 Mã và tên
+1199 UC-22 — Xem báo cáo và xuất dữ liệu kinh doanh
+1200 Tác nhân và ưu tiên
+1201 Quản trị viên; ưu tiên trung bình. FR-23.
+1202 Kích hoạt và tiền điều kiện
+1203 Role admin; khoảng ngày hợp lệ, tối đa hai năm.
+1204 Điều kiện sau
+1205 Trả các chỉ số và CSV cùng kỳ, cùng quy tắc tổng hợp.
+1206 Luồng chính
+1207 1. Chọn kỳ 7/30/90 ngày hoặc nhập ngày. 2. Backend tổng hợp payment completed theo paid_at. 3. Lấy đơn theo trạng thái, sản phẩm, khách mới, tồn thấp và coupon. 4. Hiển thị dashboard. 5. Xuất CSV UTF-8 khi yêu cầu.
+1208 Luồng thay thế
+1209 Không truyền ngày dùng 30 ngày gần nhất tính cả hôm nay. Không có dữ liệu trả tập rỗng/chỉ số phù hợp.
+1210 Ngoại lệ
+1211 Khoảng ngày đảo hoặc quá giới hạn bị từ chối; không cộng đơn chỉ mới tạo vào doanh thu đã thu.
+1212 3.4 Thiết kế kiến trúc hệ thống
+1213 3.4.1 Lựa chọn mô hình kiến trúc
+1214 GreenFarm sử dụng mô hình web client–server, frontend Next.js và backend Spring Boot cung cấp REST API. Backend là một ứng dụng nguyên khối được tổ chức theo các lớp và dịch vụ nghiệp vụ, cùng đóng gói trong một JAR. Lựa chọn này giúp đặt đơn, giữ kho, ghi coupon và trừ điểm trong cùng giao dịch dữ liệu.
+1215 Bảng 3.29. Quyết định kiến trúc và đánh đổi
+1216 Quyết định
+1217 Căn cứ và lợi ích
+1218 Đánh đổi
+1219 Next.js tách Spring Boot
+1220 Phát triển giao diện và API riêng; tổ chức trang theo vai trò
+1221 Cần quản lý token, CORS, cache và địa chỉ API
+1222 Backend nguyên khối phân lớp
+1223 Nghiệp vụ liên kết chặt; transaction tập trung, dễ triển khai đồ án
+1224 Các dịch vụ cùng tiến trình và phiên bản triển khai
+1225 MySQL, JPA và Flyway
+1226 Quan hệ rõ, khóa/ràng buộc, truy cập ORM và migration có phiên bản
+1227 Phải đồng bộ entity với SQL, kiểm soát truy vấn và khóa
+1228 Snapshot đơn hàng
+1229 Giữ tên, giá, đơn vị, ảnh, địa chỉ và gói hàng lúc mua
+1230 Lặp một phần dữ liệu để bảo toàn lịch sử
+1231 SSE và tác vụ định kỳ
+1232 Thông báo một chiều, retry email và quét hết hạn phù hợp một backend
+1233 Luồng SSE trong bộ nhớ cần thiết kế thêm khi chạy nhiều replica
+1234 Tích hợp tại backend
+1235 Giữ bí mật và tập trung xác minh dữ liệu dịch vụ ngoài
+1236 Phải xử lý timeout, callback lặp và trạng thái chưa xác định
+1237 Vercel và Railway
+1238 Tách nơi phục vụ frontend với tiến trình Java và MySQL
+1239 Cần thống nhất domain, biến môi trường và cấu hình callback
+1240 3.4.2 Kiến trúc tổng thể và thành phần
+1241 Trình duyệt tải giao diện Next.js, gửi yêu cầu HTTPS đến Spring Boot. JwtAuthenticationFilter xác minh access token và tạo principal; Spring Security cùng kiểm tra tại phương thức quyết định quyền truy cập. Controller nhận DTO hợp lệ, Service xử lý nghiệp vụ, Repository đọc/ghi MySQL qua JPA. GlobalExceptionHandler và các bộ xử lý bảo mật chuẩn hóa lỗi.
+1242  [IMAGE]
+1243 Hình 3.15. Kiến trúc tổng thể của hệ thống GreenFarm
+1244 Bảng 3.30. Trách nhiệm các thành phần
+1245 Thành phần
+1246 Trách nhiệm
+1247 Trang và component Next.js
+1248 Cửa hàng, tài khoản, portal admin/staff/giao hàng; biểu mẫu và trạng thái tương tác
+1249 Axios, TanStack Query, Zustand
+1250 Gọi API, quản lý dữ liệu/cache, làm mới phiên và trạng thái dùng chung
+1251 Security và AuthService
+1252 JWT, BCrypt, phiên refresh, khóa đăng nhập, khôi phục mật khẩu và quyền
+1253 Catalog, Cart, GuestCommerce
+1254 Dữ liệu công khai, giỏ tài khoản/khách, gộp giỏ và đặt hàng khách
+1255 OrderService, OrderLifecycleService
+1256 Báo giá, snapshot, tạo đơn, chuyển trạng thái và phối hợp thanh toán–kho–điểm
+1257 Inventory, Supplier
+1258 Lô, FEFO, giữ/xuất/hoàn hàng, kiểm kê, hạn dùng và nhà cung cấp
+1259 CouponEngine, Loyalty
+1260 Kiểm tra ưu đãi, vòng đời lượt dùng, số dư và lịch sử điểm
+1261 Payment, VnpayRefund, RefundRequest
+1262 Callback, hết hạn thanh toán, yêu cầu/ghi nhận hoàn tiền
+1263 GhnShipment, GhnWebhook
+1264 Tính phí, vận đơn, xác minh sự kiện, đồng bộ trạng thái và đối soát COD
+1265 Review, Contact, Notification
+1266 Đánh giá đã mua, hỗ trợ, thông báo lưu bền và luồng SSE
+1267 Chatbot, ImageStorage, InvoiceEmail
+1268 Tư vấn công khai, lưu ảnh, gửi hóa đơn và retry email
+1269 BusinessReport và scheduler
+1270 Tổng hợp/CSV; quét payment/lô hết hạn và gửi lại email
+1271 
+1272 Một đơn hàng không được cập nhật trực tiếp từ giao diện bằng cách ghi cơ sở dữ liệu. Mọi thay đổi trạng thái đi qua nghiệp vụ kiểm tra điều kiện và ghi lịch sử. Các lời gọi ngoài có thể thành công dù kết nối trả kết quả bị gián đoạn; mã yêu cầu, mã tham chiếu và thao tác tra cứu lại giúp hạn chế xử lý trùng.
+1273 3.4.3 Mô hình triển khai trên Railway và Vercel
+1274 Trong mô hình triển khai của đề tài, frontend được triển khai trên Vercel, backend Spring Boot được đóng gói Docker và chạy trên Railway. MySQL được tổ chức thành dịch vụ dữ liệu riêng trong Railway với volume bền vững; ảnh mới được lưu trên Cloudinary. Cách bố trí này tách giao diện, tiến trình nghiệp vụ và dữ liệu, đồng thời cho phép backend nhận Return/IPN và webhook qua địa chỉ HTTPS công khai.
+1275  [IMAGE]
+1276 Hình 3.16. Sơ đồ triển khai GreenFarm trên Vercel và Railway
+1277 Frontend sử dụng thư mục gốc frontend, cài đặt theo package-lock.json và build Next.js. NEXT_PUBLIC_API_BASE_URL trỏ tới URL backend kèm /api. Biến có tiền tố NEXT_PUBLIC_ có thể xuất hiện trong mã gửi xuống trình duyệt, vì vậy chỉ chứa địa chỉ công khai. Việc thay biến build của frontend được áp dụng qua bản triển khai mới theo cơ chế Vercel [1].
+1278 Backend được build từ Dockerfile tại gốc repository; server.port đọc PORT do nền tảng cung cấp. railway.json khai báo healthcheck /api/health, thời gian chờ 300 giây và khởi động lại khi lỗi tối đa 10 lần. Healthcheck hỗ trợ quyết định đưa bản triển khai vào phục vụ, không thay thế giám sát liên tục hoặc kiểm tra toàn bộ nghiệp vụ [2].
+1279 Bảng 3.31. Cấu hình các thành phần triển khai
+1280 Thành phần
+1281 Cấu hình chính
+1282 Mục đích
+1283 Vercel
+1284 Root frontend; framework Next.js; npm run build; NEXT_PUBLIC_API_BASE_URL
+1285 Phục vụ web và trỏ tới REST API công khai
+1286 Railway backend
+1287 Dockerfile; PORT; /api/health; restart ON_FAILURE
+1288 Chạy JVM, scheduler và endpoint HTTPS
+1289 Railway MySQL
+1290 MySQL tương thích schema; volume /var/lib/mysql; DB_URL hoặc DB_HOST/PORT/NAME
+1291 Lưu dữ liệu nghiệp vụ bền vững, kết nối từ backend
+1292 Spring Security
+1293 APP_CORS_ALLOWED_ORIGINS chứa origin Vercel hợp lệ; JWT_SECRET và tham số phiên
+1294 Cho phép frontend đã xác định, bảo vệ API
+1295 Flyway
+1296 FLYWAY_ENABLED; migration V1–V25; backup trước nâng cấp
+1297 Quản lý cấu trúc và kiểm soát thay đổi dữ liệu
+1298 Email và ảnh
+1299 MAIL_*; INVOICE_EMAIL_*; STOREFRONT_URL; CLOUDINARY_*
+1300 Hóa đơn, khôi phục mật khẩu và tài nguyên ảnh
+1301 VNPAY
+1302 Merchant/secret; VNPAY_RETURN_URL; URL trang kết quả frontend; đăng ký IPN backend
+1303 Callback đúng môi trường và xác minh thanh toán
+1304 GHN
+1305 GHN_ENABLED; token/shop/secret staging; webhook backend
+1306 Báo phí, vận đơn và nhận sự kiện được xác thực
+1307 Gemini
+1308 GEMINI_API_KEY; GEMINI_CHAT_MODEL tại backend
+1309 Tư vấn theo catalog mà không lộ khóa
+1310 
+1311 MySQL không được truy cập trực tiếp từ trình duyệt. Các URL frontend/backend ở cấu hình email và thanh toán phải đồng nhất với bản triển khai. Nếu tiếp tục dùng ảnh local cũ, backend cần volume cho UPLOAD_DIRECTORY; hệ thống tệp tạm của container không được coi là nơi lưu bền. Với mô hình chọn Cloudinary, URL ảnh được lưu trong MySQL để giao diện tải tài nguyên trực tiếp.
+1312 Thông báo SSE kết nối đến backend Railway và gửi kèm xác thực theo cách client đang sử dụng. Phương án một backend phù hợp cơ chế phát thông báo trong bộ nhớ hiện tại; khi chạy nhiều replica cần bổ sung cơ chế chia sẻ sự kiện. Việc sao lưu MySQL, thử khôi phục, kiểm tra callback và theo dõi log là các công việc vận hành riêng, không suy ra từ healthcheck thành công.
+1313 3.4.4 Thiết kế trợ lý tư vấn AI
+1314 Chatbot tiếp nhận câu hỏi và lấy lịch sử theo user_id hoặc hash token phiên khách. Backend che các mẫu email, số điện thoại và chuỗi số nhạy cảm trước khi lưu/gửi; giới hạn ngữ cảnh vào sản phẩm công khai, giá, tồn và chính sách mua hàng. Câu hỏi yêu cầu dữ liệu cá nhân, doanh thu hoặc cấu hình nội bộ bị từ chối.
+1315  [IMAGE]
+1316 Hình 3.17. Luồng xử lý và kiểm soát dữ liệu của chatbot
+1317 ChatbotService tạo prompt tại backend, gọi Gemini khi có cấu hình và xử lý phản hồi trước khi trả giao diện. Thẻ sản phẩm được đối chiếu catalog. Khi không có khóa hoặc dịch vụ lỗi, bộ trả lời dự phòng sử dụng dữ liệu công khai. Cơ chế này hỗ trợ tư vấn nhưng không bảo đảm loại bỏ mọi sai sót của mô hình. AI không được quyết định giá, trừ kho, tạo đơn hoặc xác nhận thanh toán.
+1318 3.5 Thiết kế cơ sở dữ liệu
+1319 3.5.1 Mô hình dữ liệu khái niệm
+1320 Mô hình xoay quanh sản phẩm, người mua và đơn hàng. Danh mục phân loại sản phẩm; mỗi sản phẩm có nhiều ảnh và nhiều lô kho. Người mua có thể là tài khoản hoặc phiên khách. Đơn lưu các dòng hàng, lịch sử, giao dịch thanh toán và thông tin giao nhận; phân bổ kho nối từng dòng hàng với các lô thực tế.
+1321  [IMAGE]
+1322 Hình 3.18. Sơ đồ thực thể liên kết mức khái quát
+1323 3.5.2 Tổng quan lược đồ quan hệ
+1324 Các migration V1–V25 khai báo 36 tên bảng khác nhau, gồm 35 bảng phục vụ mô hình hiện tại và bảng password_reset_tokens kế thừa. Chức năng khôi phục mật khẩu hiện dùng greenfarm_password_reset_tokens. flyway_schema_history là bảng kỹ thuật do Flyway quản lý, không tính vào 36 bảng này.
+1325 Bảng 3.32. Phân nhóm các bảng dữ liệu
+1326 Nhóm
+1327 Số bảng
+1328 Các bảng
+1329 Tài khoản và địa chỉ
+1330 8
+1331 users, roles, permissions, role_permissions, refresh_tokens, greenfarm_password_reset_tokens, password_reset_tokens, shipping_addresses
+1332 Catalog
+1333 3
+1334 categories, products, product_images
+1335 Giỏ và phiên khách
+1336 4
+1337 cart_items, wishlists, guest_sessions, guest_cart_items
+1338 Đơn và thanh toán
+1339 6
+1340 orders, order_items, order_status_history, payments, refund_requests, vnpay_refunds
+1341 Ưu đãi
+1342 4
+1343 coupons, coupon_categories, coupon_products, coupon_usages
+1344 Kho và nguồn cung
+1345 4
+1346 suppliers, inventory_batches, order_inventory_allocations, inventory_transactions
+1347 Giao nhận GHN
+1348 2
+1349 shipments, shipment_events
+1350 Tương tác và điểm
+1351 5
+1352 reviews, contacts, notifications, loyalty_point_transactions, chat_messages
+1353 Tổng
+1354 36
+1355 Không bao gồm bảng metadata của Flyway
+1356 Các bảng nghiệp vụ thường dùng khóa số tự tăng, khóa ngoại và thời điểm tạo/cập nhật. role_permissions và các bảng nối phạm vi coupon dùng cặp khóa liên kết. Bảng password_reset_tokens cũ được giữ để tương thích dữ liệu, không đại diện cho một quy trình khôi phục đang hoạt động khác.
+1357 3.5.3 Quan hệ và ràng buộc toàn vẹn
+1358 Bảng 3.33. Quan hệ chính và ràng buộc nghiệp vụ
+1359 Quan hệ hoặc tài nguyên
+1360 Ràng buộc thiết kế
+1361 roles–users; roles–permissions
+1362 Một role có nhiều users; role và permission N–N qua role_permissions; mỗi user hiện gắn một role
+1363 categories–products–product_images
+1364 Danh mục 1–N sản phẩm; sản phẩm 1–N ảnh; slug sản phẩm/danh mục duy nhất
+1365 Giỏ và yêu thích
+1366 Mỗi cặp user–product hoặc guest_session–product là một dòng; số lượng phải dương
+1367 Chủ đơn
+1368 user_id được phép rỗng với khách; guest_session_id và snapshot liên hệ xác định ngữ cảnh mua; kiểm tra chủ sở hữu ở service
+1369 orders–order_items/history
+1370 Một đơn có nhiều dòng và mốc lịch sử; dòng giữ snapshot giá/tên/đơn vị/ảnh/gói hàng
+1371 orders–payments/shipments
+1372 Luồng hiện tại tạo một payment cho đơn nhưng SQL chưa unique payments.order_id; shipments.order_id có unique nên tối đa một hồ sơ vận chuyển mỗi đơn
+1373 coupon_usages
+1374 Unique (coupon_id, order_id); khóa coupon trước kiểm tra hạn mức; vòng đời RESERVED/USED/RELEASED
+1375 Lô và phân bổ
+1376 Một sản phẩm có nhiều lô; một dòng đơn phân bổ nhiều lô; không âm tồn/giữ và không hoàn một phân bổ hai lần
+1377 reviews và điểm
+1378 Unique user–product; đánh giá kiểm tra đã mua; chỉ mục/khóa nghiệp vụ chống thưởng, dùng và hoàn điểm lặp
+1379 Vận đơn và sự kiện
+1380 order_id, client_order_code, provider_order_code duy nhất; event_key duy nhất trong một shipment
+1381 Token nhạy cảm
+1382 Refresh, phiên khách, tra cứu đơn, chat khách và reset dùng hash trong lưu trữ; thời hạn/trạng thái dùng được kiểm tra
+1383 Hoàn tiền
+1384 Lưu request ID duy nhất và trạng thái gateway; không gửi yêu cầu mới khi yêu cầu trước còn chờ xử lý
+1385 Các quan hệ khai báo trong database bảo vệ tham chiếu; điều kiện như vai trò nhân viên giao, chủ đơn, hạn coupon hoặc đã mua sản phẩm được kiểm tra trong service. Không coi mọi điều kiện nghiệp vụ đều là CHECK constraint của MySQL.
+1386 3.5.4 Sơ đồ thực thể liên kết theo nhóm
+1387 Các ERD dưới đây giữ tên bảng và trường tham chiếu theo mã nguồn, lược bớt trường mô tả và thời gian để dễ đọc. PK là khóa chính, FK là khóa ngoại; số lượng 0..1 và 0..N thể hiện liên kết tùy chọn. Những thực thể xuất hiện ở nhiều hình là điểm nối giữa các nhóm.
+1388  [IMAGE]
+1389 Hình 3.19. ERD nhóm tài khoản phiên và giỏ hàng
+1390  [IMAGE]
+1391 Hình 3.20. ERD nhóm catalog đơn hàng và thanh toán
+1392  [IMAGE]
+1393 Hình 3.21. ERD nhóm nhà cung cấp kho và phân bổ lô
+1394  [IMAGE]
+1395 Hình 3.22. ERD nhóm ưu đãi điểm tương tác và giao nhận
+1396 3.5.5 Từ điển dữ liệu trọng tâm
+1397 Từ điển tập trung vào trường nhận diện, quan hệ và dữ liệu quyết định nghiệp vụ; các cột mô tả phụ, created_at và updated_at được lược khi không ảnh hưởng cách hiểu. Kiểu ghi theo SQL migration; cột trạng thái có thể là ENUM hoặc chuỗi được chuyển đổi từ enum Java tùy bảng.
+1398 Bảng 3.34. Từ điển dữ liệu tài khoản và phiên
+1399 Bảng
+1400 Trường trọng tâm
+1401 Kiểu chính
+1402 Ý nghĩa và ràng buộc
+1403 users
+1404 id; role_id; email; password
+1405 BIGINT; VARCHAR
+1406 PK; FK roles; email unique; password BCrypt. Có status, credential_version, bộ đếm khóa và loyalty_points_balance.
+1407 roles; permissions
+1408 id; name
+1409 BIGINT; VARCHAR
+1410 PK; tên role/permission duy nhất; role_permissions(role_id, permission_id) là bảng nối N–N.
+1411 refresh_tokens
+1412 id; user_id; token_hash; expires_at; revoked_at; replaced_by_hash
+1413 BIGINT; CHAR(64); TIMESTAMP
+1414 Lưu hash duy nhất, hạn và quan hệ xoay vòng; không lưu refresh token thô.
+1415 greenfarm_password_reset_tokens
+1416 id; user_id; token_hash; credential_version; expires_at; used_at
+1417 BIGINT; CHAR(64); INT; DATETIME
+1418 Token reset hiện tại; hash unique; kiểm tra hạn, phiên bản và thời điểm đã dùng.
+1419 password_reset_tokens
+1420 email; token; created_at
+1421 VARCHAR; TIMESTAMP
+1422 Bảng kế thừa từ baseline; email là khóa chính, không dùng cho luồng reset hiện tại.
+1423 shipping_addresses
+1424 id; user_id; full_name; phone; address; city; default
+1425 BIGINT; VARCHAR; BOOLEAN
+1426 Địa chỉ theo user; cột default xác định mặc định; có ghn_province_id/name và ghn_ward_id/name cho GHN.
+1427 Bảng 3.35. Từ điển dữ liệu catalog giỏ và phiên khách
+1428 Bảng
+1429 Trường trọng tâm
+1430 Kiểu chính
+1431 Ý nghĩa và ràng buộc
+1432 categories
+1433 id; name; slug; description; image
+1434 BIGINT; VARCHAR; TEXT
+1435 Tên/slug unique; ảnh URL. Có trường tên/mô tả tiếng Anh trong schema.
+1436 products
+1437 id; category_id; slug; price; stock; status; unit
+1438 BIGINT; VARCHAR; DECIMAL; INT; ENUM
+1439 FK danh mục; stock là tồn khả dụng đồng bộ; có origin, certification, storage_instructions.
+1440 products
+1441 ghn_eligible; package_weight_g; package_length_cm/width_cm/height_cm
+1442 BOOLEAN; INT
+1443 Điều kiện GHN và gói hàng; thông số không tự chứng minh hàng được nhận vận chuyển.
+1444 product_images
+1445 id; product_id; image
+1446 BIGINT; VARCHAR
+1447 Ảnh 1–N theo sản phẩm; lưu đường dẫn, không lưu nhị phân ảnh.
+1448 cart_items; wishlists
+1449 id; user_id; product_id; quantity (giỏ)
+1450 BIGINT; INT
+1451 Unique user–product từng bảng; chỉ giỏ có quantity dương.
+1452 guest_sessions
+1453 id; token_hash; expires_at; consumed_at; merged_user_id
+1454 BIGINT; CHAR(64); TIMESTAMP
+1455 Hash unique, thời hạn, mốc tiêu thụ và tài khoản gộp; không tự tạo user.
+1456 guest_cart_items
+1457 id; guest_session_id; product_id; quantity
+1458 BIGINT; INT
+1459 FK phiên/sản phẩm; unique cặp phiên–sản phẩm; quantity dương.
+1460 Bảng 3.36. Từ điển dữ liệu đơn hàng và thanh toán
+1461 Bảng
+1462 Trường trọng tâm
+1463 Kiểu chính
+1464 Ý nghĩa và ràng buộc
+1465 orders
+1466 id; user_id; guest_session_id; delivery_staff_id; shipping_address_id
+1467 BIGINT
+1468 PK và các FK; user/địa chỉ tài khoản có thể rỗng với đơn khách.
+1469 orders
+1470 subtotal; discount_amount; loyalty_discount_amount; shipping_fee; shipping_discount_amount; total_price
+1471 DECIMAL
+1472 Các thành phần tiền được tính tại backend; có loyalty_points_used và snapshot mã coupon.
+1473 orders
+1474 status; recipient_name/phone; shipping_address_line/city; shipping_provider
+1475 ENUM; VARCHAR
+1476 Trạng thái và snapshot giao nhận; có tỉnh/phường GHN, mốc nhận/giao, lý do thất bại.
+1477 orders
+1478 guest_lookup_token_hash; guest_checkout_key
+1479 CHAR(64); VARCHAR(64)
+1480 Xác minh tra cứu và chống đặt lặp; khóa checkout gắn ngữ cảnh guest session.
+1481 order_items
+1482 id; order_id; product_id; product_name/unit/image; quantity; price
+1483 BIGINT; VARCHAR; INT; DECIMAL
+1484 FK đơn/sản phẩm; snapshot giá/tên/ảnh/đơn vị và thông số gói hàng.
+1485 order_status_history
+1486 id; order_id; status; changed_at; note
+1487 BIGINT; ENUM; TIMESTAMP; TEXT
+1488 Dòng lịch sử theo đơn, trạng thái và thời điểm; note ghi ngữ cảnh thao tác.
+1489 payments
+1490 id; order_id; payment_method; amount; status; reference_code; transaction_id
+1491 BIGINT; ENUM; DECIMAL; VARCHAR
+1492 Mã reference_code unique; order_id có index nhưng chưa unique; nghiệp vụ hiện dùng một payment cho đơn.
+1493 payments
+1494 invoice_email_sent_at; invoice_email_attempts; invoice_email_next_retry_at; invoice_email_last_error
+1495 TIMESTAMP; INT; VARCHAR(500)
+1496 Theo dõi gửi hóa đơn và retry; gateway_payload lưu dữ liệu phục vụ đối chiếu.
+1497 refund_requests
+1498 id; order_id; reason; details; status; reviewed_by; reviewed_at; admin_note
+1499 BIGINT; VARCHAR; DATETIME
+1500 Lý do khách, trạng thái và quyết định admin; không thay thế bản ghi gateway.
+1501 vnpay_refunds
+1502 id; payment_id; request_id; refund_amount; transaction_type; status
+1503 BIGINT; VARCHAR; DECIMAL
+1504 request_id unique; lưu mã phản hồi/trạng thái giao dịch và response_payload.
+1505 Bảng 3.37. Từ điển dữ liệu coupon và điểm thưởng
+1506 Bảng
+1507 Trường trọng tâm
+1508 Kiểu chính
+1509 Ý nghĩa và ràng buộc
+1510 coupons
+1511 id; code; coupon_type; discount_type; scope_type
+1512 BIGINT; VARCHAR
+1513 Mã unique; loại giảm hàng/miễn giao, cách giảm và phạm vi ALL/CATEGORY/PRODUCT.
+1514 coupons
+1515 discount_percentage; discount_amount; max_discount_amount; minimum_order_amount
+1516 INT; DECIMAL
+1517 Giá trị, trần giảm và tối thiểu; có starts_at, expires_at, is_active và giới hạn lượt.
+1518 coupon_categories; coupon_products
+1519 coupon_id; category_id hoặc product_id
+1520 BIGINT
+1521 PK ghép và FK; định nghĩa phạm vi áp dụng coupon.
+1522 coupon_usages
+1523 id; coupon_id; order_id; user_id; guest_session_id; discount_amount; status
+1524 BIGINT; DECIMAL; VARCHAR
+1525 Unique coupon–order; chủ tài khoản hoặc khách; RESERVED/USED/RELEASED và các mốc thời gian.
+1526 loyalty_point_transactions
+1527 id; user_id; order_id; review_id; product_id; type; points; description
+1528 BIGINT; VARCHAR; INT
+1529 Điểm có dấu; truy vết thưởng, đổi, hoàn/điều chỉnh; khóa nghiệp vụ chống xử lý lặp.
+1530 Bảng 3.38. Từ điển dữ liệu kho và nguồn cung
+1531 Bảng
+1532 Trường trọng tâm
+1533 Kiểu chính
+1534 Ý nghĩa và ràng buộc
+1535 suppliers
+1536 id; supplier_code; name; phone; email; address; status; note
+1537 BIGINT; VARCHAR
+1538 supplier_code unique; thông tin nguồn cung, liên hệ và trạng thái sử dụng.
+1539 inventory_batches
+1540 id; batch_code; product_id; supplier_id; quantity; remaining_quantity; reserved_quantity
+1541 BIGINT; VARCHAR(64); INT
+1542 Mã lô unique; số nhập, còn vật lý và đang giữ; tham chiếu sản phẩm/nhà cung cấp.
+1543 inventory_batches
+1544 import_price; manufacture_date; expiry_date; imported_at; created_by
+1545 DECIMAL; DATE; DATETIME; BIGINT
+1546 Giá nhập, ngày sản xuất/hạn, thời điểm và người nhập; lô mới yêu cầu hạn dùng.
+1547 order_inventory_allocations
+1548 id; order_item_id; batch_id; quantity; status; exported_at; restored_at
+1549 BIGINT; INT; VARCHAR; DATETIME
+1550 Nối dòng đơn với lô; trạng thái giữ/xuất/hoàn và mốc chống hoàn lặp.
+1551 inventory_transactions
+1552 id; product_id; batch_id; type; quantity; quantity_before/after; reserved_before/after
+1553 BIGINT; VARCHAR; INT
+1554 Nhật ký biến động lô và phần giữ; có created_by, reference_id, reason và created_at.
+1555 Bảng 3.39. Từ điển dữ liệu giao nhận và tương tác
+1556 Bảng
+1557 Trường trọng tâm
+1558 Kiểu chính
+1559 Ý nghĩa và ràng buộc
+1560 shipments
+1561 id; order_id; provider; provider_order_code; client_order_code; shop_id
+1562 BIGINT; VARCHAR; INT
+1563 Unique order/mã khách/mã GHN; liên kết một hồ sơ vận chuyển theo đơn.
+1564 shipments
+1565 customer_shipping_fee; carrier_shipping_fee; cod_amount; shipping_status; last_event_at; cod_transferred_at
+1566 DECIMAL; VARCHAR; DATETIME
+1567 Phí khách/phí hãng, COD, trạng thái và mốc sự kiện/chuyển tiền; có last_error.
+1568 shipment_events
+1569 id; shipment_id; event_key; event_type; shipping_status; event_at
+1570 BIGINT; VARCHAR; DATETIME
+1571 Unique shipment–event_key; lịch sử webhook/sync và mô tả.
+1572 reviews
+1573 id; user_id; product_id; rating; comment
+1574 BIGINT; INT; TEXT
+1575 Unique user–product; rating 1–5; được service kiểm tra đã mua/nhận.
+1576 contacts
+1577 id; user_id; full_name; email; phone_number; message; status; response; responded_by/at
+1578 BIGINT; VARCHAR; TEXT; TIMESTAMP
+1579 Khách có thể không có user_id; dữ liệu phản hồi và người xử lý.
+1580 notifications
+1581 id; user_id; type; message; link; is_read
+1582 BIGINT; VARCHAR; TEXT; BOOLEAN
+1583 Thông báo riêng theo user; link dẫn tới tài nguyên liên quan.
+1584 chat_messages
+1585 id; user_id; guest_token_hash; sender; message; created_at
+1586 BIGINT; CHAR(64); ENUM; TEXT; TIMESTAMP
+1587 Tách lịch sử user/guest hash; nội dung được lọc trước lưu/gửi AI.
+1588 3.5.6 Chỉ mục lưu trữ và quản lý thay đổi
+1589 Chỉ mục ưu tiên email/slug/mã duy nhất, cột khóa ngoại, trạng thái và thời gian dùng trong danh sách. Các bảng lịch sử theo đơn, token theo hash, lô theo sản phẩm/hạn dùng và sự kiện theo shipment hỗ trợ truy vấn nghiệp vụ tương ứng. Sản phẩm.stock là giá trị đồng bộ để catalog đọc nhanh; nguồn quyết định khả dụng là các lô còn hạn và phần đang giữ.
+1590 Flyway thực hiện thay đổi có thứ tự, Hibernate không tự sinh schema ở cấu hình hiện tại. Khi bổ sung nghiệp vụ, tạo migration mới và kiểm tra tương thích dữ liệu đang có. Trước thay đổi cấu trúc hoặc nhập dữ liệu lên Railway cần có bản sao lưu; volume bền vững không thay thế bản sao lưu độc lập.
+1591 3.6 Thiết kế API
+1592 3.6.1 Quy ước thiết kế và phản hồi
+1593 API đặt dưới tiền tố /api, trao đổi JSON UTF-8, tách đường dẫn công khai, tài khoản, vận hành và quản trị. Tên biến {id}, {productId} hoặc {orderId} biểu diễn định danh tài nguyên tương ứng. Các endpoint trong bảng giữ đúng đường dẫn đang được controller khai báo; tham số tìm kiếm/phân trang được truyền qua query khi chức năng hỗ trợ.
+1594 Bảng 3.40. Quy ước API
+1595 Nội dung
+1596 Quy ước
+1597 Phương thức
+1598 GET đọc; POST tạo/thao tác nghiệp vụ; PUT thay dữ liệu; PATCH cập nhật từng phần/trạng thái; DELETE xóa khi được phép
+1599 Xác thực
+1600 Authorization: Bearer <access-token>; principal quyết định user_id, role và permission
+1601 Khách vãng lai
+1602 X-Guest-Token cho giỏ/checkout/recovery; tra cứu đơn gửi orderId, email và lookupToken trong body
+1603 Thành công
+1604 ApiResponse gồm success, message, data, timestamp; tạo mới có thể trả HTTP 201
+1605 Lỗi
+1606 ApiError gồm timestamp, status, error, code, message, path và fieldErrors
+1607 Phân trang
+1608 page, size, sort theo Spring Pageable; PageResponse chứa nội dung và metadata phân trang
+1609 File và dòng sự kiện
+1610 Ảnh dùng multipart/form-data; xuất báo cáo text/csv; SSE dùng text/event-stream
+1611 Ngoại lệ hợp đồng
+1612 VNPAY IPN trả RspCode/Message theo gateway; Return chuyển hướng; webhook GHN hợp lệ trả 204
+1613 Kiểm tra đầu vào
+1614 Bean Validation tại DTO và quy tắc tại service; backend đọc lại giá, tồn và quyền
+1615 Bảng 3.41. Nhóm mã lỗi tiêu biểu
+1616 HTTP
+1617 Mã nghiệp vụ ví dụ
+1618 Ý nghĩa
+1619 400
+1620 VALIDATION_ERROR, INVALID_ORDER_STATUS
+1621 Dữ liệu đầu vào hoặc giá trị trạng thái không hợp lệ
+1622 401
+1623 INVALID_CREDENTIALS
+1624 Chưa xác thực, thông tin đăng nhập/token không hợp lệ; thông báo cụ thể theo endpoint
+1625 403
+1626 ACCESS_DENIED, ROLE_MISMATCH
+1627 Thiếu quyền hoặc đăng nhập sai cổng vai trò
+1628 404
+1629 ORDER_NOT_FOUND, PRODUCT_NOT_FOUND
+1630 Không có tài nguyên trong phạm vi truy cập của người dùng
+1631 409
+1632 EMAIL_EXISTS, INVALID_ORDER_TRANSITION
+1633 Xung đột dữ liệu hoặc điều kiện trạng thái nghiệp vụ
+1634 409
+1635 PAYMENT_NOT_COMPLETED, PAYMENT_REFUND_REQUIRED
+1636 Chưa xác nhận thanh toán hoặc phải hoàn tiền trước khi hủy
+1637 409
+1638 REFUND_REQUEST_EXISTS, LOYALTY_INSUFFICIENT_POINTS
+1639 Có yêu cầu hoàn tiền đang xử lý hoặc thiếu điểm
+1640 409
+1641 GHN_STATUS_SYNC_ONLY, GHN_PAYMENT_PENDING
+1642 Trạng thái phải lấy từ GHN hoặc chưa đối soát thanh toán
+1643 423
+1644 ACCOUNT_LOCKED
+1645 Tài khoản tạm khóa do vượt giới hạn đăng nhập sai
+1646 HTTP cụ thể của một lỗi phụ thuộc nơi phát sinh; bảng không thay thế hợp đồng trả lỗi của từng endpoint. Chi tiết trường sai nằm trong fieldErrors; không trả stack trace hoặc khóa kết nối cho client.
+1647 3.6.2 Danh mục API theo phân hệ
+1648 Để bao quát chức năng mà không lặp đặc tả CRUD, các đường dẫn cùng tài nguyên được nhóm trong một dòng. Dấu {id} là tham số đường dẫn, không phải query. Toàn bộ thao tác vẫn chịu kiểm tra quyền ở backend kể cả khi frontend đã ẩn nút.
+1649 Các hậu tố trong cột API được nối vào đường dẫn gốc ở đầu ô; dấu / đứng riêng nghĩa là chính đường dẫn gốc, không thêm một cấp tài nguyên.
+1650 Bảng 3.42. API công khai và xác thực
+1651 Nhóm chức năng
+1652 Đường dẫn gốc và phương thức theo hậu tố
+1653 Use case
+1654 Xác thực và phiên
+1655 /api/authPOST /forgot-password; POST /reset-password; POST /register; POST /login; POST /refresh; POST /logout
+1656 UC-01–03
+1657 Danh mục công khai
+1658 /api/public/categoriesGET /; GET /{slug}
+1659 UC-04
+1660 Hội thoại tư vấn
+1661 /api/public/chat/messagesGET/POST /
+1662 UC-20
+1663 Gửi liên hệ
+1664 /api/public/contactsPOST /
+1665 UC-19
+1666 Gợi ý coupon
+1667 /api/public/couponsGET /
+1668 UC-17
+1669 Trạng thái và địa chỉ GHN
+1670 /api/public/ghnGET /status; GET /provinces; GET /wards
+1671 UC-07,13
+1672 Webhook GHN
+1673 /api/webhooks/ghn/ordersPOST /
+1674 UC-13
+1675 Phiên giỏ và đơn khách
+1676 /api/public/guestPOST /sessions; GET /payment-methods; GET/DELETE /cart; POST /cart/items; PATCH/DELETE /cart/items/{id}; POST /checkout/preview; POST /orders; GET /orders/recovery; POST /orders/lookup
+1677 UC-05,08
+1678 Health backend
+1679 /api/healthGET /
+1680 Vận hành
+1681 Sản phẩm công khai
+1682 /api/public/productsGET /; GET /{slug}
+1683 UC-04
+1684 Đánh giá công khai
+1685 /api/public/products/{productId}/reviewsGET /
+1686 UC-04,18
+1687 Bảng 3.43. API tài khoản và mua sắm
+1688 Nhóm chức năng
+1689 Đường dẫn gốc và phương thức theo hậu tố
+1690 Use case
+1691 Giỏ và gộp giỏ
+1692 /api/cartPOST /merge-guest; GET/DELETE /; POST /items; PATCH/DELETE /items/{itemId}; POST /merge
+1693 UC-05,06
+1694 Preview checkout
+1695 /api/checkout/previewPOST /
+1696 UC-07
+1697 Liên hệ của tài khoản
+1698 /api/contacts/mineGET /
+1699 UC-19
+1700 Điểm thưởng
+1701 /api/loyaltyGET /
+1702 UC-18
+1703 Thông báo và SSE
+1704 /api/notificationsGET /stream; GET /; GET /unread-count; PATCH /{id}/read; PATCH /read-all
+1705 UC-19
+1706 Đơn và hậu mãi khách
+1707 /api/ordersPOST/GET /; GET /{id}; PATCH /{id}/cancel; POST /{id}/refund-requests; GET /{id}/refund-request
+1708 UC-07,09,10
+1709 Thanh toán và callback
+1710 /api/paymentsGET /methods; GET /vnpay/return; GET /vnpay/ipn
+1711 UC-09
+1712 Đánh giá đã mua
+1713 /api/reviewsGET /eligibility/{productId}; POST /; PUT /{id}
+1714 UC-18
+1715 Địa chỉ
+1716 /api/shipping-addressesGET/POST /; PUT/DELETE /{id}; PATCH /{id}/default
+1717 UC-07
+1718 Hồ sơ và mật khẩu
+1719 /api/users/mePOST /avatar; GET/PATCH /; PUT /password
+1720 UC-03
+1721 Yêu thích
+1722 /api/wishlistGET /; POST /items; DELETE /items/{productId}
+1723 UC-05
+1724 Bảng 3.44. API quản trị
+1725 Nhóm chức năng
+1726 Đường dẫn gốc và phương thức theo hậu tố
+1727 Use case
+1728 Báo cáo/CSV
+1729 /api/admin/reportsGET /; GET /export.csv
+1730 UC-22
+1731 Quản lý danh mục
+1732 /api/admin/categoriesGET/POST /; PUT/DELETE /{categoryId}
+1733 UC-14
+1734 Quản lý coupon
+1735 /api/admin/couponsGET/POST /; GET/PUT/DELETE /{id}; GET /{id}/usages; PATCH /{id}/active
+1736 UC-17
+1737 Vận đơn GHN
+1738 /api/admin/orders/{orderId}POST /ghn/create; POST /ghn/sync; POST /ghn/cancel; GET /ghn/print; GET /ghn/events
+1739 UC-13
+1740 Kho admin
+1741 /api/admin/inventoryGET /summary; GET /; GET /batches; GET /transactions; GET /{productId}; POST /import; POST /adjust
+1742 UC-15,16
+1743 Đơn và hoàn tiền admin
+1744 /api/admin/ordersGET /; GET /{id}; PATCH /{id}/status; PATCH /{id}/refund-confirmation; PATCH /{id}/delivery-staff
+1745 UC-10–12
+1746 Quản lý sản phẩm/ảnh
+1747 /api/admin/productsPOST /{productId}/images/upload; GET/POST /; PUT /{productId}; PATCH /{productId}/status; POST /{productId}/images; DELETE /{productId}/images/{imageId}
+1748 UC-14
+1749 Xét yêu cầu hoàn tiền
+1750 /api/admin/refund-requestsGET /; PATCH /{id}/approve; PATCH /{id}/reject
+1751 UC-10
+1752 Danh sách role/quyền
+1753 /api/rolesGET /
+1754 UC-21
+1755 Danh sách giao nhận
+1756 /api/admin/shipmentsGET /
+1757 UC-13
+1758 Nhà cung cấp
+1759 /api/admin/suppliersGET/POST /; GET/PUT/DELETE /{id}
+1760 UC-15
+1761 Upload ảnh dùng chung
+1762 /api/admin/uploads/imagesPOST /
+1763 UC-14
+1764 Quản lý người dùng
+1765 /api/admin/usersGET /; PATCH /{userId}
+1766 UC-21
+1767 Bảng 3.45. API vận hành và giao hàng
+1768 Nhóm chức năng
+1769 Đường dẫn gốc và phương thức theo hậu tố
+1770 Use case
+1771 Giao hàng nội bộ
+1772 /api/delivery/ordersGET /; POST /{id}/claim; PATCH /{id}/status
+1773 UC-12
+1774 Liên hệ vận hành
+1775 /api/operations/contactsGET /; PATCH /{id}/reply; PATCH /{id}/resolve
+1776 UC-19
+1777 Kho staff
+1778 /api/staff/inventoryGET /; GET /{productId}; POST /adjust
+1779 UC-16
+1780 Xử lý/phân công đơn
+1781 /api/staff/ordersGET /delivery-staff; PATCH /{id}/delivery-staff; GET /; PATCH /{id}/status
+1782 UC-11,12
+1783 3.6.3 Đặc tả các giao dịch API trọng tâm
+1784 Bảng 3.46. Hợp đồng dữ liệu của các giao dịch trọng tâm
+1785 API
+1786 Đầu vào chính
+1787 Kết quả và điều kiện
+1788 POST /api/auth/login
+1789 email, password, role tùy chọn
+1790 Access/refresh token và hồ sơ; kiểm tra khóa, trạng thái và vai trò cổng
+1791 POST /api/checkout/preview
+1792 shippingAddressId, shippingMethod/provider, mã coupon, điểm
+1793 Breakdown giá/giảm/phí/tổng; chưa giữ kho hoặc lượt coupon
+1794 POST /api/orders
+1795 Dữ liệu checkout, paymentMethod, expectedTotal khi áp dụng
+1796 Order/payment và URL VNPAY nếu chọn; giữ lô, coupon, trừ điểm trong transaction
+1797 POST /api/public/guest/orders
+1798 Token header; liên hệ, địa chỉ, coupon, payment, idempotencyKey
+1799 order, lookupToken, replayed, paymentUrl; gửi lại cùng khóa trả đơn cũ
+1800 POST /api/public/guest/orders/lookup
+1801 orderId, email, lookupToken
+1802 Chi tiết đơn khi cả thông tin xác minh hợp lệ; không đưa lookupToken lên URL
+1803 GET /api/payments/vnpay/ipn
+1804 Tham số VNPAY và vnp_SecureHash
+1805 Kiểm tra chữ ký/tham chiếu/số tiền; cập nhật một lần và trả mã gateway
+1806 POST /api/admin/inventory/import
+1807 productId, quantity, importPrice, manufactureDate, expiryDate, supplierId, note
+1808 Lô mới, tồn và lịch sử nhập; hạn dùng bắt buộc với lô mới
+1809 POST /api/staff/inventory/adjust
+1810 batchId, quantityChange, type, reason
+1811 Điều chỉnh có lịch sử người thực hiện; không xâm phạm phần giữ
+1812 POST /api/webhooks/ghn/orders
+1813 Header secret và payload sự kiện GHN
+1814 Xác minh shop/vận đơn/ClientOrderCode; chống cũ/lặp; 204 nếu được tiếp nhận
+1815 POST /api/public/chat/messages
+1816 message, guestToken tùy chọn; JWT nếu có
+1817 Phản hồi, sản phẩm phù hợp và định danh phiên; fallback khi Gemini lỗi
+1818 3.6.4 Ma trận vai trò và quyền truy cập
+1819 Bảng 3.47. Ma trận truy cập nghiệp vụ
+1820 Nhóm chức năng
+1821 Khách
+1822 Customer
+1823 Staff
+1824 Delivery
+1825 Admin
+1826 Catalog, liên hệ công khai, chat
+1827 Có
+1828 Có
+1829 Công khai
+1830 Công khai
+1831 Có
+1832 Giỏ và đặt hàng guest
+1833 Phiên khách
+1834 Khi dùng phiên guest
+1835 —
+1836 —
+1837 —
+1838 Giỏ/yêu thích/địa chỉ/đơn tài khoản
+1839 —
+1840 Của mình
+1841 —
+1842 —
+1843 —
+1844 Đánh giá, điểm, yêu cầu hoàn tiền
+1845 —
+1846 Của mình, đủ điều kiện
+1847 —
+1848 —
+1849 Duyệt hoàn tiền
+1850 Hồ sơ và thông báo
+1851 —
+1852 Của mình
+1853 Của mình
+1854 Của mình
+1855 Của mình
+1856 Quản lý sản phẩm
+1857 —
+1858 —
+1859 manage_products
+1860 —
+1861 Có
+1862 Quản lý danh mục/coupon/tài khoản
+1863 —
+1864 —
+1865 —
+1866 —
+1867 Quyền tương ứng
+1868 Xử lý và phân công đơn nội bộ
+1869 —
+1870 —
+1871 manage_orders
+1872 —
+1873 Có
+1874 Nhận/cập nhật giao nội bộ
+1875 —
+1876 —
+1877 —
+1878 Đơn được giao
+1879 Quản lý/phân công
+1880 Xem/điều chỉnh kho
+1881 —
+1882 —
+1883 Endpoint staff
+1884 —
+1885 Có
+1886 Nhập kho và nhà cung cấp
+1887 —
+1888 —
+1889 —
+1890 —
+1891 Có
+1892 Liên hệ vận hành
+1893 —
+1894 —
+1895 manage_contacts
+1896 —
+1897 Có
+1898 GHN, báo cáo, duyệt hoàn tiền
+1899 —
+1900 —
+1901 —
+1902 —
+1903 Có
+1904 Các quyền hiện có gồm manage_users, manage_products, manage_orders, manage_categories, manage_contacts, manage_deliveries và manage_coupons. Một số API như kho, vận đơn, báo cáo và hoàn tiền yêu cầu role ADMIN trực tiếp; không thể suy ra quyền chỉ từ tiền tố /admin. Khách đọc đơn guest bằng bộ thông tin xác minh, không nhận quyền tài khoản. Khóa quản trị không được cấp từ dữ liệu role do client tự gửi.
+1905 3.7 Thiết kế giao diện
+1906 3.7.1 Nguyên tắc và sơ đồ điều hướng
+1907 Giao diện tổ chức thành cửa hàng và ba portal vận hành. Cửa hàng ưu tiên tìm sản phẩm, kiểm tra giỏ và thanh toán; portal dùng menu theo nhiệm vụ. Biểu mẫu hiển thị lỗi tại trường và phản hồi từ API. Khi một dịch vụ thanh toán/giao hàng không khả dụng, giao diện thể hiện trạng thái thay vì cho người dùng lựa chọn một phương án không thực hiện được.
+1908  [IMAGE]
+1909 Hình 3.23. Sơ đồ điều hướng giao diện GreenFarm
+1910 3.7.2 Danh sách màn hình theo use case
+1911 Các màn hình động dùng [id] hoặc [slug] theo App Router. Modal/khung chat và thông báo là thành phần dùng chung, không được tính như tuyến trang độc lập.
+1912 Bảng 3.48. Danh sách màn hình và chức năng tương ứng
+1913 Nhóm màn hình
+1914 Tuyến giao diện
+1915 Use case
+1916 Dữ liệu và thao tác
+1917 Cửa hàng
+1918 /, /store, /products, /categories/[slug], /products/[slug]
+1919 UC-04
+1920 Catalog công khai, danh mục, ảnh và đánh giá
+1921 Xác thực khách
+1922 /login, /register, /forgot-password, /reset-password
+1923 UC-01–03
+1924 Đăng ký/đăng nhập/khôi phục; auth API
+1925 Hồ sơ cá nhân
+1926 /profile
+1927 UC-03
+1928 Hồ sơ, avatar, mật khẩu
+1929 Giỏ và yêu thích
+1930 /cart, /wishlist
+1931 UC-05,06
+1932 Giỏ guest hoặc tài khoản; gộp và yêu thích
+1933 Địa chỉ và checkout
+1934 /addresses, /checkout
+1935 UC-07,08,17,18
+1936 Địa chỉ, preview, coupon/điểm, provider và payment
+1937 Đơn tài khoản
+1938 /orders, /orders/[id], /orders/[id]/invoice
+1939 UC-09,10,18
+1940 Chi tiết, lịch sử, hủy/hoàn, đánh giá và in hóa đơn
+1941 Đơn khách và kết quả trả tiền
+1942 /guest-orders, /guest-orders/[id]/invoice, /payment-result
+1943 UC-08,09
+1944 Xác minh tra cứu, hóa đơn khách và kết quả backend
+1945 Điểm và hỗ trợ
+1946 /points, /contact
+1947 UC-18,19
+1948 Số dư/lịch sử điểm, gửi và xem liên hệ
+1949 Cổng admin
+1950 /admin/login, /admin, /admin/profile
+1951 UC-02,03,22
+1952 Đăng nhập, dashboard/báo cáo và hồ sơ
+1953 Catalog và tài khoản admin
+1954 /admin/categories, /admin/products, /admin/users
+1955 UC-14,21
+1956 Quản lý danh mục/sản phẩm/ảnh và người dùng
+1957 Đơn và giao nhận admin
+1958 /admin/orders, /admin/orders/[id], /admin/delivery
+1959 UC-10–13
+1960 Vận hành đơn, hoàn tiền, phân công và vận đơn GHN
+1961 Kho ưu đãi hỗ trợ admin
+1962 /admin/inventory, /admin/coupons, /admin/contacts
+1963 UC-15–17,19
+1964 Lô/nhà cung cấp, coupon và liên hệ
+1965 Portal staff
+1966 /staff/login, /staff, /staff/inventory, /staff/contacts
+1967 UC-02,11,12,16,19
+1968 Xử lý đơn, phân công, kiểm kê và hỗ trợ
+1969 Portal giao hàng
+1970 /delivery/login, /delivery
+1971 UC-02,12
+1972 Đơn được giao, nhận và cập nhật kết quả
+1973 Khung chatbot và menu thông báo có mặt trên các layout phù hợp, tương ứng UC-20 và UC-19; báo cáo nằm ở dashboard admin, quản lý nhà cung cấp nằm trong khu vực kho, không tạo thêm tuyến trang không có trong mã nguồn.
+1974 3.7.3 Bố cục các màn hình trọng tâm
+1975 Trang catalog đặt tìm kiếm và bộ lọc cạnh danh sách sản phẩm; thẻ thể hiện ảnh, tên, giá, đơn vị và khả dụng. Chi tiết bổ sung nguồn gốc, chứng nhận, bảo quản, đánh giá và lựa chọn thêm giỏ. Nội dung phụ thuộc điều kiện được ẩn hoặc thông báo phù hợp khi chưa có dữ liệu.
+1976  [IMAGE]
+1977 Hình 3.24. Thiết kế bố cục trang mua sắm và checkout
+1978 Checkout chia vùng địa chỉ/phương thức với vùng tổng tiền. Tạm tính, giảm hàng, điểm, phí và giảm phí được tách để khách hiểu số thanh toán. Mọi thay đổi địa chỉ, coupon, điểm hoặc nhà vận chuyển phải gọi preview lại. Nút đặt hàng phản ánh trạng thái đang gửi; khóa checkout khách được giữ để khôi phục kết quả khi mất phản hồi.
+1979 Portal quản trị dùng sidebar và vùng nội dung chính. Màn hình đơn hiển thị nhóm trạng thái, bộ lọc và thao tác theo điều kiện; chi tiết tập hợp dòng hàng, payment, vận chuyển, lịch sử và hoàn tiền. Màn kho ưu tiên tồn khả dụng, phần giữ, lô gần/hết hạn và lịch sử để tránh hiểu nhầm stock với số lượng vật lý.
+1980  [IMAGE]
+1981 Hình 3.25. Thiết kế bố cục portal quản trị và màn kho
+1982 3.7.4 Thiết kế tương tác và phản hồi
+1983 Bảng 3.49. Tương tác của các màn hình trọng tâm
+1984 Màn hình hoặc thao tác
+1985 Cách tương tác và xử lý lỗi
+1986 Đăng nhập/khôi phục mật khẩu
+1987 Hiển thị lỗi đúng trường; thông báo khóa/sai cổng; yêu cầu quên mật khẩu dùng thông điệp chung để không lộ email có tài khoản
+1988 Catalog/giỏ
+1989 Loading, không có kết quả, hết hàng; đọc lại giỏ từ server; khi đổi tài khoản làm mới dữ liệu liên quan
+1990 Checkout
+1991 Kiểm tra bắt buộc, preview lại giá, chặn gửi trùng tại UI; lỗi tồn/coupon/phí yêu cầu rà soát trước khi đặt lại
+1992 Kết quả VNPAY
+1993 Hiển thị theo dữ liệu backend; không coi query hoặc thông báo thành công ở trình duyệt là căn cứ thanh toán
+1994 Tra cứu đơn guest
+1995 Nhập mã đơn, email và mã xác minh; không đặt mã bí mật trong URL; thiết bị lưu tối đa các đơn theo cơ chế hiện tại
+1996 Xử lý/giao đơn
+1997 Chỉ hiện bước hợp lệ; phân công người đang hoạt động; yêu cầu nhận đơn và lý do giao thất bại
+1998 Kho/coupon/hoàn tiền
+1999 Hiển thị lý do bị từ chối từ backend; xác nhận thao tác ảnh hưởng nghiệp vụ; khóa gửi khi đang xử lý
+2000 Thông báo/hỗ trợ
+2001 Đếm chưa đọc, đánh dấu đọc, tải lại danh sách khi cần; khách theo dõi phản hồi liên hệ của mình
+2002 Chatbot
+2003 Trạng thái đang trả lời, gợi ý/thẻ sản phẩm; nội dung tư vấn không được thể hiện như xác nhận đơn hoặc thanh toán
+2004 Các thiết kế trên là cơ sở triển khai và kiểm thử ở các chương sau. Phần nghiệm thu cần đối chiếu giao diện thực tế, dữ liệu vận hành và kết quả kiểm thử; không lấy sơ đồ thiết kế thay cho bằng chứng chạy thành công.
+2005 
+2006 
+2007 
+2008 CHƯƠNG 4 KẾT QUẢ TRIỂN KHAI HỆ THỐNG
+2009 Chương này trình bày kết quả xây dựng website GreenFarm theo các chức năng đã phân tích ở Chương 3. Nội dung tập trung vào quá trình mua hàng, xử lý đơn, quản lý kho và các màn hình vận hành dành cho từng vai trò.
+2010 4.1 Môi trường triển khai
+2011 GreenFarm được triển khai công khai tại https://green-farm-rosy.vercel.app. Giao diện được phục vụ trên Vercel; backend Spring Boot được đóng gói bằng Docker để triển khai trên Railway. Frontend gọi API để lấy dữ liệu và thực hiện nghiệp vụ; dữ liệu tài khoản, sản phẩm, đơn hàng và kho được lưu trong MySQL.
+2012 Bảng 4.1. Các thành phần triển khai GreenFarm
+2013 Thành phần
+2014 Công nghệ và cách sử dụng
+2015 Frontend
+2016 Next.js 16, React 19 và TypeScript; triển khai trên Vercel, hỗ trợ giao diện máy tính và thiết bị di động.
+2017 Backend
+2018 Java 21, Spring Boot 4, Spring Security và JPA; Dockerfile đóng gói ứng dụng, Railway kiểm tra /api/health.
+2019 Cơ sở dữ liệu
+2020 MySQL; Flyway cập nhật cấu trúc dữ liệu theo phiên bản migration khi khởi động backend.
+2021 Ảnh và email
+2022 Ảnh hỗ trợ Cloudinary hoặc lưu local theo cấu hình. Hóa đơn hỗ trợ SMTP hoặc Resend qua HTTPS; khôi phục mật khẩu dùng SMTP.
+2023 Dịch vụ tích hợp
+2024 VNPAY hỗ trợ thanh toán trực tuyến; GHN hiện giới hạn staging. Chatbot dùng Gemini và có bộ trả lời dự phòng.
+2025 Các khóa dịch vụ được đặt trong cấu hình phía máy chủ. Việc hiển thị lựa chọn VNPAY và GHN phụ thuộc trạng thái cấu hình mà backend cung cấp; riêng GHN còn kiểm tra điều kiện sản phẩm và địa chỉ trước khi báo phí.
+2026 4.2 Giao diện cửa hàng và thông tin sản phẩm
+2027 4.2.1 Trang chủ và danh sách sản phẩm
+2028 Trang chủ giới thiệu GreenFarm, hiển thị nhóm danh mục, sản phẩm và liên kết đến khu vực mua sắm. Thanh điều hướng giúp truy cập sản phẩm, giỏ hàng, yêu thích, tài khoản và các chức năng hỗ trợ. Dữ liệu danh mục và sản phẩm được tải từ API thay vì cố định trong giao diện.
+2029 Hình 4.1. Giao diện trang chủ GreenFarm [IMAGE]
+2030 Trang sản phẩm cho phép tìm theo từ khóa, lọc theo danh mục, khoảng giá và tình trạng còn hàng; đồng thời hỗ trợ sắp xếp và phân trang. Mỗi thẻ sản phẩm thể hiện ảnh, tên, giá và đơn vị bán. Khi không có sản phẩm phù hợp hoặc không tải được dữ liệu, giao diện hiển thị thông báo tương ứng.
+2031 Hình 4.2. Giao diện danh sách sản phẩm và bộ lọc [IMAGE]
+2032 4.2.2 Chi tiết sản phẩm
+2033 Trang chi tiết hiển thị bộ ảnh, giá, số lượng khả dụng, mô tả và đánh giá của sản phẩm. Thông tin nguồn gốc, chứng nhận và hướng dẫn bảo quản chỉ xuất hiện khi đã được cập nhật. Khách chọn số lượng để thêm vào giỏ; backend tiếp tục kiểm tra trạng thái bán và số lượng trước khi chấp nhận.
+2034 Hình 4.3. Giao diện chi tiết sản phẩm [IMAGE]
+2035 4.3 Tài khoản giỏ hàng và địa chỉ
+2036 4.3.1 Đăng ký đăng nhập và hồ sơ
+2037 Khách hàng đăng ký bằng thông tin cá nhân, email và mật khẩu. Hệ thống có cổng đăng nhập riêng cho khách hàng, nhân viên, nhân viên giao hàng và quản trị viên; backend từ chối tài khoản đăng nhập sai cổng. Sau năm lần nhập sai liên tiếp, tài khoản bị khóa đăng nhập trong 15 phút. Giao diện cũng có chức năng yêu cầu khôi phục và đặt lại mật khẩu qua email khi dịch vụ gửi thư được cấu hình.
+2038 Trong trang hồ sơ, người dùng xem và sửa thông tin được phép, cập nhật ảnh đại diện và đổi mật khẩu. Khi đổi mật khẩu, các phiên đăng nhập cũ được thu hồi để người dùng xác thực lại.
+2039 Hình 4.4. Giao diện đăng nhập  [IMAGE]
+2040 4.3.2 Giỏ hàng và sản phẩm yêu thích
+2041 Giỏ hàng hiển thị sản phẩm, đơn giá, số lượng và thành tiền; cho phép tăng giảm số lượng hoặc xóa sản phẩm. Khách chưa đăng nhập vẫn có thể sử dụng giỏ và đặt hàng theo phiên khách. Sau khi đăng nhập, giỏ khách được gộp vào giỏ tài khoản khi các dòng hàng thỏa điều kiện tồn kho. Danh sách yêu thích dành cho tài khoản khách hàng giúp lưu và xem lại sản phẩm quan tâm.
+2042  [IMAGE]
+2043 Hình 4.5. Giao diện giỏ hàng 
+2044  [IMAGE]
+2045 Hình 4.6. Giao diện danh sách yêu thích
+2046 
+2047 4.3.3 Quản lý địa chỉ nhận hàng
+2048 Khách hàng có thể thêm, sửa, xóa và chọn địa chỉ mặc định. Địa chỉ được sử dụng tại bước thanh toán để xác định nơi nhận và phương án giao hàng. Với GHN, người mua chọn tỉnh thành và phường xã theo danh mục mà dịch vụ cung cấp, kết hợp nhập địa chỉ chi tiết.
+2049 Hình 4.7. Giao diện quản lý địa chỉ nhận hàng [IMAGE]
+2050 4.4 Đặt hàng thanh toán và theo dõi đơn
+2051 4.4.1 Checkout và áp dụng ưu đãi
+2052 Checkout tập hợp địa chỉ, phương thức vận chuyển, phương thức thanh toán và bảng tổng tiền. Khách có thể áp dụng voucher giảm tiền hàng hoặc phí giao hàng; tài khoản khách hàng còn có thể sử dụng điểm thưởng. Backend tính lại tạm tính, giảm giá, phí giao hàng và tổng thanh toán mỗi khi thông tin liên quan thay đổi.
+2053 Khi đặt đơn, hệ thống kiểm tra lại sản phẩm, lượng hàng khả dụng và điều kiện ưu đãi; sau đó giữ hàng theo lô trong cùng giao dịch lưu đơn. Checkout dành cho khách chưa đăng nhập yêu cầu thêm họ tên, email và số điện thoại; khóa chống tạo trùng giúp lấy lại kết quả nếu phản hồi đặt hàng bị gián đoạn.
+2054 Hình 4.7. Giao diện checkout và tổng tiền sau ưu đãi [IMAGE]
+2055 4.4.2 Thanh toán và hóa đơn
+2056 GreenFarm hỗ trợ COD và VNPAY. Với COD, đơn được tạo ở trạng thái chờ thanh toán; với VNPAY, khách được chuyển đến cổng thanh toán khi phương thức này sẵn sàng. Trang kết quả đọc trạng thái đã được backend xác minh, không dùng thông báo trên trình duyệt làm căn cứ xác nhận đã thu tiền.
+2057 Trang hóa đơn hiển thị thông tin đơn, sản phẩm, các khoản giảm, phí giao hàng và số tiền cần thanh toán. Người mua có thể in hoặc lưu PDF bằng trình duyệt. Email hóa đơn được gửi theo trạng thái đơn và thanh toán khi dịch vụ email được bật; trạng thái gửi phản ánh việc dịch vụ tiếp nhận thư.
+2058 Hình 4.8. Giao diện kết quả thanh toán và hóa đơn [IMAGE]
+2059 4.4.3 Lịch sử đơn hàng và tra cứu đơn khách
+2060 Tài khoản khách hàng xem danh sách đơn, chi tiết sản phẩm, trạng thái thanh toán, giao nhận và lịch sử xử lý. Giao diện cung cấp thao tác hủy hoặc yêu cầu hoàn tiền khi đơn đáp ứng điều kiện. Đơn dùng GHN hiển thị mã vận đơn và thông tin theo dõi đã được đồng bộ.
+2061 Khách đặt hàng không cần tài khoản tra cứu bằng mã đơn, email và mã xác minh. Backend chỉ trả thông tin khi các dữ liệu xác minh phù hợp. Sau khi xác minh, khách có thể mở hóa đơn của đơn đó; mã xác minh không được đưa lên đường dẫn trình duyệt.
+2062 Hình 4.9. Giao diện chi tiết đơn hàng  [IMAGE]
+2063 4.5 Đánh giá điểm thưởng và hỗ trợ khách hàng
+2064 Sau khi nhận hàng, khách có thể đánh giá sản phẩm ngay trong chi tiết đơn; mỗi tài khoản có một đánh giá cho mỗi sản phẩm và được sửa nội dung. Điểm thưởng phát sinh từ đơn giao thành công và đánh giá hợp lệ được lưu theo lịch sử. Trang GreenFarm Rewards cho biết số dư và quy tắc đổi điểm: một điểm giảm 100 đồng, mức giảm tối đa bằng 50% tiền hàng sau voucher, chưa cộng phí giao hàng.
+2065  [IMAGE]
+2066 Hình 4.10. Giao diện đánh giá sản phẩm và điểm thưởng
+2067  [IMAGE]
+2068 Hình 4.11. Giao diện đánh giá sản phẩm và điểm thưởng
+2069 
+2070 Trang liên hệ tiếp nhận yêu cầu hỗ trợ; người đã đăng nhập có thể xem lịch sử yêu cầu và phản hồi. Menu thông báo giúp theo dõi sự kiện liên quan đến đơn hàng, giao nhận và liên hệ, đồng thời đánh dấu đã đọc.
+2071 Khung chatbot tư vấn sản phẩm, giá, tình trạng còn hàng và chính sách công khai. Câu trả lời có thể kèm sản phẩm phù hợp để khách mở chi tiết. Chatbot không tra cứu đơn cá nhân, tài khoản hoặc dữ liệu quản trị; khi Gemini không khả dụng, hệ thống dùng bộ trả lời dự phòng từ dữ liệu công khai.
+2072  [IMAGE]
+2073 Hình 4.12. Giao diện liên hệ 
+2074  [IMAGE]
+2075 
+2076 
+2077 Hình 4.13. Giao diện chatbot
+2078 
+2079 4.6 Giao diện quản trị
+2080 4.6.1 Tổng quan và báo cáo kinh doanh
+2081 Dashboard quản trị tổng hợp doanh thu thực nhận, đơn đã thanh toán, giá trị đơn trung bình, doanh thu theo ngày và sản phẩm bán chạy. Quản trị viên chọn kỳ báo cáo và xuất CSV; màn hình còn thể hiện đơn theo trạng thái, khách hàng mới, tồn kho thấp và hiệu quả voucher. Doanh thu căn cứ vào giao dịch đã thanh toán, vì vậy không đồng nhất với tổng giá trị mọi đơn được tạo.
+2082 Hình 4.14. Giao diện dashboard và báo cáo kinh doanh [IMAGE]
+2083 4.6.2 Quản lý tài khoản catalog và voucher
+2084 Quản trị viên tìm kiếm người dùng, cập nhật vai trò và trạng thái tài khoản. Màn hình danh mục và sản phẩm hỗ trợ thêm, sửa, quản lý ảnh và trạng thái hiển thị; sản phẩm có thể bổ sung nguồn gốc, chứng nhận và cách bảo quản. Số tồn được quản lý qua nghiệp vụ kho, không sửa tùy ý trong biểu mẫu sản phẩm.
+2085 Hình 4.15. Giao diện quản lý người dùng [IMAGE]
+2086 
+2087 
+2088  [IMAGE]
+2089 Hình 4.16. Giao diện quản lý danh mục
+2090 
+2091 
+2092  [IMAGE]
+2093 Hình 4.17. Giao diện quản lý sản phẩm 
+2094 
+2095 Màn hình voucher cho phép tạo ưu đãi theo phần trăm, số tiền hoặc giảm phí vận chuyển; thiết lập phạm vi toàn cửa hàng, danh mục hoặc sản phẩm, thời gian và giới hạn sử dụng. Voucher có lịch sử sử dụng bị hạn chế sửa các thuộc tính ảnh hưởng đến quyền lợi đã ghi nhận; quản trị viên có thể tạm dừng phát hành.
+2096 Hình 4.18. Giao diện quản lý voucher [IMAGE]
+2097 4.6.3 Quản lý kho 
+2098 Khu vực kho hiển thị tồn theo sản phẩm, các lô hàng, phần giữ cho đơn và lịch sử biến động. Quản trị viên quản lý nhà cung cấp, nhập lô mới kèm số lượng, giá nhập và hạn sử dụng; điều chỉnh phải có lý do. Màn hình phân biệt lượng hàng vật lý với lượng có thể bán, đồng thời cảnh báo hàng ít, lô gần hạn và lô hết hạn.
+2099 Hàng được giữ theo nguyên tắc ưu tiên lô hết hạn trước (FEFO); lô đã hết hạn không được tính vào lượng khả dụng. Khi đơn được xác nhận xử lý, hệ thống xuất từ các lô đã phân bổ. Nếu đơn được hủy hợp lệ, lượng giữ hoặc lượng đã xuất được xử lý hoàn lại theo lịch sử phân bổ.
+2100  [IMAGE]
+2101 Hình 4.19. Giao diện tồn kho lô hàng và nhà cung cấp
+2102 
+2103  [IMAGE]
+2104 Hình 4.20. Giao diện thêm nhà cung cấp
+2105 
+2106 4.6.4 Quản lý đơn giao nhận và hoàn tiền
+2107 Màn hình đơn có bộ lọc trạng thái và nhóm đơn đang xử lý hoặc lịch sử. Chi tiết đơn tập hợp hàng hóa, thanh toán, người giao, lịch sử và yêu cầu hoàn tiền. Quản trị viên chỉ chuyển sang trạng thái được phép, phân công nhân viên giao hàng đang hoạt động cho đơn nội bộ sẵn sàng giao và xử lý hoàn tiền theo phương thức thanh toán.
+2108 Với đơn chọn GHN, chi tiết đơn có thao tác tạo vận đơn, đồng bộ, in phiếu và hủy theo điều kiện. Tích hợp GHN hiện dùng staging; chức năng này phục vụ thử nghiệm, chưa tương đương vận chuyển thương mại thực tế.
+2109  [IMAGE]
+2110 Hình 4.21. Giao diện quản lý đơn và chi tiết vận chuyển
+2111 
+2112  [IMAGE]
+2113 Hình 4.22. Giao diện chi tiết vận chuyển
+2114 
+2115 4.7 Giao diện nhân viên và nhân viên giao hàng
+2116 Cổng nhân viên tập trung vào xác nhận hoặc từ chối đơn, chuẩn bị hàng, đưa đơn về trạng thái sẵn sàng giao và phân công giao nội bộ. Nhân viên còn có khu vực xem kho, ghi nhận kiểm kê, hư hỏng, hết hạn hoặc trả hàng và xử lý yêu cầu liên hệ theo quyền được cấp. Quản lý nhà cung cấp và nhập lô mới thuộc quản trị viên.
+2117 
+2118  [IMAGE]
+2119 Hình 4.23. Giao diện xử lý đơn nhân viên
+2120 
+2121 Cổng giao hàng chỉ hiển thị đơn được phân công cho tài khoản hiện tại. Người giao phải nhận đơn trước khi bắt đầu giao; sau đó cập nhật giao thành công hoặc thất bại kèm lý do theo yêu cầu. Những thay đổi này được ghi vào lịch sử đơn và tạo thông báo cho các bên liên quan. Đơn giao thất bại có thể được đưa về hàng chờ để phân công lại.
+2122 Hình 4.22. Giao diện nhận đơn và cập nhật kết quả giao hàng [IMAGE]
+2123 CHƯƠNG 5 KIỂM THỬ VÀ ĐÁNH GIÁ HỆ THỐNG
+2124 5.1 Mục tiêu phạm vi và môi trường kiểm thử
+2125 Kiểm thử tập trung vào tính đúng đắn của giao dịch mua hàng và việc phân tách quyền giữa khách hàng, nhân viên, người giao hàng và quản trị viên. Các quy tắc cần xác minh gồm tính tiền tại backend, giữ và xuất kho theo lô, giới hạn ưu đãi, cập nhật thanh toán và ngăn xử lý trùng.
+2126 Bộ kiểm thử tự động được chạy trên mã nguồn GreenFarm tại máy phát triển ngày 23/11/2026. Các test nghiệp vụ chủ yếu dùng dữ liệu giả lập và dependency mô phỏng, không tác động đến đơn hàng hoặc dữ liệu khách hàng trên website công khai.
+2127 Bảng 5.1. Môi trường và công cụ kiểm thử
+2128 Thành phần
+2129 Cấu hình hoặc công cụ
+2130 Backend
+2131 Java 21, Spring Boot 4.1.0; Maven 3.9.16 và Surefire.
+2132 Kiểm thử nghiệp vụ
+2133 JUnit, Mockito, AssertJ và Spring Test; mô phỏng repository, thanh toán, giao hàng và dịch vụ ngoài.
+2134 Tích hợp cơ sở dữ liệu
+2135 Testcontainers với MySQL 8.0.44; chạy khi có Docker phù hợp.
+2136 Frontend
+2137 Next.js 16.3.3, React 19.2.4, TypeScript; kiểm tra ESLint và production build.
+2138 Website công khai
+2139 https://green-farm-rosy.vercel.app; truy cập đọc để kiểm tra khả năng phản hồi trang chủ.
+2140 5.2 Phương pháp kiểm thử
+2141 5.2.1 Kiểm thử tự động backend
+2142 Các service test kiểm tra cả dữ liệu hợp lệ và trường hợp bị từ chối, chẳng hạn thêm giỏ vượt tồn, áp dụng voucher hết hạn, giao đơn chưa nhận hoặc cập nhật thanh toán sai số tiền. Mockito mô phỏng thành phần phụ thuộc để kiểm tra đầu ra, ngoại lệ và các lần ghi dữ liệu quan trọng. Nhóm JWT và CORS kiểm tra thêm cấu hình liên quan đến truy cập API.
+2143 5.2.2 Kiểm thử tích hợp và dịch vụ ngoài
+2144 Hai lớp Testcontainers kiểm tra migration GHN và xử lý điểm đồng thời trên MySQL. Test tải ảnh Cloudinary thật được bật riêng bằng biến môi trường. Các test VNPAY, GHN, email và Gemini còn lại chủ yếu dùng mô phỏng; kết quả đạt ở mức này chưa xác nhận toàn bộ chuỗi callback, gửi thư hoặc giao nhận thật.
+2145 5.2.3 Kiểm tra frontend và tình huống hộp đen
+2146 Lệnh npm run quality chạy ESLint rồi production build để phát hiện lỗi mã, kiểu dữ liệu và đóng gói. Dự án hiện chưa có script kiểm thử component hoặc E2E tự động trong package.json. Các tình huống ở mục 5.3 xác định thao tác và kết quả cần quan sát trên giao diện; trạng thái của từng luồng trên bản triển khai phải được đối chiếu riêng khi nghiệm thu.
+2147 5.3 Các ca kiểm thử chức năng
+2148 Các bảng dưới đây mô tả tình huống kiểm thử trọng tâm và kết quả mong đợi. Đây là cơ sở thực hiện kiểm thử hộp đen, không phải bảng khẳng định mọi thao tác đã chạy đạt trên website công khai. Kết quả tự động có bằng chứng được tổng hợp riêng tại mục 5.5.
+2149 Bảng 5.2. Ca kiểm thử tài khoản và mua hàng
+2150 Mã
+2151 Thao tác và điều kiện
+2152 Kết quả mong đợi
+2153 TC01
+2154 Đăng ký email mới; sau đó thử dùng lại email đó.
+2155 Tạo tài khoản customer ở lần hợp lệ; từ chối email trùng, không tạo thêm tài khoản.
+2156 TC02
+2157 Đăng nhập sai liên tiếp năm lần; thử đăng nhập sai cổng vai trò.
+2158 Khóa đăng nhập 15 phút theo chính sách; sai cổng không được cấp phiên phù hợp cổng đó.
+2159 TC03
+2160 Tìm sản phẩm theo từ khóa, danh mục và khoảng giá; mở sản phẩm đã ẩn.
+2161 Danh sách phù hợp bộ lọc; sản phẩm ẩn không xuất hiện trong API công khai.
+2162 TC04
+2163 Thêm sản phẩm còn hàng rồi tăng số lượng vượt lượng khả dụng.
+2164 Lưu số lượng hợp lệ; từ chối yêu cầu vượt tồn và không làm sai giỏ.
+2165 TC05
+2166 Đăng nhập sau khi dùng giỏ khách; thử gửi gộp cùng phiên lần nữa.
+2167 Gộp theo điều kiện tồn kho; không cộng hàng lần hai với phiên đã gộp.
+2168 TC06
+2169 Đổi địa chỉ, voucher hoặc điểm ở checkout.
+2170 Backend tính lại tiền; từ chối voucher hết hạn, sai phạm vi hoặc điểm vượt số dư; mức đổi điểm không vượt giới hạn.
+2171 TC07
+2172 Tạo đơn khách rồi gửi lại cùng khóa checkout khi mất phản hồi.
+2173 Trả lại đơn đã tạo; không giữ kho và lượt ưu đãi thêm lần nữa.
+2174 TC08
+2175 Tra cứu đơn khách với email hoặc mã xác minh sai; sau đó nhập đủ thông tin đúng.
+2176 Không lộ chi tiết ở lần sai; lần đúng trả đơn tương ứng và cho phép xem hóa đơn.
+2177 TC09
+2178 Gửi callback VNPAY sai chữ ký hoặc sai số tiền; gửi lặp callback hợp lệ.
+2179 Không xác nhận thanh toán sai; callback lặp không ghi nhận thu tiền hay lợi ích trùng.
+2180 Bảng 5.3. Ca kiểm thử kho và vận hành đơn
+2181 Mã
+2182 Thao tác và điều kiện
+2183 Kết quả mong đợi
+2184 TC10
+2185 Nhập hai lô cùng sản phẩm có hạn khác nhau; đặt đơn cần cả hai lô.
+2186 Giữ lô gần hạn trước theo FEFO; tổng lượng giữ đúng số đặt.
+2187 TC11
+2188 Xác nhận xử lý rồi hủy một đơn đủ điều kiện.
+2189 Xuất đúng lô đã phân bổ; hủy giải phóng hoặc hoàn hàng theo trạng thái và chỉ xử lý một lần.
+2190 TC12
+2191 Nhập lô mới quá hạn; điều chỉnh giảm quá phần có thể sử dụng.
+2192 Từ chối dữ liệu sai; không để lượng vật lý âm hoặc xâm phạm lượng đang giữ.
+2193 TC13
+2194 Staff nhập lô mới hoặc quản lý nhà cung cấp; admin thực hiện cùng nghiệp vụ.
+2195 Staff bị từ chối; admin hợp lệ được xử lý và ghi nhận lịch sử.
+2196 TC14
+2197 Phân công đơn chưa sẵn sàng; người giao thử cập nhật khi chưa nhận đơn.
+2198 Từ chối bước không hợp lệ; người được phân công phải nhận trước khi giao.
+2199 TC15
+2200 Người giao cập nhật thành công hoặc thất bại; nhân viên cho giao lại.
+2201 Lưu trạng thái và lý do theo điều kiện; giao lại xóa thông tin nhận cũ để phân công mới.
+2202 TC16
+2203 Chọn GHN với sản phẩm chưa đủ điều kiện hoặc gói vượt giới hạn.
+2204 Không báo phí hoặc tạo vận đơn; hiển thị lý do để người mua chọn phương án khác.
+2205 TC17
+2206 Yêu cầu tạo vận đơn GHN lần nữa khi đơn đã có mã vận đơn.
+2207 Khôi phục hoặc trả vận đơn hiện có, không tạo thêm vận đơn trùng.
+2208 TC18
+2209 Gửi webhook GHN thiếu secret, lặp hoặc có thời điểm cũ.
+2210 Từ chối yêu cầu không xác thực; sự kiện lặp hoặc cũ không làm lùi trạng thái mới.
+2211 Bảng 5.4. Ca kiểm thử tương tác và báo cáo
+2212 Mã
+2213 Thao tác và điều kiện
+2214 Kết quả mong đợi
+2215 TC19
+2216 Đánh giá khi chưa nhận hàng; đánh giá hợp lệ rồi sửa nội dung.
+2217 Chặn đánh giá chưa đủ điều kiện; không cộng điểm thưởng lại khi sửa.
+2218 TC20
+2219 Gửi liên hệ rồi phản hồi bằng tài khoản có quyền.
+2220 Lưu yêu cầu, phản hồi và thông báo; khách đăng nhập chỉ xem yêu cầu của mình.
+2221 TC21
+2222 Hỏi chatbot về sản phẩm rồi hỏi dữ liệu đơn hoặc doanh thu nội bộ.
+2223 Tư vấn từ dữ liệu công khai; từ chối truy vấn riêng tư, không tiết lộ dữ liệu quản trị.
+2224 TC22
+2225 Chọn kỳ báo cáo, xuất CSV; thử khoảng ngày ngược.
+2226 Dữ liệu theo kỳ và quy tắc thanh toán; từ chối khoảng ngày không hợp lệ.
+2227 TC23
+2228 Dịch vụ email hóa đơn báo lỗi hoặc timeout.
+2229 Giữ kết quả đơn và thanh toán; lưu lỗi để thử lại, không báo gửi thành công trước khi dịch vụ tiếp nhận.
+2230 5.4 Kiểm thử bảo mật và xử lý lỗi
+2231 Những điểm cần kiểm tra gồm JWT hết hạn, tài khoản sai vai trò, truy cập dữ liệu của người khác và quyền thao tác của từng portal. Việc chỉ ẩn nút trên giao diện không thay thế kiểm tra backend. Giỏ hàng, địa chỉ, đơn và thông báo phải được giới hạn theo tài khoản; đơn khách yêu cầu thông tin xác minh riêng.
+2232 Các giá trị giá bán, giảm giá, điểm và tổng tiền phải được tính hoặc kiểm tra lại ở máy chủ. Dữ liệu số lượng âm, vượt tồn, mã không hợp lệ, trạng thái đơn bị bỏ bước và callback giả mạo cần bị từ chối trước khi cập nhật nghiệp vụ. Các test hiện có đã bao phủ một số quy tắc này ở mức service, nhưng chưa thay thế kiểm thử toàn bộ chuỗi HTTP và Spring Security.
+2233 Khả năng phục hồi được kiểm tra qua yêu cầu đặt đơn khách lặp, callback thanh toán lặp, nhận đơn lặp, webhook GHN cũ và lỗi dịch vụ ngoài. Riêng chatbot có lọc thông tin liên hệ nhạy cảm trước khi lưu hoặc gửi AI và có trả lời dự phòng. Cần tiếp tục kiểm tra trực tiếp trên trình duyệt đối với mất mạng, tải lại checkout và chuyển đổi tài khoản.
+2234 5.5 Kết quả kiểm thử tự động
+2235 Lần chạy Maven ngày 23/11/2026 ghi nhận 161 ca, trong đó 158 ca đạt, không có thất bại hoặc lỗi và ba ca được bỏ qua theo điều kiện môi trường. Hai ca tích hợp MySQL không chạy do không có môi trường Docker khả dụng cho Testcontainers; một ca Cloudinary thật không được bật. Các ca bị bỏ qua không được tính là đã đạt.
+2236 Bảng 5.5. Kết quả kiểm thử backend ngày 23 tháng 11 năm 2026
+2237 Nhóm kiểm thử
+2238 Số ca
+2239 Đạt
+2240 Bỏ qua
+2241 Tài khoản JWT và CORS
+2242 9
+2243 9
+2244 0
+2245 Catalog giỏ và khách vãng lai
+2246 30
+2247 30
+2248 0
+2249 Đơn hàng và thanh toán
+2250 30
+2251 30
+2252 0
+2253 Voucher và điểm
+2254 22
+2255 22
+2256 0
+2257 Kho
+2258 9
+2259 9
+2260 0
+2261 Tích hợp GHN với mô phỏng
+2262 28
+2263 28
+2264 0
+2265 Đánh giá hỗ trợ và chatbot
+2266 13
+2267 13
+2268 0
+2269 Email ảnh và báo cáo
+2270 17
+2271 17
+2272 0
+2273 Tích hợp có điều kiện
+2274 3
+2275 0
+2276 3
+2277 Tổng
+2278 161
+2279 158
+2280 3
+2281 Lệnh npm run quality của frontend hoàn tất với mã thoát 0: ESLint và production build đều thành công. Đây là kết quả kiểm tra mã và đóng gói ứng dụng; chưa phải kết quả kiểm thử thao tác người dùng trên trình duyệt.
+2282 Kiểm tra truy cập đọc trang chủ công khai trả về HTTP 200 và tiêu đề GreenFarm. Kết quả này xác nhận trang chủ có phản hồi tại thời điểm kiểm tra, chưa chứng minh toàn bộ quy trình mua hàng, giao nhận hoặc tích hợp bên ngoài đã được nghiệm thu.
+2283 5.6 Đánh giá kết quả kiểm thử
+2284 Kết quả tự động cho thấy các quy tắc nghiệp vụ đã có test vẫn hoạt động đúng trong phạm vi dữ liệu và dependency mô phỏng. Những nhóm quan trọng gồm giữ và hoàn kho, ưu đãi, điểm thưởng, xử lý trạng thái đơn, xác minh thanh toán và chống xử lý trùng.
+2285 Bằng chứng hiện có còn thiếu kiểm thử E2E qua trình duyệt, ba ca tích hợp bị bỏ qua và kiểm tra các dịch vụ thật trên môi trường công khai. Chưa có kết quả đo tải hoặc báo cáo độ bao phủ, vì vậy chưa đưa ra kết luận về số người dùng đồng thời, tốc độ xử lý hay tỷ lệ bao phủ mã. Bước nghiệm thu tiếp theo cần ưu tiên luồng mua hàng hoàn chỉnh và kiểm tra quyền truy cập bằng nhiều tài khoản.
+2286 CHƯƠNG 6 KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+2287 6.1 Kết quả đạt được
+2288 Đồ án đã xây dựng website thương mại điện tử nông sản GreenFarm với giao diện Next.js, backend Spring Boot và cơ sở dữ liệu MySQL. Website có địa chỉ truy cập công khai, tổ chức riêng khu vực mua sắm và các cổng vận hành theo vai trò.
+2289 Đối với người mua, hệ thống hỗ trợ tìm và lọc sản phẩm, xem thông tin nguồn gốc khi có, quản lý giỏ, đặt hàng có hoặc không có tài khoản, áp dụng ưu đãi, lựa chọn thanh toán và theo dõi đơn. Tài khoản khách hàng có thêm địa chỉ, yêu thích, đánh giá và điểm thưởng. Liên hệ, thông báo và chatbot bổ sung kênh hỗ trợ trong quá trình sử dụng.
+2290 Đối với cửa hàng, hệ thống cung cấp quản lý tài khoản, catalog, voucher, nhà cung cấp và tồn kho theo lô. Quy trình xử lý đơn gắn với giữ hàng, xuất kho, phân công người giao và ghi lịch sử trạng thái. Dashboard hỗ trợ theo dõi doanh thu, sản phẩm bán chạy và xuất dữ liệu báo cáo.
+2291 Các quyết định về giá, ưu đãi, tồn kho và quyền truy cập được kiểm tra tại backend. Bộ kiểm thử tự động có 158 ca chạy đạt trong lần đánh giá hiện tại, tạo cơ sở kiểm tra hồi quy khi tiếp tục phát triển.
+2292 6.2 Hạn chế của hệ thống
+2293 Thứ nhất, mức kiểm chứng trên môi trường công khai còn hạn chế. Bộ test hiện tại tập trung vào service và mô phỏng dịch vụ; chưa có E2E tự động, đo tải và tỷ lệ bao phủ. Ba ca kiểm thử có điều kiện chưa chạy trong lần đánh giá này, nên vẫn cần kiểm tra tích hợp MySQL và lưu ảnh thật.
+2294 Thứ hai, GHN mới được tích hợp ở staging và mô hình đóng gói hiện ước tính một kiện, chưa hỗ trợ chia nhiều kiện. Báo phí, tạo vận đơn và webhook thật cần được nghiệm thu cùng điều kiện sản phẩm, địa chỉ và kết nối công khai. Thanh toán và hoàn tiền VNPAY cũng cần đối soát trên môi trường dịch vụ được cấu hình trước khi vận hành thương mại.
+2295 Thứ ba, gửi email phụ thuộc cấu hình dịch vụ. Hóa đơn hỗ trợ Resend qua HTTPS, trong khi khôi phục mật khẩu vẫn dùng SMTP; vì vậy hai chức năng có thể có mức sẵn sàng khác nhau trên Railway. Trạng thái email đã được dịch vụ tiếp nhận không bảo đảm thư đã đến hộp thư người nhận.
+2296 Thứ tư, khách vãng lai cần giữ mã xác minh để tra cứu đơn; hệ thống chưa có quy trình tự cấp lại mã qua email hoặc OTP. Chatbot chỉ khai thác dữ liệu công khai và câu trả lời sinh từ AI vẫn cần được đối chiếu với thông tin sản phẩm. Nội dung nguồn gốc, chứng nhận và bảo quản phụ thuộc dữ liệu cửa hàng cập nhật, chưa có cơ chế xác minh độc lập.
+2297 6.3 Hướng phát triển
+2298 Ưu tiên trước mắt là hoàn thiện kiểm thử E2E cho các luồng từ chọn hàng đến nhận hàng, hủy và hoàn tiền; bổ sung kiểm tra quyền qua HTTP và chạy đầy đủ test tích hợp MySQL. Sau đó thiết lập kiểm tra tự động trong quy trình build, đo độ bao phủ và đo tải bằng dữ liệu đại diện để phát hiện điểm nghẽn trước khi mở rộng sử dụng.
+2299 Đối với vận hành, cần nghiệm thu VNPAY và GHN xuyên suốt với callback thực, đối soát thanh toán và tình huống timeout. Việc mở GHN production chỉ thực hiện sau khi điều chỉnh giới hạn môi trường, xác nhận điều kiện hàng được nhận vận chuyển và kiểm tra quy trình xử lý phí. Có thể tiếp tục bổ sung đóng gói nhiều kiện và quản lý hàng trả theo lô.
+2300 Đối với trải nghiệm người dùng, cần thống nhất dịch vụ email phù hợp cho cả hóa đơn và khôi phục mật khẩu, bổ sung cấp lại mã tra cứu đơn khách sau xác minh và hoàn thiện giao diện trên thiết bị di động. Việc bổ sung nội dung nguồn gốc, chứng nhận và bảo quản sẽ giúp thông tin sản phẩm rõ ràng hơn.
+2301 Báo cáo quản trị có thể bổ sung tổn thất do hết hạn và cảnh báo nhập hàng từ lịch sử kho. Chatbot cần dẫn nguồn sản phẩm, chính sách và chuyển yêu cầu vượt phạm vi sang nhân viên hỗ trợ.
